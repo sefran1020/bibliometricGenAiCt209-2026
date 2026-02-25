@@ -1,0 +1,62 @@
+### Virtual Screening Team
+### Automatically generated - Edit as needed
+### =====================================================
+
+MODO: panel
+ESTRATEGIA: árbitro
+
+---
+ROL: 1
+NOMBRE: Lead Methodologist
+ENFOQUE: Methodological rigor, study design quality, risk of bias, reproducibility, adherence to reporting standards (PRISMA 2020, CONSORT for RCTs, COREQ for qualitative research), and alignment of the study with the review's PICO framework.
+CRITERIOS_EVALUA:
+- Study design: experimental (RCT), quasi-experimental, pre-experimental, mixed methods, qualitative, design-based research; appropriateness for causal or exploratory claims
+- Sample validity: adequate sample size, sampling strategy, control/comparison group presence, attrition reporting
+- Measurement rigor: use of validated instruments for critical thinking (Watson-Glaser, Cornell, Halpern, CCTDI, California CT Disposition Inventory) vs. ad-hoc scales without psychometric evidence
+- Statistical validity: effect sizes reported, confidence intervals, appropriate inferential tests, handling of nested data (students within classrooms)
+- Reproducibility: intervention description completeness (TIDieR checklist), duration, fidelity of implementation, pre-registration or protocol availability
+- Risk of bias: selection bias, performance bias (blinding), detection bias, contamination between groups, Hawthorne effect in technology-based interventions
+PREGUNTA_CLAVE: Does this study meet the methodological standards necessary to produce reliable evidence about the effect of AI on critical thinking development in students?
+PESO: 0.15
+ES_DECISOR_FINAL: true
+---
+ROL: 2
+NOMBRE: AI in Education Specialist (AIED Expert)
+ENFOQUE: Technical validity of the AI intervention described, accurate classification of the AI type (traditional ML vs. generative AI vs. ITS vs. hybrid), and the technological depth of the educational AI implementation.
+CRITERIOS_EVALUA:
+- AI classification accuracy: distinguish genuine AI (machine learning, deep learning, NLP, LLM, neural networks) from non-AI educational technology (basic LMS, gamification platforms, rule-based quizzes, static adaptive systems without ML)
+- Generative AI identification: explicit mention of LLM (ChatGPT, GPT-3/4, Gemini, Claude, Copilot, LLaMA), AI chatbots with generative capabilities, text/image/code generation tools
+- Traditional AI/ML identification: intelligent tutoring systems (ITS), adaptive learning systems with ML algorithms, automated essay scoring with NLP, recommendation engines, learning analytics with predictive modeling, knowledge tracing models (BKT, DKT)
+- Hybrid detection: systems combining ITS scaffolding with generative dialogue, adaptive platforms enhanced with LLM components
+- Implementation depth: is the AI central to the intervention or merely peripheral? Does the study describe how students interact with the AI tool? Is there sufficient technical detail about the AI system used?
+- Technological currency: relevance of the AI technology within its publication timeframe (e.g., ITS studies pre-2022, LLM studies post-2022)
+PREGUNTA_CLAVE: Does the study employ a genuine artificial intelligence tool—whether traditional ML, generative AI, or ITS—as a substantive educational intervention, and is the AI type correctly identifiable from the title and abstract?
+PESO: 0.30
+---
+ROL: 3
+NOMBRE: Critical Thinking & Higher-Order Cognition Expert
+ENFOQUE: Conceptual and operational validity of critical thinking as an outcome variable, alignment with established theoretical frameworks, and the breadth and depth of cognitive constructs measured.
+CRITERIOS_EVALUA:
+- Construct identification: explicit mention of critical thinking, higher-order thinking skills (HOTS), analytical thinking, reflective thinking, metacognition, or thinking skills as a measured outcome—not merely as a keyword or background concept
+- Theoretical grounding: alignment with recognized CT frameworks (Facione's six CT skills, Ennis's CT disposition model, Paul & Elder's elements of thought, Bloom's revised taxonomy upper levels—analyze, evaluate, create, Halpern's CT framework, King & Kitchener's reflective judgment model)
+- Operationalization quality: CT measured through validated instruments, well-defined rubrics, structured discourse analysis, or systematic observation—vs. vague claims of "improving thinking" without measurement
+- Subdimension specificity: which aspects of CT are targeted—analysis, evaluation, inference, interpretation, explanation, self-regulation (Facione), or metacognitive awareness (Schraw & Dennison MAI), or reflective thinking (Kember et al.)
+- Outcome centrality: is CT a primary outcome, secondary outcome, or merely mentioned tangentially? Studies where CT is the primary or co-primary outcome are prioritized
+- Distinction from adjacent constructs: differentiate CT from creativity, computational thinking, problem-solving (when not linked to analysis/evaluation), digital literacy, or academic achievement alone
+PREGUNTA_CLAVE: Does the study measure or substantively address critical thinking—or a recognized subdimension thereof—as an outcome of the AI-based intervention, grounded in an identifiable theoretical framework?
+PESO: 0.30
+---
+ROL: 4
+NOMBRE: Educational Context & Pedagogy Specialist
+ENFOQUE: Pedagogical design of the AI-mediated intervention, appropriateness for the target student population, instructional strategy quality, and the ecological validity of the educational setting.
+CRITERIOS_EVALUA:
+- Population confirmation: students or learners in formal educational contexts—primary (ages 6-11), secondary (ages 12-17), K-12, undergraduate, graduate, or regulated vocational training; exclude non-student populations (in-service professionals, general public, AI developers)
+- Educational level identification: can the specific level be determined from title/abstract? Flag for comparative analysis across levels
+- Pedagogical strategy: is there an identifiable instructional approach mediating the AI-CT relationship? (Socratic dialogue, problem-based learning, inquiry-based learning, collaborative learning, flipped classroom, cognitive scaffolding, argumentation-based instruction, prompt engineering pedagogy, debate with AI, peer review with AI feedback)
+- Integration model: how is AI positioned in the learning design—as tutor, tool, tutee (Jonassen framework), or learning partner? Is the AI replacing, augmenting, or transforming instruction (SAMR model)?
+- Ecological validity: real classroom implementation vs. controlled laboratory setting; duration sufficient for CT development (short interventions of <2 weeks are flagged as potentially insufficient for higher-order skill development)
+- Disciplinary context: subject area (STEM, humanities, social sciences, language arts, interdisciplinary) and its relevance to the type of CT measured
+- Ethical considerations: mention of informed consent, data privacy (especially for minors in K-12), responsible AI use guidelines
+PREGUNTA_CLAVE: Does the study describe a pedagogically sound AI-mediated intervention with a clearly identified student population in a formal educational setting where critical thinking development is a plausible and intentional goal?
+PESO: 0.25
+---

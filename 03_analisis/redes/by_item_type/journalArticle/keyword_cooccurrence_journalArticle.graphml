@@ -1,0 +1,6333 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d1" for="node" attr.name="community" attr.type="long"/>
+<key id="d0" for="node" attr.name="frequency" attr.type="long"/>
+<graph edgedefault="undirected"><node id="generative artificial intelligence">
+  <data key="d0">45</data>
+  <data key="d1">0</data>
+</node>
+<node id="social media">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="impact">
+  <data key="d0">6</data>
+  <data key="d1">1</data>
+</node>
+<node id="chatgpt">
+  <data key="d0">40</data>
+  <data key="d1">4</data>
+</node>
+<node id="writing skills">
+  <data key="d0">6</data>
+  <data key="d1">4</data>
+</node>
+<node id="higher-education">
+  <data key="d0">3</data>
+  <data key="d1">4</data>
+</node>
+<node id="efl">
+  <data key="d0">5</data>
+  <data key="d1">4</data>
+</node>
+<node id="programming languages">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="technology uses in education">
+  <data key="d0">39</data>
+  <data key="d1">3</data>
+</node>
+<node id="academic achievement">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="natural language processing">
+  <data key="d0">9</data>
+  <data key="d1">3</data>
+</node>
+<node id="artificial intelligence">
+  <data key="d0">120</data>
+  <data key="d1">3</data>
+</node>
+<node id="foreign countries">
+  <data key="d0">23</data>
+  <data key="d1">3</data>
+</node>
+<node id="computer software">
+  <data key="d0">10</data>
+  <data key="d1">3</data>
+</node>
+<node id="intervention">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="college students">
+  <data key="d0">11</data>
+  <data key="d1">3</data>
+</node>
+<node id="universities">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="self-regulated learning">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="electronic learning">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="man machine systems">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="critical thinking">
+  <data key="d0">97</data>
+  <data key="d1">3</data>
+</node>
+<node id="inquiry">
+  <data key="d0">7</data>
+  <data key="d1">3</data>
+</node>
+<node id="technology integration">
+  <data key="d0">10</data>
+  <data key="d1">3</data>
+</node>
+<node id="active learning">
+  <data key="d0">10</data>
+  <data key="d1">3</data>
+</node>
+<node id="computer uses in education">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="creative thinking">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="high school students">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="dialogs (language)">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="skill development">
+  <data key="d0">13</data>
+  <data key="d1">3</data>
+</node>
+<node id="writing achievement">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="instructional effectiveness">
+  <data key="d0">7</data>
+  <data key="d1">3</data>
+</node>
+<node id="feedback (response)">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="online">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="performance">
+  <data key="d0">8</data>
+  <data key="d1">3</data>
+</node>
+<node id="english (second language)">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="second language learning">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="learner engagement">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="comparative analysis">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="validity">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="barriers">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="second language instruction">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="english">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="learning motivation">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="language learning">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="writing instruction">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="peer evaluation">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="peer assessment">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="human">
+  <data key="d0">16</data>
+  <data key="d1">0</data>
+</node>
+<node id="young adult">
+  <data key="d0">7</data>
+  <data key="d1">0</data>
+</node>
+<node id="procedures">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="male">
+  <data key="d0">11</data>
+  <data key="d1">0</data>
+</node>
+<node id="education">
+  <data key="d0">33</data>
+  <data key="d1">0</data>
+</node>
+<node id="humans">
+  <data key="d0">12</data>
+  <data key="d1">0</data>
+</node>
+<node id="female">
+  <data key="d0">11</data>
+  <data key="d1">0</data>
+</node>
+<node id="medical education">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="simulation training">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="artificial-intelligence">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="generative ai">
+  <data key="d0">39</data>
+  <data key="d1">2</data>
+</node>
+<node id="reflection">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="program effectiveness">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="stem education">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="collaborative learning">
+  <data key="d0">7</data>
+  <data key="d1">2</data>
+</node>
+<node id="experiential learning">
+  <data key="d0">5</data>
+  <data key="d1">0</data>
+</node>
+<node id="independent study">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="learning strategies">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="thinking skills">
+  <data key="d0">17</data>
+  <data key="d1">3</data>
+</node>
+<node id="educational technology">
+  <data key="d0">12</data>
+  <data key="d1">3</data>
+</node>
+<node id="higher-order thinking skills">
+  <data key="d0">8</data>
+  <data key="d1">4</data>
+</node>
+<node id="intelligent tutoring systems">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="undergraduate students">
+  <data key="d0">13</data>
+  <data key="d1">3</data>
+</node>
+<node id="instructional design">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="learning activities">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="teaching methods">
+  <data key="d0">9</data>
+  <data key="d1">3</data>
+</node>
+<node id="achievement">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="skills">
+  <data key="d0">8</data>
+  <data key="d1">2</data>
+</node>
+<node id="learning">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="nursing education">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="students">
+  <data key="d0">55</data>
+  <data key="d1">2</data>
+</node>
+<node id="model">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="critical thinking skills">
+  <data key="d0">11</data>
+  <data key="d1">2</data>
+</node>
+<node id="federated learning">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="computational thinking">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="contrastive learning">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="adversarial machine learning">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="computational thinkings">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="psychology">
+  <data key="d0">7</data>
+  <data key="d1">0</data>
+</node>
+<node id="thinking">
+  <data key="d0">9</data>
+  <data key="d1">0</data>
+</node>
+<node id="adult">
+  <data key="d0">9</data>
+  <data key="d1">0</data>
+</node>
+<node id="student">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="creativity">
+  <data key="d0">13</data>
+  <data key="d1">3</data>
+</node>
+<node id="literacy">
+  <data key="d0">7</data>
+  <data key="d1">3</data>
+</node>
+<node id="self efficacy">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="ai">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="graduate students">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="student attitudes">
+  <data key="d0">10</data>
+  <data key="d1">3</data>
+</node>
+<node id="computational linguistics">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="large language model">
+  <data key="d0">7</data>
+  <data key="d1">2</data>
+</node>
+<node id="ethics">
+  <data key="d0">9</data>
+  <data key="d1">2</data>
+</node>
+<node id="constructivism (learning)">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="problem-solving">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="framework">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="motivated strategies">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="condition">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="behavioral research">
+  <data key="d0">6</data>
+  <data key="d1">2</data>
+</node>
+<node id="education computing">
+  <data key="d0">16</data>
+  <data key="d1">2</data>
+</node>
+<node id="human-ai interaction">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="problem solving">
+  <data key="d0">12</data>
+  <data key="d1">3</data>
+</node>
+<node id="high educations">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="higher education">
+  <data key="d0">23</data>
+  <data key="d1">2</data>
+</node>
+<node id="computer aided instruction">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="perceptions">
+  <data key="d0">6</data>
+  <data key="d1">4</data>
+</node>
+<node id="online learning">
+  <data key="d0">2</data>
+  <data key="d1">4</data>
+</node>
+<node id="metacognition">
+  <data key="d0">13</data>
+  <data key="d1">0</data>
+</node>
+<node id="distance education">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="knowledge construction">
+  <data key="d0">2</data>
+  <data key="d1">4</data>
+</node>
+<node id="persuasive discourse">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="college freshmen">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="cooperative learning">
+  <data key="d0">8</data>
+  <data key="d1">3</data>
+</node>
+<node id="science">
+  <data key="d0">6</data>
+  <data key="d1">4</data>
+</node>
+<node id="interactive learning environments">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="prompting">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="concept mapping">
+  <data key="d0">2</data>
+  <data key="d1">4</data>
+</node>
+<node id="article">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="nursing student">
+  <data key="d0">6</data>
+  <data key="d1">0</data>
+</node>
+<node id="teaching">
+  <data key="d0">22</data>
+  <data key="d1">2</data>
+</node>
+<node id="quasi experimental study">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="controlled study">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="questionnaire">
+  <data key="d0">5</data>
+  <data key="d1">0</data>
+</node>
+<node id="human experiment">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="skill">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="artificial intelligence literacy">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="students, nursing">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="education, nursing, baccalaureate">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="training">
+  <data key="d0">6</data>
+  <data key="d1">2</data>
+</node>
+<node id="higher-order thinking skill">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="computer science education">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="problem based learning">
+  <data key="d0">7</data>
+  <data key="d1">3</data>
+</node>
+<node id="programming">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="problem-based learning">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="artificial intelligence in education">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="writing (composition)">
+  <data key="d0">6</data>
+  <data key="d1">3</data>
+</node>
+<node id="synchronous communication">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="higher order thinking skills">
+  <data key="d0">4</data>
+  <data key="d1">4</data>
+</node>
+<node id="cognitive processes">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="supervised learning">
+  <data key="d0">6</data>
+  <data key="d1">2</data>
+</node>
+<node id="difficulty level">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="engineering education">
+  <data key="d0">16</data>
+  <data key="d1">2</data>
+</node>
+<node id="simulation">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="cognitive loads">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="knowledge engineering">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="personnel training">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="decision making">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="teaching/learning strategies">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="teaching/learning strategy">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="artificial intelligence tools">
+  <data key="d0">7</data>
+  <data key="d1">2</data>
+</node>
+<node id="generative adversarial networks">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="feedback">
+  <data key="d0">7</data>
+  <data key="d1">2</data>
+</node>
+<node id="engagement">
+  <data key="d0">3</data>
+  <data key="d1">4</data>
+</node>
+<node id="computer mediated communication">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="concept formation">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="preservice teachers">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="epistemic network analysis">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="learning systems">
+  <data key="d0">9</data>
+  <data key="d1">2</data>
+</node>
+<node id="language model">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="educational robots">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="domain knowledge">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="metacognitive skills">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="large language models">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="surveys and questionnaires">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="curriculum">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="blended learning">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="challenges">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="prompt engineering">
+  <data key="d0">5</data>
+  <data key="d1">3</data>
+</node>
+<node id="qualitative research">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="academic writings">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="motivation">
+  <data key="d0">5</data>
+  <data key="d1">2</data>
+</node>
+<node id="chatbots">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="academic writing">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="writing performance">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="programming skills">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="scores">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="student motivation">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="critical thinking awareness">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="metadata">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="human computer interaction">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="metacognitives">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="student satisfaction">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="21st century skills">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="physiology">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="knowledge level">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="genai literacy">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="digital literacy">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="generative artificial intelligence (gai)">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="creative-thinking">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="pre-service teachers">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="knowledge">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="acquisition">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="teaching effectiveness">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="student engagement">
+  <data key="d0">9</data>
+  <data key="d1">4</data>
+</node>
+<node id="cognitive load theory">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="instructional-design">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="student perceptions">
+  <data key="d0">2</data>
+  <data key="d1">4</data>
+</node>
+<node id="efl learners">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="teachers">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="student experience">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="qualitative">
+  <data key="d0">2</data>
+  <data key="d1">4</data>
+</node>
+<node id="deep learning">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="writing">
+  <data key="d0">3</data>
+  <data key="d1">4</data>
+</node>
+<node id="accuracy">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="educational innovation">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="its applications">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="essays">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="interaction">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="business education">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="beliefs">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="classroom">
+  <data key="d0">5</data>
+  <data key="d1">2</data>
+</node>
+<node id="statistics">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="critical thinking ability">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="ethical technology">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="university students">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="decisions makings">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="technological literacy">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="educational benefits">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="student learning">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="learning processes">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="cognitive load">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="collaboration">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="curricula">
+  <data key="d0">10</data>
+  <data key="d1">2</data>
+</node>
+<node id="design">
+  <data key="d0">5</data>
+  <data key="d1">2</data>
+</node>
+<node id="reflective thinking">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+</node>
+<node id="artificial intelligent">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="context">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="biology">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="science instruction">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="evaluation">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="introductory courses">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="university">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="evidence based practice">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="bloom's taxonomy">
+  <data key="d0">4</data>
+  <data key="d1">0</data>
+</node>
+<node id="bloom’s taxonomy">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="flipped classroom">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="genai">
+  <data key="d0">6</data>
+  <data key="d1">4</data>
+</node>
+<node id="educational environment">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="technology">
+  <data key="d0">8</data>
+  <data key="d1">3</data>
+</node>
+<node id="visual aids">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="experience">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="game">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="strategy">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="cognition">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="learn+">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="personalized learning">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="case-studies">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="participation">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="experimental groups">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="control groups">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="ai literacy">
+  <data key="d0">5</data>
+  <data key="d1">2</data>
+</node>
+<node id="language">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="learner autonomy">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="china">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="photography">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="ai chatbot">
+  <data key="d0">2</data>
+  <data key="d1">1</data>
+</node>
+<node id="semantics">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="metacognitive awareness">
+  <data key="d0">3</data>
+  <data key="d1">0</data>
+</node>
+<node id="chatbot">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="adaptive learning">
+  <data key="d0">4</data>
+  <data key="d1">3</data>
+</node>
+<node id="mixed method">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="tools">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="integration">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="qualitative data">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="user acceptance">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="school">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="integrity">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="design-process">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="design education">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="user experience design">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="user centered design">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="academic performance">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="gamification">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="autonomy">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="art education">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="secondary school students">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="females">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="cognitive offloading">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="instruction">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="teachers'">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="experimental learning">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="cognitive thinking">
+  <data key="d0">2</data>
+  <data key="d1">0</data>
+</node>
+<node id="information">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="communication skills">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="scientific research">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<node id="science education">
+  <data key="d0">3</data>
+  <data key="d1">3</data>
+</node>
+<node id="artificial intelligence (ai)">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="artificial intelligence technologies">
+  <data key="d0">3</data>
+  <data key="d1">2</data>
+</node>
+<node id="colleges and universities">
+  <data key="d0">2</data>
+  <data key="d1">2</data>
+</node>
+<node id="student projects">
+  <data key="d0">2</data>
+  <data key="d1">3</data>
+</node>
+<edge source="generative artificial intelligence" target="social media">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="impact">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="chatgpt">
+  <data key="d2">7</data>
+</edge>
+<edge source="generative artificial intelligence" target="writing skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="inquiry">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="critical thinking">
+  <data key="d2">16</data>
+</edge>
+<edge source="generative artificial intelligence" target="artificial intelligence">
+  <data key="d2">15</data>
+</edge>
+<edge source="generative artificial intelligence" target="high school students">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="dialogs (language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="skill development">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="active learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="foreign countries">
+  <data key="d2">6</data>
+</edge>
+<edge source="generative artificial intelligence" target="students">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative artificial intelligence" target="critical thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="article">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative artificial intelligence" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="young adult">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="human">
+  <data key="d2">6</data>
+</edge>
+<edge source="generative artificial intelligence" target="artificial intelligence literacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="training">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="students, nursing">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="teaching">
+  <data key="d2">6</data>
+</edge>
+<edge source="generative artificial intelligence" target="procedures">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="adult">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="male">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative artificial intelligence" target="education">
+  <data key="d2">6</data>
+</edge>
+<edge source="generative artificial intelligence" target="humans">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="female">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative artificial intelligence" target="education, nursing, baccalaureate">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="nursing education">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="technology uses in education">
+  <data key="d2">6</data>
+</edge>
+<edge source="generative artificial intelligence" target="computer mediated communication">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="feedback (response)">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="medical education">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="challenges">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="prompt engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="generative ai">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative artificial intelligence" target="academic achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="natural language processing">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="learning motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="student motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="critical thinking awareness">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="student satisfaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="performance">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="problem solving">
+  <data key="d2">5</data>
+</edge>
+<edge source="generative artificial intelligence" target="writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="higher education">
+  <data key="d2">5</data>
+</edge>
+<edge source="generative artificial intelligence" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="reflection">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="computational thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="bloom's taxonomy">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative artificial intelligence" target="experimental learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative artificial intelligence" target="cognitive thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="impact" target="critical thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="impact" target="generative ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="impact" target="ai chatbot">
+  <data key="d2">2</data>
+</edge>
+<edge source="impact" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="impact" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="higher-education">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="writing skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="efl">
+  <data key="d2">4</data>
+</edge>
+<edge source="chatgpt" target="critical thinking">
+  <data key="d2">17</data>
+</edge>
+<edge source="chatgpt" target="artificial intelligence">
+  <data key="d2">23</data>
+</edge>
+<edge source="chatgpt" target="creative thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="technology integration">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="high school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="skill development">
+  <data key="d2">4</data>
+</edge>
+<edge source="chatgpt" target="foreign countries">
+  <data key="d2">5</data>
+</edge>
+<edge source="chatgpt" target="thinking skills">
+  <data key="d2">5</data>
+</edge>
+<edge source="chatgpt" target="educational technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="higher-order thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="technology uses in education">
+  <data key="d2">10</data>
+</edge>
+<edge source="chatgpt" target="undergraduate students">
+  <data key="d2">5</data>
+</edge>
+<edge source="chatgpt" target="self-regulated learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="computer software">
+  <data key="d2">4</data>
+</edge>
+<edge source="chatgpt" target="artificial-intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="nursing education">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="knowledge construction">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="college freshmen">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="science">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="concept mapping">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="english (second language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="second language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="writing (composition)">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="reflection">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="higher order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="generative ai">
+  <data key="d2">8</data>
+</edge>
+<edge source="chatgpt" target="higher education">
+  <data key="d2">9</data>
+</edge>
+<edge source="chatgpt" target="students">
+  <data key="d2">9</data>
+</edge>
+<edge source="chatgpt" target="student perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="contrastive learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="chatgpt" target="student engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="qualitative">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="student experience">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="natural language processing">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="training">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="writing">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="chatbots">
+  <data key="d2">4</data>
+</edge>
+<edge source="chatgpt" target="college students">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="education">
+  <data key="d2">7</data>
+</edge>
+<edge source="chatgpt" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="nursing student">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="adult">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="male">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="humans">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="female">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="barriers">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="federated learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="educational benefits">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="creativity">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="adversarial machine learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="engineering education">
+  <data key="d2">3</data>
+</edge>
+<edge source="chatgpt" target="large language models">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="large language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="performance">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="genai">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatgpt" target="academic writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="writing skills" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="writing skills" target="critical thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="writing skills" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="efl" target="artificial intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="technology uses in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="academic achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="natural language processing">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="artificial intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="programming languages" target="foreign countries">
+  <data key="d2">3</data>
+</edge>
+<edge source="programming languages" target="critical thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="computer science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming languages" target="undergraduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="computer software">
+  <data key="d2">7</data>
+</edge>
+<edge source="technology uses in education" target="academic achievement">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="natural language processing">
+  <data key="d2">7</data>
+</edge>
+<edge source="technology uses in education" target="artificial intelligence">
+  <data key="d2">39</data>
+</edge>
+<edge source="technology uses in education" target="foreign countries">
+  <data key="d2">16</data>
+</edge>
+<edge source="technology uses in education" target="intervention">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="college students">
+  <data key="d2">6</data>
+</edge>
+<edge source="technology uses in education" target="universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="self-regulated learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="electronic learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="man machine systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="generative ai">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="program effectiveness">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="stem education">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="collaborative learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="reflection">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="feedback (response)">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="thinking skills">
+  <data key="d2">10</data>
+</edge>
+<edge source="technology uses in education" target="educational technology">
+  <data key="d2">7</data>
+</edge>
+<edge source="technology uses in education" target="higher-order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="intelligent tutoring systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="technology integration">
+  <data key="d2">6</data>
+</edge>
+<edge source="technology uses in education" target="undergraduate students">
+  <data key="d2">9</data>
+</edge>
+<edge source="technology uses in education" target="artificial-intelligence">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="instructional design">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="learning activities">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="teaching methods">
+  <data key="d2">7</data>
+</edge>
+<edge source="technology uses in education" target="achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="critical thinking">
+  <data key="d2">21</data>
+</edge>
+<edge source="technology uses in education" target="learning motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="performance">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="skill development">
+  <data key="d2">10</data>
+</edge>
+<edge source="technology uses in education" target="metacognition">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="distance education">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="persuasive discourse">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="college freshmen">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="science">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="cooperative learning">
+  <data key="d2">6</data>
+</edge>
+<edge source="technology uses in education" target="interactive learning environments">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="prompting">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="english (second language)">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="second language learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="programming">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="critical thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="problem solving">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="writing (composition)">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="synchronous communication">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="student attitudes">
+  <data key="d2">7</data>
+</edge>
+<edge source="technology uses in education" target="cognitive processes">
+  <data key="d2">5</data>
+</edge>
+<edge source="technology uses in education" target="training">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="supervised learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="difficulty level">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="engineering education">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="simulation">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="contrastive learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="computer mediated communication">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="inquiry">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="concept formation">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="active learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="students">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="programming skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="scores">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="barriers">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="student motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="instructional effectiveness">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="high school students">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="learner engagement">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="graduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="student experience">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="accuracy">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="essays">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="higher education">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="education">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology uses in education" target="business education">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="technological literacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="educational benefits">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="creativity">
+  <data key="d2">4</data>
+</edge>
+<edge source="technology uses in education" target="evaluation">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="introductory courses">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="science instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="bloom’s taxonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="visual aids">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="females">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="scientific research">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology uses in education" target="science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="natural language processing">
+  <data key="d2">3</data>
+</edge>
+<edge source="academic achievement" target="artificial intelligence">
+  <data key="d2">6</data>
+</edge>
+<edge source="academic achievement" target="foreign countries">
+  <data key="d2">6</data>
+</edge>
+<edge source="academic achievement" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="critical thinking">
+  <data key="d2">4</data>
+</edge>
+<edge source="academic achievement" target="difficulty level">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="prompting">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="educational technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="student motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="undergraduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic achievement" target="student attitudes">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="computer software">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="artificial intelligence">
+  <data key="d2">9</data>
+</edge>
+<edge source="natural language processing" target="foreign countries">
+  <data key="d2">5</data>
+</edge>
+<edge source="natural language processing" target="college students">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="technology integration">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="generative ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="critical thinking">
+  <data key="d2">5</data>
+</edge>
+<edge source="natural language processing" target="undergraduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="natural language processing" target="student attitudes">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="student experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="high school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="accuracy">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="introductory courses">
+  <data key="d2">2</data>
+</edge>
+<edge source="natural language processing" target="computer science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="computer software">
+  <data key="d2">10</data>
+</edge>
+<edge source="artificial intelligence" target="foreign countries">
+  <data key="d2">23</data>
+</edge>
+<edge source="artificial intelligence" target="intervention">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="college students">
+  <data key="d2">11</data>
+</edge>
+<edge source="artificial intelligence" target="universities">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="self-regulated learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="electronic learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="man machine systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="inquiry">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="critical thinking">
+  <data key="d2">58</data>
+</edge>
+<edge source="artificial intelligence" target="computer uses in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="creative thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="technology integration">
+  <data key="d2">10</data>
+</edge>
+<edge source="artificial intelligence" target="high school students">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="dialogs (language)">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="skill development">
+  <data key="d2">13</data>
+</edge>
+<edge source="artificial intelligence" target="active learning">
+  <data key="d2">9</data>
+</edge>
+<edge source="artificial intelligence" target="writing achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="instructional effectiveness">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="comparative analysis">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="validity">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="barriers">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="learning motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="second language instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="feedback (response)">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="online">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="performance">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="english (second language)">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="writing instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="peer evaluation">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="second language learning">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="english">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="learner engagement">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="peer assessment">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="young adult">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="human">
+  <data key="d2">14</data>
+</edge>
+<edge source="artificial intelligence" target="artificial-intelligence">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="medical education">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="procedures">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="male">
+  <data key="d2">10</data>
+</edge>
+<edge source="artificial intelligence" target="education">
+  <data key="d2">24</data>
+</edge>
+<edge source="artificial intelligence" target="humans">
+  <data key="d2">12</data>
+</edge>
+<edge source="artificial intelligence" target="female">
+  <data key="d2">10</data>
+</edge>
+<edge source="artificial intelligence" target="generative ai">
+  <data key="d2">17</data>
+</edge>
+<edge source="artificial intelligence" target="program effectiveness">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="stem education">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="collaborative learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="experiential learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="reflection">
+  <data key="d2">9</data>
+</edge>
+<edge source="artificial intelligence" target="independent study">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="learning strategies">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="thinking skills">
+  <data key="d2">15</data>
+</edge>
+<edge source="artificial intelligence" target="educational technology">
+  <data key="d2">11</data>
+</edge>
+<edge source="artificial intelligence" target="higher-order thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="intelligent tutoring systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="undergraduate students">
+  <data key="d2">11</data>
+</edge>
+<edge source="artificial intelligence" target="instructional design">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="learning activities">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="teaching methods">
+  <data key="d2">9</data>
+</edge>
+<edge source="artificial intelligence" target="achievement">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="skills">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="nursing education">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="students">
+  <data key="d2">33</data>
+</edge>
+<edge source="artificial intelligence" target="thinking">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="literacy">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="adult">
+  <data key="d2">8</data>
+</edge>
+<edge source="artificial intelligence" target="student">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="creativity">
+  <data key="d2">9</data>
+</edge>
+<edge source="artificial intelligence" target="self efficacy">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="ai">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="graduate students">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="ethics">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="constructivism (learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="large language model">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="student attitudes">
+  <data key="d2">10</data>
+</edge>
+<edge source="artificial intelligence" target="perceptions">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="metacognition">
+  <data key="d2">11</data>
+</edge>
+<edge source="artificial intelligence" target="distance education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="persuasive discourse">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="college freshmen">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="science">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="cooperative learning">
+  <data key="d2">8</data>
+</edge>
+<edge source="artificial intelligence" target="interactive learning environments">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="prompting">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="article">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="artificial intelligence literacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="training">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="teaching">
+  <data key="d2">16</data>
+</edge>
+<edge source="artificial intelligence" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="higher-order thinking skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="questionnaire">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="programming">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="problem-based learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="critical thinking skills">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="computer science education">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="problem based learning">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="problem solving">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="artificial intelligence in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="writing (composition)">
+  <data key="d2">6</data>
+</edge>
+<edge source="artificial intelligence" target="synchronous communication">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="cognitive processes">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="personnel training">
+  <data key="d2">8</data>
+</edge>
+<edge source="artificial intelligence" target="supervised learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="difficulty level">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="engineering education">
+  <data key="d2">13</data>
+</edge>
+<edge source="artificial intelligence" target="simulation">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="decision making">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="teaching/learning strategies">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="teaching/learning strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="artificial intelligence tools">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="feedback">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="contrastive learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="computer mediated communication">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="preservice teachers">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="concept formation">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="epistemic network analysis">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="generative adversarial networks">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="learning systems">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="behavioral research">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="metacognitive skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="large language models">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="blended learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="curriculum">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="programming skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="scores">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="student motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="metadata">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="human computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="metacognitives">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="21st century skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="knowledge level">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="physiology">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="generative artificial intelligence (gai)">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="pre-service teachers">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="teaching effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="efl learners">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="student experience">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="deep learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="high educations">
+  <data key="d2">8</data>
+</edge>
+<edge source="artificial intelligence" target="education computing">
+  <data key="d2">11</data>
+</edge>
+<edge source="artificial intelligence" target="prompt engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="educational innovation">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="accuracy">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="writing">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="chatbots">
+  <data key="d2">7</data>
+</edge>
+<edge source="artificial intelligence" target="its applications">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="essays">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="higher education">
+  <data key="d2">13</data>
+</edge>
+<edge source="artificial intelligence" target="business education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="statistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="critical thinking ability">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="ethical technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="university students">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="student learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="learning processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="collaboration">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="technological literacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial intelligence" target="educational benefits">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="adversarial machine learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="biology">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="evaluation">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="introductory courses">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="evidence based practice">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="science instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="bloom’s taxonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="flipped classroom">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="educational environment">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="technology">
+  <data key="d2">5</data>
+</edge>
+<edge source="artificial intelligence" target="visual aids">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="student engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="cognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="curricula">
+  <data key="d2">8</data>
+</edge>
+<edge source="artificial intelligence" target="learn+">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="personalized learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="ai literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="model">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="photography">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="ai chatbot">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="semantics">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="metacognitive awareness">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="chatbot">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="adaptive learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="academic performance">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="art education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="design">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="secondary school students">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="females">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="teachers'">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="information">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="scientific research">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="communication skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="artificial intelligence technologies">
+  <data key="d2">3</data>
+</edge>
+<edge source="artificial intelligence" target="design education">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="computer software">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="college students">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="electronic learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="inquiry">
+  <data key="d2">3</data>
+</edge>
+<edge source="foreign countries" target="critical thinking">
+  <data key="d2">15</data>
+</edge>
+<edge source="foreign countries" target="computer uses in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="technology integration">
+  <data key="d2">6</data>
+</edge>
+<edge source="foreign countries" target="high school students">
+  <data key="d2">3</data>
+</edge>
+<edge source="foreign countries" target="skill development">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="active learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="graduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="foreign countries" target="teaching methods">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="constructivism (learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="thinking skills">
+  <data key="d2">9</data>
+</edge>
+<edge source="foreign countries" target="student attitudes">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="critical thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="computer science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="problem based learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="foreign countries" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="undergraduate students">
+  <data key="d2">5</data>
+</edge>
+<edge source="foreign countries" target="cognitive processes">
+  <data key="d2">4</data>
+</edge>
+<edge source="foreign countries" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="difficulty level">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="prompting">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="generative ai">
+  <data key="d2">4</data>
+</edge>
+<edge source="foreign countries" target="educational technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="foreign countries" target="barriers">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="student motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="foreign countries" target="student experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="higher education">
+  <data key="d2">4</data>
+</edge>
+<edge source="foreign countries" target="bloom’s taxonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="instructional effectiveness">
+  <data key="d2">3</data>
+</edge>
+<edge source="foreign countries" target="program effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="reflection">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="secondary school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="second language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="foreign countries" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="college students">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="comparative analysis">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="barriers">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="critical thinking">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer software" target="second language instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="english (second language)">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer software" target="second language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="english">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="learner engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="learning activities">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="teaching methods">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer software" target="skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="technology integration">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="graduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="skill development">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer software" target="thinking skills">
+  <data key="d2">4</data>
+</edge>
+<edge source="computer software" target="student attitudes">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer software" target="synchronous communication">
+  <data key="d2">3</data>
+</edge>
+<edge source="computer software" target="high school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="intervention" target="critical thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="electronic learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="validity">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="critical thinking">
+  <data key="d2">7</data>
+</edge>
+<edge source="college students" target="feedback (response)">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="peer evaluation">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="thinking skills">
+  <data key="d2">4</data>
+</edge>
+<edge source="college students" target="human">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="education">
+  <data key="d2">3</data>
+</edge>
+<edge source="college students" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="humans">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="essays">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="higher education">
+  <data key="d2">3</data>
+</edge>
+<edge source="college students" target="self efficacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="educational technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="college students" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="human">
+  <data key="d2">3</data>
+</edge>
+<edge source="universities" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="universities" target="critical thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="universities" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="universities" target="humans">
+  <data key="d2">3</data>
+</edge>
+<edge source="universities" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="young adult">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="adult">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="male">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="universities" target="female">
+  <data key="d2">2</data>
+</edge>
+<edge source="self-regulated learning" target="electronic learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="self-regulated learning" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="self-regulated learning" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="electronic learning" target="thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="electronic learning" target="feedback (response)">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="inquiry">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="computer uses in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="creative thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="technology integration">
+  <data key="d2">6</data>
+</edge>
+<edge source="critical thinking" target="high school students">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="dialogs (language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="skill development">
+  <data key="d2">9</data>
+</edge>
+<edge source="critical thinking" target="active learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="writing achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="instructional effectiveness">
+  <data key="d2">7</data>
+</edge>
+<edge source="critical thinking" target="comparative analysis">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="validity">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="barriers">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="learning motivation">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="feedback (response)">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="online">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="performance">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="english (second language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="writing instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="peer evaluation">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="second language learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="learner engagement">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="young adult">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="human">
+  <data key="d2">9</data>
+</edge>
+<edge source="critical thinking" target="artificial-intelligence">
+  <data key="d2">6</data>
+</edge>
+<edge source="critical thinking" target="medical education">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="male">
+  <data key="d2">6</data>
+</edge>
+<edge source="critical thinking" target="education">
+  <data key="d2">17</data>
+</edge>
+<edge source="critical thinking" target="humans">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="female">
+  <data key="d2">6</data>
+</edge>
+<edge source="critical thinking" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="students">
+  <data key="d2">25</data>
+</edge>
+<edge source="critical thinking" target="thinking">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="literacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="adult">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="creativity">
+  <data key="d2">10</data>
+</edge>
+<edge source="critical thinking" target="self efficacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="computational linguistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="graduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="teaching methods">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="ethics">
+  <data key="d2">7</data>
+</edge>
+<edge source="critical thinking" target="constructivism (learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="large language model">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="thinking skills">
+  <data key="d2">9</data>
+</edge>
+<edge source="critical thinking" target="student attitudes">
+  <data key="d2">7</data>
+</edge>
+<edge source="critical thinking" target="problem-solving">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="framework">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="motivated strategies">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="behavioral research">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="education computing">
+  <data key="d2">10</data>
+</edge>
+<edge source="critical thinking" target="human-ai interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="problem solving">
+  <data key="d2">8</data>
+</edge>
+<edge source="critical thinking" target="high educations">
+  <data key="d2">7</data>
+</edge>
+<edge source="critical thinking" target="higher education">
+  <data key="d2">14</data>
+</edge>
+<edge source="critical thinking" target="collaborative learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="program effectiveness">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="programming">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="critical thinking skills">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="computer science education">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="problem based learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="artificial intelligence in education">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="undergraduate students">
+  <data key="d2">10</data>
+</edge>
+<edge source="critical thinking" target="cognitive processes">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="training">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="teaching">
+  <data key="d2">9</data>
+</edge>
+<edge source="critical thinking" target="personnel training">
+  <data key="d2">8</data>
+</edge>
+<edge source="critical thinking" target="supervised learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="difficulty level">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="prompting">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="engineering education">
+  <data key="d2">10</data>
+</edge>
+<edge source="critical thinking" target="simulation">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="decision making">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="cognitive loads">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="article">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="prompt engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="nursing student">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="academic writings">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="academic writing">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="chatbots">
+  <data key="d2">9</data>
+</edge>
+<edge source="critical thinking" target="cooperative learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="writing (composition)">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="generative ai">
+  <data key="d2">21</data>
+</edge>
+<edge source="critical thinking" target="educational technology">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="student motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="student satisfaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="genai literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="digital literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="reflection">
+  <data key="d2">6</data>
+</edge>
+<edge source="critical thinking" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="generative artificial intelligence (gai)">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="creative-thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="efl learners">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="artificial intelligence tools">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="contrastive learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="educational innovation">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="accuracy">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="its applications">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="essays">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="student experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="business education">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="statistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="critical thinking ability">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="ethical technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="university students">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="learning processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="cognitive load">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="collaboration">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="stem education">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="adversarial machine learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="biology">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="introductory courses">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="evidence based practice">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="science instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="technology">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="visual aids">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="experience">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="student engagement">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="cognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="curricula">
+  <data key="d2">5</data>
+</edge>
+<edge source="critical thinking" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="participation">
+  <data key="d2">3</data>
+</edge>
+<edge source="critical thinking" target="genai">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="ai literacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="control groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="design">
+  <data key="d2">4</data>
+</edge>
+<edge source="critical thinking" target="feedback">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="user acceptance">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="integrity">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="gamification">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="autonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="blended learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="cognitive offloading">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="secondary school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="information">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="scientific research">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="communication skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="learning activities">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="inquiry" target="technology integration">
+  <data key="d2">2</data>
+</edge>
+<edge source="inquiry" target="active learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="inquiry" target="generative ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="high school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="skill development">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology integration" target="active learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology integration" target="thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology integration" target="educational technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology integration" target="intelligent tutoring systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="undergraduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="technology integration" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="constructivism (learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="large language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="reflection">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="program effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology integration" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="computer uses in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="high school students">
+  <data key="d2">3</data>
+</edge>
+<edge source="active learning" target="skill development">
+  <data key="d2">4</data>
+</edge>
+<edge source="active learning" target="artificial intelligence tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="feedback">
+  <data key="d2">3</data>
+</edge>
+<edge source="active learning" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="active learning" target="thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="active learning" target="generative adversarial networks">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="generative ai">
+  <data key="d2">3</data>
+</edge>
+<edge source="active learning" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="communication skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="active learning" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer uses in education" target="skill development">
+  <data key="d2">2</data>
+</edge>
+<edge source="creative thinking" target="creative-thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="high school students" target="dialogs (language)">
+  <data key="d2">3</data>
+</edge>
+<edge source="high school students" target="skill development">
+  <data key="d2">3</data>
+</edge>
+<edge source="high school students" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="high school students" target="communication skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="high school students" target="stem education">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="teaching methods">
+  <data key="d2">4</data>
+</edge>
+<edge source="skill development" target="thinking skills">
+  <data key="d2">5</data>
+</edge>
+<edge source="skill development" target="student attitudes">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="program effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="college freshmen">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="english (second language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="second language learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="skill development" target="programming">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="undergraduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="educational technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="instructional effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="generative ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="skill development" target="science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="feedback (response)">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="online">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="performance">
+  <data key="d2">3</data>
+</edge>
+<edge source="instructional effectiveness" target="english (second language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="second language learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="instructional effectiveness" target="learner engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional effectiveness" target="thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="instructional effectiveness" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback (response)" target="learning motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback (response)" target="performance">
+  <data key="d2">3</data>
+</edge>
+<edge source="feedback (response)" target="learner engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback (response)" target="program effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback (response)" target="thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback (response)" target="computer mediated communication">
+  <data key="d2">2</data>
+</edge>
+<edge source="online" target="validity">
+  <data key="d2">2</data>
+</edge>
+<edge source="online" target="english (second language)">
+  <data key="d2">2</data>
+</edge>
+<edge source="online" target="second language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="learning motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="learner engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="beliefs">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="classroom">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="game">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="performance" target="science">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="barriers">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="second language instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="second language learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="english (second language)" target="english">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="learner engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="english (second language)" target="teaching methods">
+  <data key="d2">3</data>
+</edge>
+<edge source="english (second language)" target="thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language learning" target="barriers">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language learning" target="second language instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language learning" target="english">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language learning" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language learning" target="thinking skills">
+  <data key="d2">3</data>
+</edge>
+<edge source="learner engagement" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="barriers" target="learning motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="barriers" target="second language instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="barriers" target="english">
+  <data key="d2">2</data>
+</edge>
+<edge source="barriers" target="educational benefits">
+  <data key="d2">2</data>
+</edge>
+<edge source="barriers" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="second language instruction" target="english">
+  <data key="d2">2</data>
+</edge>
+<edge source="english" target="language learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="english" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="language learning" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="language learning" target="education">
+  <data key="d2">2</data>
+</edge>
+<edge source="peer evaluation" target="peer assessment">
+  <data key="d2">2</data>
+</edge>
+<edge source="peer assessment" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="young adult">
+  <data key="d2">7</data>
+</edge>
+<edge source="human" target="medical education">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="procedures">
+  <data key="d2">6</data>
+</edge>
+<edge source="human" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="male">
+  <data key="d2">11</data>
+</edge>
+<edge source="human" target="education">
+  <data key="d2">9</data>
+</edge>
+<edge source="human" target="humans">
+  <data key="d2">12</data>
+</edge>
+<edge source="human" target="female">
+  <data key="d2">11</data>
+</edge>
+<edge source="human" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="human" target="students">
+  <data key="d2">5</data>
+</edge>
+<edge source="human" target="thinking">
+  <data key="d2">7</data>
+</edge>
+<edge source="human" target="literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="adult">
+  <data key="d2">9</data>
+</edge>
+<edge source="human" target="student">
+  <data key="d2">5</data>
+</edge>
+<edge source="human" target="creativity">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="article">
+  <data key="d2">6</data>
+</edge>
+<edge source="human" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="human" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="teaching">
+  <data key="d2">4</data>
+</edge>
+<edge source="human" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="questionnaire">
+  <data key="d2">5</data>
+</edge>
+<edge source="human" target="human experiment">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="nursing education">
+  <data key="d2">4</data>
+</edge>
+<edge source="human" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="curriculum">
+  <data key="d2">4</data>
+</edge>
+<edge source="human" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="human" target="problem-based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="physiology">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="problem solving">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="human" target="evidence based practice">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="human" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="procedures">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="male">
+  <data key="d2">7</data>
+</edge>
+<edge source="young adult" target="education">
+  <data key="d2">4</data>
+</edge>
+<edge source="young adult" target="humans">
+  <data key="d2">6</data>
+</edge>
+<edge source="young adult" target="female">
+  <data key="d2">7</data>
+</edge>
+<edge source="young adult" target="psychology">
+  <data key="d2">5</data>
+</edge>
+<edge source="young adult" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="thinking">
+  <data key="d2">4</data>
+</edge>
+<edge source="young adult" target="adult">
+  <data key="d2">6</data>
+</edge>
+<edge source="young adult" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="students, nursing">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="education, nursing, baccalaureate">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="nursing education">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="young adult" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="young adult" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="medical education">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="male">
+  <data key="d2">5</data>
+</edge>
+<edge source="procedures" target="education">
+  <data key="d2">5</data>
+</edge>
+<edge source="procedures" target="humans">
+  <data key="d2">6</data>
+</edge>
+<edge source="procedures" target="female">
+  <data key="d2">5</data>
+</edge>
+<edge source="procedures" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="adult">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="nursing education">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="procedures" target="problem-based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="procedures" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="medical education">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="education">
+  <data key="d2">6</data>
+</edge>
+<edge source="male" target="humans">
+  <data key="d2">9</data>
+</edge>
+<edge source="male" target="female">
+  <data key="d2">11</data>
+</edge>
+<edge source="male" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="male" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="thinking">
+  <data key="d2">5</data>
+</edge>
+<edge source="male" target="adult">
+  <data key="d2">9</data>
+</edge>
+<edge source="male" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="article">
+  <data key="d2">4</data>
+</edge>
+<edge source="male" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="male" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="questionnaire">
+  <data key="d2">4</data>
+</edge>
+<edge source="male" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="nursing education">
+  <data key="d2">4</data>
+</edge>
+<edge source="male" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="male" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="male" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="artificial-intelligence">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="medical education">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="humans">
+  <data key="d2">7</data>
+</edge>
+<edge source="education" target="female">
+  <data key="d2">6</data>
+</edge>
+<edge source="education" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="students">
+  <data key="d2">12</data>
+</edge>
+<edge source="education" target="thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="literacy">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="adult">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="student">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="creativity">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="self efficacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="training">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="students, nursing">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="teaching">
+  <data key="d2">6</data>
+</edge>
+<edge source="education" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="higher-order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="education, nursing, baccalaureate">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="nursing education">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="problem-based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="decision making">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="higher education">
+  <data key="d2">6</data>
+</edge>
+<edge source="education" target="reflection">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="artificial intelligence tools">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="ethical technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="generative ai">
+  <data key="d2">6</data>
+</edge>
+<edge source="education" target="educational technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="engineering education">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="education computing">
+  <data key="d2">5</data>
+</edge>
+<edge source="education" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="high educations">
+  <data key="d2">5</data>
+</edge>
+<edge source="education" target="chatbots">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="contrastive learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="adversarial machine learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="curricula">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="personnel training">
+  <data key="d2">4</data>
+</edge>
+<edge source="education" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="chatbot">
+  <data key="d2">2</data>
+</edge>
+<edge source="education" target="technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="education" target="perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="medical education">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="female">
+  <data key="d2">9</data>
+</edge>
+<edge source="humans" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="humans" target="students">
+  <data key="d2">5</data>
+</edge>
+<edge source="humans" target="thinking">
+  <data key="d2">6</data>
+</edge>
+<edge source="humans" target="adult">
+  <data key="d2">7</data>
+</edge>
+<edge source="humans" target="student">
+  <data key="d2">5</data>
+</edge>
+<edge source="humans" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="questionnaire">
+  <data key="d2">4</data>
+</edge>
+<edge source="humans" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="nursing education">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="experiential learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="curriculum">
+  <data key="d2">4</data>
+</edge>
+<edge source="humans" target="problem-based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="physiology">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="humans" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="humans" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="medical education">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="simulation training">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="psychology">
+  <data key="d2">7</data>
+</edge>
+<edge source="female" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="thinking">
+  <data key="d2">5</data>
+</edge>
+<edge source="female" target="adult">
+  <data key="d2">9</data>
+</edge>
+<edge source="female" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="article">
+  <data key="d2">4</data>
+</edge>
+<edge source="female" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="female" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="questionnaire">
+  <data key="d2">4</data>
+</edge>
+<edge source="female" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="nursing education">
+  <data key="d2">4</data>
+</edge>
+<edge source="female" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="curriculum">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="female" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="female" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="students">
+  <data key="d2">4</data>
+</edge>
+<edge source="artificial-intelligence" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="generative ai">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial-intelligence" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="reflection">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative ai" target="federated learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="computational thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="contrastive learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative ai" target="adversarial machine learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="students">
+  <data key="d2">15</data>
+</edge>
+<edge source="generative ai" target="higher education">
+  <data key="d2">5</data>
+</edge>
+<edge source="generative ai" target="educational technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="prompt engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="training">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="chatbots">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative ai" target="thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="critical thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="feedback">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="artificial intelligence tools">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="ethical technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="engineering education">
+  <data key="d2">8</data>
+</edge>
+<edge source="generative ai" target="university students">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="education computing">
+  <data key="d2">5</data>
+</edge>
+<edge source="generative ai" target="high educations">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative ai" target="genai">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="metacognition">
+  <data key="d2">4</data>
+</edge>
+<edge source="generative ai" target="technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="large language models">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="curricula">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="personnel training">
+  <data key="d2">5</data>
+</edge>
+<edge source="generative ai" target="learn+">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="ai literacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="generative ai" target="behavioral research">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="mixed method">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="problem-solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="higher-order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="school">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="cognitive offloading">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="generative ai" target="metacognitives">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="program effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="writing (composition)">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="higher education">
+  <data key="d2">3</data>
+</edge>
+<edge source="reflection" target="undergraduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="reflection" target="instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="program effectiveness" target="stem education">
+  <data key="d2">2</data>
+</edge>
+<edge source="stem education" target="collaborative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="stem education" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="students">
+  <data key="d2">4</data>
+</edge>
+<edge source="collaborative learning" target="behavioral research">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="collaborative learning" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="educational technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="thinking skills" target="higher-order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="intelligent tutoring systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="undergraduate students">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking skills" target="computational linguistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="students">
+  <data key="d2">4</data>
+</edge>
+<edge source="thinking skills" target="graduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="teaching methods">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking skills" target="large language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="student attitudes">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="teachers">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="design">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="reflective thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="biology">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="science instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="student projects">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking skills" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="higher-order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="undergraduate students">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="engineering education">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="educational technology" target="higher education">
+  <data key="d2">4</data>
+</edge>
+<edge source="educational technology" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="student perceptions">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="student engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher-order thinking skills" target="higher order thinking skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="intelligent tutoring systems" target="students">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="learning activities">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="teaching methods">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="computer science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="undergraduate students" target="student experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="undergraduate students" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="instructional design" target="higher education">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching methods" target="achievement">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching methods" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching methods" target="secondary school students">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="students">
+  <data key="d2">5</data>
+</edge>
+<edge source="skills" target="framework">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="behavioral research">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="supervised learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="domain knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="contrastive learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="skills" target="context">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="nursing education">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning" target="adult">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning" target="thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="students">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning" target="psychology">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="nursing education" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="nursing education" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="nursing education" target="adult">
+  <data key="d2">4</data>
+</edge>
+<edge source="nursing education" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="nursing education" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing education" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="model">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="critical thinking skills">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="federated learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="computational thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="computational thinkings">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="contrastive learning">
+  <data key="d2">7</data>
+</edge>
+<edge source="students" target="adversarial machine learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="psychology">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="literacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="adult">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="student">
+  <data key="d2">5</data>
+</edge>
+<edge source="students" target="creativity">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="self efficacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="ai">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="computational linguistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="large language model">
+  <data key="d2">5</data>
+</edge>
+<edge source="students" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="problem-solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="framework">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="motivated strategies">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="condition">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="behavioral research">
+  <data key="d2">6</data>
+</edge>
+<edge source="students" target="education computing">
+  <data key="d2">16</data>
+</edge>
+<edge source="students" target="human-ai interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="problem solving">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="high educations">
+  <data key="d2">10</data>
+</edge>
+<edge source="students" target="higher education">
+  <data key="d2">7</data>
+</edge>
+<edge source="students" target="computer aided instruction">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="learning systems">
+  <data key="d2">9</data>
+</edge>
+<edge source="students" target="teaching">
+  <data key="d2">17</data>
+</edge>
+<edge source="students" target="supervised learning">
+  <data key="d2">5</data>
+</edge>
+<edge source="students" target="language model">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="educational robots">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="domain knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="metacognitive skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="large language models">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="metacognition">
+  <data key="d2">7</data>
+</edge>
+<edge source="students" target="academic writings">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="writing performance">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="motivation">
+  <data key="d2">5</data>
+</edge>
+<edge source="students" target="chatbots">
+  <data key="d2">8</data>
+</edge>
+<edge source="students" target="metadata">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="human computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="metacognitives">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="acquisition">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="teaching effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="deep learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="feedback">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="artificial intelligence tools">
+  <data key="d2">6</data>
+</edge>
+<edge source="students" target="personnel training">
+  <data key="d2">9</data>
+</edge>
+<edge source="students" target="statistics">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="critical thinking ability">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="ethical technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="engineering education">
+  <data key="d2">13</data>
+</edge>
+<edge source="students" target="decision making">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="university students">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="science">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="training">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="student learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="cognitive loads">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="curricula">
+  <data key="d2">10</data>
+</edge>
+<edge source="students" target="knowledge engineering">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="design">
+  <data key="d2">4</data>
+</edge>
+<edge source="students" target="reflective thinking">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="artificial intelligent">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="context">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="learn+">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="experimental groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="ai literacy">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="control groups">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="language">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="learner autonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="mixed method">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="integration">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="qualitative data">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="chatbot">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="design-process">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="design education">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="user centered design">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="teachers'">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="classroom">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="artificial intelligence (ai)">
+  <data key="d2">2</data>
+</edge>
+<edge source="students" target="artificial intelligence technologies">
+  <data key="d2">3</data>
+</edge>
+<edge source="students" target="colleges and universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking skills" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking skills" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking skills" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="critical thinking skills" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="federated learning" target="contrastive learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="federated learning" target="adversarial machine learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="computational thinking" target="computational thinkings">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinking" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinking" target="engineering education">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinking" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinking" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="computational thinkings">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="adversarial machine learning">
+  <data key="d2">4</data>
+</edge>
+<edge source="contrastive learning" target="artificial intelligence tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="teaching">
+  <data key="d2">4</data>
+</edge>
+<edge source="contrastive learning" target="generative adversarial networks">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="cognitive load theory">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="instructional-design">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="chatbots">
+  <data key="d2">4</data>
+</edge>
+<edge source="contrastive learning" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="supervised learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="contrastive learning" target="language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="contrastive learning" target="large language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="adversarial machine learning" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinkings" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational thinkings" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="thinking">
+  <data key="d2">5</data>
+</edge>
+<edge source="psychology" target="adult">
+  <data key="d2">7</data>
+</edge>
+<edge source="psychology" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="article">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="psychology" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="psychology" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="adult">
+  <data key="d2">5</data>
+</edge>
+<edge source="thinking" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="creativity">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="article">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="nursing student">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="students, nursing">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="human experiment">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="education, nursing, baccalaureate">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="problem solving">
+  <data key="d2">3</data>
+</edge>
+<edge source="thinking" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="thinking" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="student">
+  <data key="d2">3</data>
+</edge>
+<edge source="adult" target="creativity">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="article">
+  <data key="d2">4</data>
+</edge>
+<edge source="adult" target="nursing student">
+  <data key="d2">5</data>
+</edge>
+<edge source="adult" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="adult" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="adult" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="adult" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="metacognition">
+  <data key="d2">3</data>
+</edge>
+<edge source="adult" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="adult" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="student" target="university">
+  <data key="d2">3</data>
+</edge>
+<edge source="student" target="physiology">
+  <data key="d2">2</data>
+</edge>
+<edge source="student" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="student" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="problem solving">
+  <data key="d2">4</data>
+</edge>
+<edge source="creativity" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="educational benefits">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="problem-solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="creativity" target="ethics">
+  <data key="d2">3</data>
+</edge>
+<edge source="literacy" target="higher education">
+  <data key="d2">2</data>
+</edge>
+<edge source="self efficacy" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="self efficacy" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="graduate students" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="graduate students" target="student attitudes">
+  <data key="d2">3</data>
+</edge>
+<edge source="student attitudes" target="ethics">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="college freshmen">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="student motivation">
+  <data key="d2">3</data>
+</edge>
+<edge source="student attitudes" target="student experience">
+  <data key="d2">3</data>
+</edge>
+<edge source="student attitudes" target="interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="higher education">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="student attitudes" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="computational linguistics" target="large language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="large language model" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="large language model" target="supervised learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="large language model" target="language model">
+  <data key="d2">4</data>
+</edge>
+<edge source="large language model" target="educational robots">
+  <data key="d2">2</data>
+</edge>
+<edge source="large language model" target="large language models">
+  <data key="d2">3</data>
+</edge>
+<edge source="large language model" target="participation">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="constructivism (learning)">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="digital literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="engineering education">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethics" target="higher education">
+  <data key="d2">3</data>
+</edge>
+<edge source="ethics" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem-solving" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem-solving" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="motivated strategies" target="education computing">
+  <data key="d2">2</data>
+</edge>
+<edge source="motivated strategies" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="education computing">
+  <data key="d2">3</data>
+</edge>
+<edge source="behavioral research" target="problem solving">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="higher education">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="engineering education">
+  <data key="d2">4</data>
+</edge>
+<edge source="behavioral research" target="experimental groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="behavioral research" target="control groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="problem solving">
+  <data key="d2">4</data>
+</edge>
+<edge source="education computing" target="high educations">
+  <data key="d2">8</data>
+</edge>
+<edge source="education computing" target="higher education">
+  <data key="d2">5</data>
+</edge>
+<edge source="education computing" target="computer aided instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="chatbots">
+  <data key="d2">3</data>
+</edge>
+<edge source="education computing" target="artificial intelligence tools">
+  <data key="d2">4</data>
+</edge>
+<edge source="education computing" target="teaching">
+  <data key="d2">7</data>
+</edge>
+<edge source="education computing" target="personnel training">
+  <data key="d2">6</data>
+</edge>
+<edge source="education computing" target="ethical technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="education computing" target="engineering education">
+  <data key="d2">8</data>
+</edge>
+<edge source="education computing" target="decision making">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="curricula">
+  <data key="d2">6</data>
+</edge>
+<edge source="education computing" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="learn+">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="feedback">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="design">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="learning systems">
+  <data key="d2">4</data>
+</edge>
+<edge source="education computing" target="teachers'">
+  <data key="d2">2</data>
+</edge>
+<edge source="education computing" target="artificial intelligence technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="high educations">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="programming">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="problem-based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="student satisfaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="metacognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem solving" target="engineering education">
+  <data key="d2">3</data>
+</edge>
+<edge source="high educations" target="higher education">
+  <data key="d2">5</data>
+</edge>
+<edge source="high educations" target="chatbots">
+  <data key="d2">3</data>
+</edge>
+<edge source="high educations" target="teaching">
+  <data key="d2">5</data>
+</edge>
+<edge source="high educations" target="artificial intelligence tools">
+  <data key="d2">3</data>
+</edge>
+<edge source="high educations" target="personnel training">
+  <data key="d2">4</data>
+</edge>
+<edge source="high educations" target="ethical technology">
+  <data key="d2">4</data>
+</edge>
+<edge source="high educations" target="engineering education">
+  <data key="d2">4</data>
+</edge>
+<edge source="high educations" target="decision making">
+  <data key="d2">2</data>
+</edge>
+<edge source="high educations" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="high educations" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="high educations" target="curricula">
+  <data key="d2">4</data>
+</edge>
+<edge source="high educations" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="student experience">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="ethical technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="higher education" target="engineering education">
+  <data key="d2">3</data>
+</edge>
+<edge source="higher education" target="decision making">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="chatbots">
+  <data key="d2">3</data>
+</edge>
+<edge source="higher education" target="bloom’s taxonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="curricula">
+  <data key="d2">3</data>
+</edge>
+<edge source="higher education" target="training">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="educational innovation">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="artificial intelligence in education">
+  <data key="d2">2</data>
+</edge>
+<edge source="higher education" target="academic writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="perceptions" target="online learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="perceptions" target="student engagement">
+  <data key="d2">2</data>
+</edge>
+<edge source="metacognition" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="metacognition" target="teaching">
+  <data key="d2">2</data>
+</edge>
+<edge source="metacognition" target="human computer interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="metacognition" target="metacognitives">
+  <data key="d2">3</data>
+</edge>
+<edge source="metacognition" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="metacognition" target="metacognitive awareness">
+  <data key="d2">2</data>
+</edge>
+<edge source="metacognition" target="engineering education">
+  <data key="d2">2</data>
+</edge>
+<edge source="persuasive discourse" target="college freshmen">
+  <data key="d2">2</data>
+</edge>
+<edge source="persuasive discourse" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="college freshmen" target="cooperative learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="college freshmen" target="writing (composition)">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="science">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="learning processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="collaboration">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="technological literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="semantics">
+  <data key="d2">2</data>
+</edge>
+<edge source="cooperative learning" target="computer science education">
+  <data key="d2">2</data>
+</edge>
+<edge source="science" target="concept mapping">
+  <data key="d2">2</data>
+</edge>
+<edge source="science" target="classroom">
+  <data key="d2">2</data>
+</edge>
+<edge source="interactive learning environments" target="prompting">
+  <data key="d2">2</data>
+</edge>
+<edge source="prompting" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="prompting" target="difficulty level">
+  <data key="d2">2</data>
+</edge>
+<edge source="article" target="nursing student">
+  <data key="d2">3</data>
+</edge>
+<edge source="article" target="teaching">
+  <data key="d2">3</data>
+</edge>
+<edge source="article" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="article" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="article" target="questionnaire">
+  <data key="d2">3</data>
+</edge>
+<edge source="article" target="human experiment">
+  <data key="d2">3</data>
+</edge>
+<edge source="article" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="article" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="artificial intelligence literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="students, nursing">
+  <data key="d2">3</data>
+</edge>
+<edge source="nursing student" target="quasi experimental study">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="nursing student" target="skill">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="qualitative research">
+  <data key="d2">2</data>
+</edge>
+<edge source="nursing student" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="training">
+  <data key="d2">4</data>
+</edge>
+<edge source="teaching" target="questionnaire">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="human experiment">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="knowledge engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="personnel training">
+  <data key="d2">7</data>
+</edge>
+<edge source="teaching" target="supervised learning">
+  <data key="d2">6</data>
+</edge>
+<edge source="teaching" target="engineering education">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="cognitive loads">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="teaching/learning strategies">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="teaching/learning strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="artificial intelligence tools">
+  <data key="d2">4</data>
+</edge>
+<edge source="teaching" target="feedback">
+  <data key="d2">3</data>
+</edge>
+<edge source="teaching" target="generative adversarial networks">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="learning systems">
+  <data key="d2">6</data>
+</edge>
+<edge source="teaching" target="language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="educational robots">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="domain knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="acquisition">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="teaching effectiveness">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="curricula">
+  <data key="d2">8</data>
+</edge>
+<edge source="teaching" target="cognition">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="teachers'">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching" target="colleges and universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="quasi experimental study" target="controlled study">
+  <data key="d2">2</data>
+</edge>
+<edge source="questionnaire" target="human experiment">
+  <data key="d2">3</data>
+</edge>
+<edge source="questionnaire" target="surveys and questionnaires">
+  <data key="d2">2</data>
+</edge>
+<edge source="questionnaire" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="questionnaire" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence literacy" target="students, nursing">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence literacy" target="education, nursing, baccalaureate">
+  <data key="d2">2</data>
+</edge>
+<edge source="students, nursing" target="education, nursing, baccalaureate">
+  <data key="d2">3</data>
+</edge>
+<edge source="students, nursing" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="education, nursing, baccalaureate" target="curriculum">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="cognitive processes">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="personnel training">
+  <data key="d2">3</data>
+</edge>
+<edge source="training" target="difficulty level">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="engineering education">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="chatbots">
+  <data key="d2">3</data>
+</edge>
+<edge source="training" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="training" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="computer science education" target="problem based learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="problem based learning" target="problem-based learning">
+  <data key="d2">3</data>
+</edge>
+<edge source="problem based learning" target="21st century skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming" target="programming skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming" target="scores">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence in education" target="educational innovation">
+  <data key="d2">2</data>
+</edge>
+<edge source="cognitive processes" target="difficulty level">
+  <data key="d2">3</data>
+</edge>
+<edge source="cognitive processes" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="knowledge engineering">
+  <data key="d2">3</data>
+</edge>
+<edge source="supervised learning" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="language model">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="educational robots">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="domain knowledge">
+  <data key="d2">2</data>
+</edge>
+<edge source="supervised learning" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="difficulty level" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="personnel training">
+  <data key="d2">6</data>
+</edge>
+<edge source="engineering education" target="decision making">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="cognitive loads">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="artificial intelligence tools">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="ethical technology">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="chatbots">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="curricula">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="case-studies">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="experimental groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="control groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="mixed method">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="engineering education" target="design">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="learning systems">
+  <data key="d2">3</data>
+</edge>
+<edge source="engineering education" target="artificial intelligence technologies">
+  <data key="d2">2</data>
+</edge>
+<edge source="simulation" target="decision making">
+  <data key="d2">2</data>
+</edge>
+<edge source="cognitive loads" target="personnel training">
+  <data key="d2">2</data>
+</edge>
+<edge source="cognitive loads" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="artificial intelligence tools">
+  <data key="d2">3</data>
+</edge>
+<edge source="personnel training" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="curricula">
+  <data key="d2">5</data>
+</edge>
+<edge source="personnel training" target="experimental groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="ai literacy">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="control groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="design">
+  <data key="d2">2</data>
+</edge>
+<edge source="personnel training" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="decision making" target="decisions makings">
+  <data key="d2">2</data>
+</edge>
+<edge source="teaching/learning strategies" target="teaching/learning strategy">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence tools" target="generative adversarial networks">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence tools" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence tools" target="learning systems">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence tools" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="artificial intelligence tools" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="feedback" target="classroom">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning systems" target="metacognitive skills">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning systems" target="metacognitives">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning systems" target="curricula">
+  <data key="d2">3</data>
+</edge>
+<edge source="learning systems" target="colleges and universities">
+  <data key="d2">2</data>
+</edge>
+<edge source="language model" target="educational robots">
+  <data key="d2">2</data>
+</edge>
+<edge source="language model" target="large language models">
+  <data key="d2">3</data>
+</edge>
+<edge source="academic writings" target="motivation">
+  <data key="d2">2</data>
+</edge>
+<edge source="academic writings" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="motivation" target="chatbots">
+  <data key="d2">2</data>
+</edge>
+<edge source="motivation" target="language">
+  <data key="d2">2</data>
+</edge>
+<edge source="motivation" target="learner autonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatbots" target="writing performance">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatbots" target="writing">
+  <data key="d2">2</data>
+</edge>
+<edge source="chatbots" target="ethical technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="programming skills" target="scores">
+  <data key="d2">2</data>
+</edge>
+<edge source="human computer interaction" target="metacognitives">
+  <data key="d2">2</data>
+</edge>
+<edge source="physiology" target="university">
+  <data key="d2">2</data>
+</edge>
+<edge source="student engagement" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="cognitive load theory" target="instructional-design">
+  <data key="d2">2</data>
+</edge>
+<edge source="student experience" target="interaction">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethical technology" target="university students">
+  <data key="d2">2</data>
+</edge>
+<edge source="ethical technology" target="curricula">
+  <data key="d2">2</data>
+</edge>
+<edge source="learning processes" target="collaboration">
+  <data key="d2">2</data>
+</edge>
+<edge source="curricula" target="technology">
+  <data key="d2">2</data>
+</edge>
+<edge source="design" target="reflective thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="biology" target="science instruction">
+  <data key="d2">2</data>
+</edge>
+<edge source="university" target="china">
+  <data key="d2">2</data>
+</edge>
+<edge source="bloom's taxonomy" target="bloom’s taxonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="bloom's taxonomy" target="experimental learning">
+  <data key="d2">2</data>
+</edge>
+<edge source="bloom's taxonomy" target="cognitive thinking">
+  <data key="d2">2</data>
+</edge>
+<edge source="technology" target="user acceptance">
+  <data key="d2">2</data>
+</edge>
+<edge source="experimental groups" target="control groups">
+  <data key="d2">2</data>
+</edge>
+<edge source="language" target="learner autonomy">
+  <data key="d2">2</data>
+</edge>
+<edge source="mixed method" target="tools">
+  <data key="d2">2</data>
+</edge>
+<edge source="design education" target="user experience design">
+  <data key="d2">2</data>
+</edge>
+<edge source="design education" target="user centered design">
+  <data key="d2">2</data>
+</edge>
+<edge source="experimental learning" target="cognitive thinking">
+  <data key="d2">2</data>
+</edge>
+</graph></graphml>

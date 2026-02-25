@@ -1,0 +1,66 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#EDE7F6', 'secondaryColor': '#E3F2FD', 'tertiaryColor': '#FBE9E7', 'lineColor': '#37474F', 'fontSize': '13px'}}}%%
+flowchart TB
+    INPUT["<b>Enriched Articles</b><br/>Same corpus for both models"]
+
+    INPUT --> SPLIT
+
+    subgraph SPLIT["Parallel Independent Runs"]
+        direction LR
+        subgraph MA["Model A  (primary)"]
+            MA1["Run Phase 2e<br/><i>Inductive thematic<br/>analysis</i>"]
+            MA2["Run Phase 4b<br/><i>Citation classification</i>"]
+        end
+
+        subgraph MB["Model B  (secondary)"]
+            MB1["Run Phase 2e<br/><i>Inductive thematic<br/>analysis</i>"]
+            MB2["Run Phase 4b<br/><i>Citation classification</i>"]
+        end
+    end
+
+    SPLIT --> TIER["Tier equivalence check<br/><i>Frontier / Strong / Mid / Small</i><br/>Warning if tiers differ"]
+
+    TIER --> COMP
+
+    subgraph COMP["Agreement Metrics Computation"]
+        direction TB
+
+        subgraph IND["Phase 2e — Thematic Agreement"]
+            J1["Jaccard similarity<br/><i>(theme names)</i>"]
+            J2["Jaccard similarity<br/><i>(definitions)</i>"]
+            J3["Greedy 1 : 1<br/>theme matching"]
+            J4["Subtopic overlap"]
+            J5["Grounding score<br/>comparison"]
+        end
+
+        subgraph CIT["Phase 4b — Citation Agreement"]
+            K1["Cohen's κ<br/><i>(citation type)</i>"]
+            K2["Cohen's κ<br/><i>(citation purpose)</i>"]
+            K3["Confusion matrices"]
+            K4["% Agreement<br/><i>(type, purpose, both)</i>"]
+            K5["Top 20<br/>disagreement examples"]
+        end
+    end
+
+    COMP --> REPORT
+
+    subgraph REPORT["Outputs"]
+        direction LR
+        R1["triangulation_report.md<br/><i>Metrics + interpretation</i>"]
+        R2["triangulation_raw.json<br/><i>Full results</i>"]
+        R3["trace_log.json<br/><i>Operations + timing</i>"]
+    end
+
+    %% ── Interpretation threshold ──
+    INTERP["<b>Interpretation</b><br/>Jaccard ≥ 0.60 → substantial<br/>κ ≥ 0.61 → substantial agreement<br/><i>(Landis & Koch, 1977)</i>"]
+    COMP -.-> INTERP
+
+    style INPUT fill:#FFECB3,stroke:#F57F17,stroke-width:2px
+    style SPLIT fill:#FAFAFA,stroke:#455A64,stroke-width:2px
+    style MA fill:#E3F2FD,stroke:#1565C0
+    style MB fill:#FBE9E7,stroke:#BF360C
+    style TIER fill:#F3E5F5,stroke:#6A1B9A
+    style COMP fill:#EDE7F6,stroke:#4527A0,stroke-width:2px
+    style IND fill:#E8EAF6,stroke:#283593
+    style CIT fill:#FFF3E0,stroke:#E65100
+    style REPORT fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+    style INTERP fill:#E0F7FA,stroke:#00838F,stroke-dasharray: 5 5

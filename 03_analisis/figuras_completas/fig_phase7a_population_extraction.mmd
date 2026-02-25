@@ -1,0 +1,67 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#FFF3E0', 'secondaryColor': '#E8F5E9', 'tertiaryColor': '#E3F2FD', 'lineColor': '#37474F', 'fontSize': '13px'}}}%%
+flowchart TB
+    INPUT["<b>Enriched Articles</b><br/>Title + Abstract + Keywords"]
+
+    INPUT --> FILTER["Filter valid abstracts<br/><i>(≥ 50 characters)</i>"]
+
+    FILTER --> CACHE_CHK{"Disk cache<br/>hit?"}
+
+    CACHE_CHK -- "Yes" --> CACHED["Load cached result"]
+    CACHE_CHK -- "No" --> BATCH
+
+    subgraph BATCH["LLM Batch Extraction"]
+        direction TB
+        GROUP["Group ~20 articles<br/>per batch<br/><i>(auto-sized by tokens)</i>"]
+        GROUP --> PROMPT["Structured prompt:<br/>extract 12 fields<br/>per article"]
+        PROMPT --> PARSE["JSON parsing<br/><i>4-step fallback<br/>for truncated responses</i>"]
+    end
+
+    BATCH --> VALID
+
+    subgraph VALID["Validation & Normalization"]
+        direction TB
+        V1["Normalize population_category<br/><i>fuzzy match → 10 categories</i>"]
+        V2["Validate sample_size<br/><i>(must be integer or null)</i>"]
+        V3["Check is_empirical<br/><i>(boolean enforcement)</i>"]
+        V4["Teacher cross-validation<br/><i>(keywords vs. category)</i>"]
+        V1 --> V2 --> V3 --> V4
+    end
+
+    CACHED --> ATTACH
+    VALID --> SAVE_CACHE["Save to disk cache"]
+    SAVE_CACHE --> ATTACH
+
+    ATTACH["Attach <code>population_sample</code><br/>field to each article"]
+
+    ATTACH --> OUTPUTS
+
+    subgraph OUTPUTS["Outputs"]
+        direction LR
+        O1["Updated articles<br/><i>(enriched_articles.json)</i>"]
+        O2["extraction_summary.json<br/><i>Category distribution,<br/>top countries, sample stats</i>"]
+        O3["trace log<br/><i>(per session)</i>"]
+    end
+
+    %% ── Extracted fields ──
+    subgraph FIELDS["12 Extracted Fields per Article"]
+        direction LR
+        F1["population_type<br/>population_category<br/>sample_size"]
+        F2["age_range<br/>educational_level<br/>country"]
+        F3["research_context<br/>study_duration<br/>discipline"]
+        F4["is_empirical<br/>confidence<br/>extraction_status"]
+    end
+
+    ATTACH -.-> FIELDS
+
+    %% ── Population Categories ──
+    CATS["<b>10 Normalized Categories</b><br/>K-12 primary · middle · secondary<br/>HE undergrad · graduate · general<br/>Teacher ed. pre- · in-service<br/>Professional · Not specified"]
+    VALID -.-> CATS
+
+    style INPUT fill:#FFECB3,stroke:#F57F17,stroke-width:2px
+    style BATCH fill:#E3F2FD,stroke:#1565C0,stroke-width:2px
+    style VALID fill:#FFF3E0,stroke:#E65100,stroke-width:2px
+    style OUTPUTS fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+    style FIELDS fill:#F3E5F5,stroke:#7B1FA2,stroke-dasharray: 5 5
+    style CATS fill:#E0F7FA,stroke:#00838F,stroke-dasharray: 5 5
+    style CACHE_CHK fill:#FFF9C4,stroke:#F9A825
+    style CACHED fill:#C8E6C9,stroke:#2E7D32

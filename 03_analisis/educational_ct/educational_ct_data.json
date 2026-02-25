@@ -1,0 +1,243 @@
+{
+  "enrichment_stats": {
+    "total": 330,
+    "levels": {
+      "Higher Education (Undergraduate)": 147,
+      "Higher Education (General/Unspecified)": 92,
+      "Higher Education (Graduate/Postgraduate)": 27,
+      "K-12 (Secondary/High School)": 26,
+      "Not specified / General": 17,
+      "Professional/Continuing Education": 16,
+      "Teacher Education (Pre-service)": 16,
+      "K-12 (Primary/Elementary)": 10,
+      "K-12 (Middle School)": 7,
+      "Teacher Education (In-service)": 2
+    },
+    "ct_dims": {
+      "Critical Thinking (Generic)": 291,
+      "Problem-solving": 80,
+      "Higher-order Thinking (General)": 59,
+      "Self-regulation/Metacognition": 57,
+      "Reflection": 41,
+      "Creative Thinking": 22,
+      "Argumentation": 20,
+      "Evaluation": 17,
+      "Analysis": 14,
+      "Decision-making": 12,
+      "Inference/Reasoning": 7,
+      "Interpretation": 1
+    },
+    "ai_tools": {
+      "Generative AI (Generic)": 275,
+      "ChatGPT": 121,
+      "LLM (Generic)": 30,
+      "AI Chatbot (Generic)": 26,
+      "Copilot": 10,
+      "Gemini/Bard": 8,
+      "Midjourney": 4,
+      "GPT-4": 2,
+      "Perplexity": 2,
+      "Bing Chat": 2,
+      "DALL-E": 2
+    },
+    "designs": {
+      "Experimental": 100,
+      "Quantitative": 78,
+      "Survey": 62,
+      "Mixed Methods": 61,
+      "Qualitative": 58,
+      "Quasi-experimental": 48,
+      "Case Study": 36,
+      "Interview-based": 24,
+      "Action Research": 10,
+      "Content Analysis": 8,
+      "Systematic Review": 1
+    },
+    "level_source": {
+      "regex": 50,
+      "llm": 280
+    }
+  },
+  "level_distribution": {
+    "Higher Education (Undergraduate)": 147,
+    "Higher Education (General/Unspecified)": 92,
+    "Higher Education (Graduate/Postgraduate)": 27,
+    "K-12 (Secondary/High School)": 26,
+    "Not specified / General": 17,
+    "Professional/Continuing Education": 16,
+    "Teacher Education (Pre-service)": 16,
+    "K-12 (Primary/Elementary)": 10,
+    "K-12 (Middle School)": 7,
+    "Teacher Education (In-service)": 2
+  },
+  "crosstab": {
+    "Higher Education (Undergraduate)": {
+      "Critical Thinking (Generic)": 132,
+      "Self-regulation/Metacognition": 24,
+      "Problem-solving": 38,
+      "Higher-order Thinking (General)": 28,
+      "Inference/Reasoning": 2,
+      "Argumentation": 8,
+      "Reflection": 22,
+      "Evaluation": 6,
+      "Creative Thinking": 5,
+      "Decision-making": 5,
+      "Analysis": 3
+    },
+    "Higher Education (General/Unspecified)": {
+      "Critical Thinking (Generic)": 84,
+      "Self-regulation/Metacognition": 13,
+      "Reflection": 5,
+      "Problem-solving": 20,
+      "Inference/Reasoning": 2,
+      "Argumentation": 7,
+      "Higher-order Thinking (General)": 17,
+      "Creative Thinking": 6,
+      "Analysis": 5,
+      "Decision-making": 3,
+      "Evaluation": 5
+    },
+    "Professional/Continuing Education": {
+      "Critical Thinking (Generic)": 15,
+      "Problem-solving": 2,
+      "Higher-order Thinking (General)": 3,
+      "Self-regulation/Metacognition": 3,
+      "Evaluation": 2,
+      "Decision-making": 1,
+      "Reflection": 1,
+      "Analysis": 1
+    },
+    "K-12 (Secondary/High School)": {
+      "Creative Thinking": 5,
+      "Critical Thinking (Generic)": 22,
+      "Reflection": 1,
+      "Higher-order Thinking (General)": 4,
+      "Problem-solving": 8,
+      "Analysis": 2,
+      "Inference/Reasoning": 2,
+      "Evaluation": 1,
+      "Interpretation": 1,
+      "Self-regulation/Metacognition": 2,
+      "Argumentation": 3,
+      "Decision-making": 2
+    },
+    "K-12 (Primary/Elementary)": {
+      "Self-regulation/Metacognition": 1,
+      "Higher-order Thinking (General)": 4,
+      "Critical Thinking (Generic)": 8,
+      "Problem-solving": 2,
+      "Creative Thinking": 1,
+      "Reflection": 2
+    },
+    "K-12 (Middle School)": {
+      "Self-regulation/Metacognition": 1,
+      "Higher-order Thinking (General)": 1,
+      "Critical Thinking (Generic)": 6,
+      "Reflection": 2,
+      "Problem-solving": 2
+    },
+    "Higher Education (Graduate/Postgraduate)": {
+      "Critical Thinking (Generic)": 24,
+      "Evaluation": 2,
+      "Self-regulation/Metacognition": 7,
+      "Reflection": 3,
+      "Problem-solving": 5,
+      "Higher-order Thinking (General)": 4,
+      "Decision-making": 1,
+      "Creative Thinking": 2,
+      "Argumentation": 2,
+      "Analysis": 1
+    },
+    "Not specified / General": {
+      "Self-regulation/Metacognition": 6,
+      "Reflection": 4,
+      "Critical Thinking (Generic)": 11,
+      "Higher-order Thinking (General)": 3,
+      "Problem-solving": 4,
+      "Argumentation": 1,
+      "Creative Thinking": 2,
+      "Inference/Reasoning": 1,
+      "Analysis": 1,
+      "Decision-making": 1
+    },
+    "Teacher Education (Pre-service)": {
+      "Problem-solving": 5,
+      "Higher-order Thinking (General)": 4,
+      "Critical Thinking (Generic)": 14,
+      "Self-regulation/Metacognition": 4,
+      "Creative Thinking": 2,
+      "Argumentation": 1,
+      "Analysis": 1,
+      "Reflection": 3,
+      "Inference/Reasoning": 1,
+      "Evaluation": 1
+    },
+    "Teacher Education (In-service)": {
+      "Evaluation": 1,
+      "Critical Thinking (Generic)": 2
+    }
+  },
+  "sankey_flows": 82,
+  "temporal_year_range": [
+    2009,
+    2026
+  ],
+  "design_combinations": 90,
+  "radar_levels_shown": [],
+  "sample_size_stats": {
+    "n_studies": 168,
+    "median": 66.5,
+    "mean": 144.2,
+    "min": 4,
+    "max": 5637
+  },
+  "top_countries": {
+    "China": 15,
+    "Mexico": 4,
+    "Taiwan": 4,
+    "Indonesia": 3,
+    "Thailand": 3,
+    "Saudi Arabia": 3,
+    "Ukraine": 3,
+    "Colombia": 2,
+    "United Kingdom": 2,
+    "Jordan": 2,
+    "Iran": 2,
+    "Kazakhstan": 2,
+    "Nigeria": 1,
+    "Ghana": 1,
+    "21 countries studying in the UK": 1,
+    "Greece": 1,
+    "Japan": 1,
+    "India": 1,
+    "Kuwait": 1,
+    "Pakistan": 1,
+    "Iran, Iraq, Kuwait, and Egypt": 1,
+    "Peru": 1,
+    "Singapore": 1,
+    "Vietnam": 1,
+    "India (Kerala)": 1
+  },
+  "top_disciplines": {
+    "English as a Foreign Language (EFL)": 6,
+    "English": 6,
+    "design": 5,
+    "English as a Foreign Language": 4,
+    "science": 3,
+    "law": 3,
+    "Computer Science": 3,
+    "science education": 3,
+    "nursing": 2,
+    "engineering": 2,
+    "programming": 2,
+    "organic chemistry": 2,
+    "art education": 2,
+    "medical education": 2,
+    "geography": 2,
+    "Information Systems": 2,
+    "computing": 2,
+    "English writing": 2,
+    "Engineering": 2,
+    "entrepreneurship": 2
+  }
+}

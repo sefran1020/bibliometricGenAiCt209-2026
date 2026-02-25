@@ -1,0 +1,5024 @@
+{
+  "n_refs_analyzed": 7100,
+  "n_concepts": 2819,
+  "n_top_concepts": 30,
+  "top_concepts": [
+    {
+      "name": "Psychology",
+      "frequency": 4247
+    },
+    {
+      "name": "Computer science",
+      "frequency": 4201
+    },
+    {
+      "name": "Mathematics education",
+      "frequency": 2965
+    },
+    {
+      "name": "Pedagogy",
+      "frequency": 1361
+    },
+    {
+      "name": "Artificial intelligence",
+      "frequency": 1322
+    },
+    {
+      "name": "Knowledge management",
+      "frequency": 776
+    },
+    {
+      "name": "Sociology",
+      "frequency": 763
+    },
+    {
+      "name": "Multimedia",
+      "frequency": 644
+    },
+    {
+      "name": "Cognition",
+      "frequency": 617
+    },
+    {
+      "name": "Medical education",
+      "frequency": 617
+    },
+    {
+      "name": "Engineering ethics",
+      "frequency": 595
+    },
+    {
+      "name": "Human–computer interaction",
+      "frequency": 579
+    },
+    {
+      "name": "Context (archaeology)",
+      "frequency": 565
+    },
+    {
+      "name": "Process (computing)",
+      "frequency": 563
+    },
+    {
+      "name": "Critical thinking",
+      "frequency": 536
+    },
+    {
+      "name": "Data science",
+      "frequency": 517
+    },
+    {
+      "name": "Cognitive psychology",
+      "frequency": 507
+    },
+    {
+      "name": "Generative grammar",
+      "frequency": 505
+    },
+    {
+      "name": "Social psychology",
+      "frequency": 487
+    },
+    {
+      "name": "Educational technology",
+      "frequency": 398
+    },
+    {
+      "name": "Cognitive science",
+      "frequency": 389
+    },
+    {
+      "name": "Curriculum",
+      "frequency": 377
+    },
+    {
+      "name": "Perception",
+      "frequency": 373
+    },
+    {
+      "name": "Higher education",
+      "frequency": 368
+    },
+    {
+      "name": "Medicine",
+      "frequency": 357
+    },
+    {
+      "name": "Test (biology)",
+      "frequency": 307
+    },
+    {
+      "name": "Epistemology",
+      "frequency": 305
+    },
+    {
+      "name": "Creativity",
+      "frequency": 301
+    },
+    {
+      "name": "Political science",
+      "frequency": 293
+    },
+    {
+      "name": "Quality (philosophy)",
+      "frequency": 281
+    }
+  ],
+  "rpys": {
+    "peak_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "total_refs": 7100,
+    "year_range": [
+      1952,
+      2025
+    ],
+    "deviation_std": 66.29
+  },
+  "heatmap": {
+    "n_concepts": 30,
+    "year_range": [
+      1952,
+      2025
+    ]
+  },
+  "lifecycles": [
+    {
+      "concept": "Psychology",
+      "emergence_year": 1952,
+      "growth_year": 2004,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 4247,
+      "max_annual": 774
+    },
+    {
+      "concept": "Computer science",
+      "emergence_year": 1956,
+      "growth_year": 2009,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 4201,
+      "max_annual": 854
+    },
+    {
+      "concept": "Mathematics education",
+      "emergence_year": 1962,
+      "growth_year": 2008,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 2965,
+      "max_annual": 562
+    },
+    {
+      "concept": "Pedagogy",
+      "emergence_year": 1962,
+      "growth_year": 2006,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 1361,
+      "max_annual": 224
+    },
+    {
+      "concept": "Artificial intelligence",
+      "emergence_year": 1970,
+      "growth_year": 2015,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 1322,
+      "max_annual": 348
+    },
+    {
+      "concept": "Knowledge management",
+      "emergence_year": 1989,
+      "growth_year": 2013,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 776,
+      "max_annual": 181
+    },
+    {
+      "concept": "Sociology",
+      "emergence_year": 1959,
+      "growth_year": 2002,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 763,
+      "max_annual": 130
+    },
+    {
+      "concept": "Multimedia",
+      "emergence_year": 1966,
+      "growth_year": 2010,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 644,
+      "max_annual": 138
+    },
+    {
+      "concept": "Cognition",
+      "emergence_year": 1956,
+      "growth_year": 1999,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 617,
+      "max_annual": 62
+    },
+    {
+      "concept": "Medical education",
+      "emergence_year": 1982,
+      "growth_year": 2010,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 617,
+      "max_annual": 114
+    },
+    {
+      "concept": "Engineering ethics",
+      "emergence_year": 1968,
+      "growth_year": 2013,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 595,
+      "max_annual": 181
+    },
+    {
+      "concept": "Human–computer interaction",
+      "emergence_year": 1981,
+      "growth_year": 2007,
+      "peak_year": 2024,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 579,
+      "max_annual": 132
+    },
+    {
+      "concept": "Context (archaeology)",
+      "emergence_year": 1984,
+      "growth_year": 2009,
+      "peak_year": 2023,
+      "decline_year": 2023,
+      "last_year": 2025,
+      "total_refs": 565,
+      "max_annual": 120
+    },
+    {
+      "concept": "Process (computing)",
+      "emergence_year": 1984,
+      "growth_year": 2008,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 563,
+      "max_annual": 125
+    },
+    {
+      "concept": "Critical thinking",
+      "emergence_year": 1962,
+      "growth_year": 2008,
+      "peak_year": 2023,
+      "decline_year": 2024,
+      "last_year": 2025,
+      "total_refs": 536,
+      "max_annual": 88
+    }
+  ],
+  "seminal_works": {
+    "n_rows": 508,
+    "rows": [
+      {
+        "concept": "Psychology",
+        "decade": "1950s",
+        "year": 1957,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 23178,
+        "openalex_id": "https://openalex.org/W4300107936"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Miller",
+        "title": "The magical number seven, plus or minus two: Some limits on our capacity for pro",
+        "cited_by_count": 17209,
+        "openalex_id": "https://openalex.org/W2579555219"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1950s",
+        "year": 1958,
+        "first_author": "Newcomb",
+        "title": "The Psychology of Interpersonal Relations.",
+        "cited_by_count": 11956,
+        "openalex_id": "https://openalex.org/W1986936900"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Glaser",
+        "title": "The Discovery of Grounded Theory; Strategies for Qualitative Research",
+        "cited_by_count": 38740,
+        "openalex_id": "https://openalex.org/W2146691185"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Vygotsky",
+        "title": "Thought and language",
+        "cited_by_count": 16886,
+        "openalex_id": "https://openalex.org/W1584697775"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 4672,
+        "openalex_id": "https://openalex.org/W1622896514"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53842,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Larasati",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+        "cited_by_count": 41103,
+        "openalex_id": "https://openalex.org/W4292808503"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Kytle",
+        "title": "Social Learning Theory.",
+        "cited_by_count": 25678,
+        "openalex_id": "https://openalex.org/W1550621568"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Muller",
+        "title": "Statistical Power Analysis for the Behavioral Sciences",
+        "cited_by_count": 83851,
+        "openalex_id": "https://openalex.org/W4300870773"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Davis",
+        "title": "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information ",
+        "cited_by_count": 61217,
+        "openalex_id": "https://openalex.org/W1791587663"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Anderson",
+        "title": "Structural equation modeling in practice: A review and recommended two-step appr",
+        "cited_by_count": 38956,
+        "openalex_id": "https://openalex.org/W2122912498"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Ajzen",
+        "title": "The theory of planned behavior",
+        "cited_by_count": 81010,
+        "openalex_id": "https://openalex.org/W2099697766"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Qualitative Data Analysis: An Expanded Sourcebook",
+        "cited_by_count": 45597,
+        "openalex_id": "https://openalex.org/W1556808170"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Cohen",
+        "title": "A power primer.",
+        "cited_by_count": 41152,
+        "openalex_id": "https://openalex.org/W2037557484"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 168887,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Podsakoff",
+        "title": "Common method biases in behavioral research: A critical review of the literature",
+        "cited_by_count": 72284,
+        "openalex_id": "https://openalex.org/W2106096361"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Tong",
+        "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item chec",
+        "cited_by_count": 37546,
+        "openalex_id": "https://openalex.org/W2138664283"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Tabri",
+        "title": "Principles and Practice of Structural Equation Modeling",
+        "cited_by_count": 26053,
+        "openalex_id": "https://openalex.org/W2118338381"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Cohen",
+        "title": "Statistical Power Analysis for the Behavioral Sciences",
+        "cited_by_count": 21663,
+        "openalex_id": "https://openalex.org/W4299627282"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 18338,
+        "openalex_id": "https://openalex.org/W1966114254"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Unknown",
+        "title": "The Psychology of Learning and Motivation",
+        "cited_by_count": 5068,
+        "openalex_id": "https://openalex.org/W4207080468"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Ryan",
+        "title": "Intrinsic and extrinsic motivation from a self-determination theory perspective:",
+        "cited_by_count": 4471,
+        "openalex_id": "https://openalex.org/W3016249157"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives: The Classification of Educational Goals, Han",
+        "cited_by_count": 9380,
+        "openalex_id": "https://openalex.org/W2573894086"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1960s",
+        "year": 1963,
+        "first_author": "McGuire",
+        "title": "THE STRUCTURE OF SCIENTIFIC REVOLUTIONS",
+        "cited_by_count": 8499,
+        "openalex_id": "https://openalex.org/W2751624169"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 4672,
+        "openalex_id": "https://openalex.org/W1622896514"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Weizenbaum",
+        "title": "ELIZA—a computer program for the study of natural language communication between",
+        "cited_by_count": 4020,
+        "openalex_id": "https://openalex.org/W4236521339"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Landis",
+        "title": "The Measurement of Observer Agreement for Categorical Data",
+        "cited_by_count": 76176,
+        "openalex_id": "https://openalex.org/W2164777277"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1970,
+        "first_author": "Brislin",
+        "title": "Back-Translation for Cross-Cultural Research",
+        "cited_by_count": 12641,
+        "openalex_id": "https://openalex.org/W2157575844"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1972,
+        "first_author": "Ary",
+        "title": "Introduction to research in education",
+        "cited_by_count": 7491,
+        "openalex_id": "https://openalex.org/W1590937613"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Muller",
+        "title": "Statistical Power Analysis for the Behavioral Sciences",
+        "cited_by_count": 83851,
+        "openalex_id": "https://openalex.org/W4300870773"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1981,
+        "first_author": "Fornell",
+        "title": "Evaluating Structural Equation Models with Unobservable Variables and Measuremen",
+        "cited_by_count": 63647,
+        "openalex_id": "https://openalex.org/W4235678817"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Davis",
+        "title": "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information ",
+        "cited_by_count": 61217,
+        "openalex_id": "https://openalex.org/W1791587663"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Chaiklin",
+        "title": "Case Study Research: Design and Methods",
+        "cited_by_count": 39925,
+        "openalex_id": "https://openalex.org/W2006479099"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Boyatzis",
+        "title": "Transforming Qualitative Information: Thematic Analysis and Code Development",
+        "cited_by_count": 13632,
+        "openalex_id": "https://openalex.org/W1951008065"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Kanwisher",
+        "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Fa",
+        "cited_by_count": 7852,
+        "openalex_id": "https://openalex.org/W2123341385"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Faul",
+        "title": "G*Power 3: A flexible statistical power analysis program for the social, behavio",
+        "cited_by_count": 60806,
+        "openalex_id": "https://openalex.org/W2087484885"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Venkatesh",
+        "title": "User Acceptance of Information Technology: Toward A Unified View1",
+        "cited_by_count": 40010,
+        "openalex_id": "https://openalex.org/W2100379340"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Tong",
+        "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item chec",
+        "cited_by_count": 37546,
+        "openalex_id": "https://openalex.org/W2138664283"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Bates",
+        "title": "Fitting Linear Mixed-Effects Models Using<b>lme4</b>",
+        "cited_by_count": 80896,
+        "openalex_id": "https://openalex.org/W1951724000"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Devlin",
+        "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Con",
+        "cited_by_count": 45246,
+        "openalex_id": "https://openalex.org/W2896457183"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Hayes",
+        "title": "Introduction to Mediation, Moderation, and Conditional Process Analysis: A Regre",
+        "cited_by_count": 45124,
+        "openalex_id": "https://openalex.org/W1849190772"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Vaswani",
+        "title": "MizAR 60 for Mizar 50",
+        "cited_by_count": 72601,
+        "openalex_id": "https://openalex.org/W4385245566"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2025,
+        "first_author": "Saldaña",
+        "title": "The Coding Manual for Qualitative Researchers",
+        "cited_by_count": 17847,
+        "openalex_id": "https://openalex.org/W1803273808"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Brown",
+        "title": "Evaluating the Effectiveness of Large Language Models in Representing Textual De",
+        "cited_by_count": 14095,
+        "openalex_id": "https://openalex.org/W4292779060"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Wallach",
+        "title": "Torrance Tests of Creative Thinking: Norms -- Technical Manual",
+        "cited_by_count": 850,
+        "openalex_id": "https://openalex.org/W2318160544"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Skinner",
+        "title": "Teaching Science in High School— What Is Wrong?",
+        "cited_by_count": 43,
+        "openalex_id": "https://openalex.org/W2005886298"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ahern",
+        "title": "There May Be Many Answers",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2800791832"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Marton",
+        "title": "ON QUALITATIVE DIFFERENCES IN LEARNING: I—OUTCOME AND PROCESS*",
+        "cited_by_count": 4496,
+        "openalex_id": "https://openalex.org/W1975912968"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Sinclair",
+        "title": "Towards an analysis of discourse : the English used by teachers and pupils",
+        "cited_by_count": 1970,
+        "openalex_id": "https://openalex.org/W2084522697"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Moore",
+        "title": "Science of Education and the Psychology of the Child",
+        "cited_by_count": 1910,
+        "openalex_id": "https://openalex.org/W1606308705"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17762,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Dewey",
+        "title": "Experience and Education",
+        "cited_by_count": 13347,
+        "openalex_id": "https://openalex.org/W2075355359"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Pintrich",
+        "title": "Motivational and self-regulated learning components of classroom academic perfor",
+        "cited_by_count": 7639,
+        "openalex_id": "https://openalex.org/W2106760415"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Black",
+        "title": "Assessment and Classroom Learning",
+        "cited_by_count": 7443,
+        "openalex_id": "https://openalex.org/W1967555382"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Hake",
+        "title": "Interactive-engagement versus traditional methods: A six-thousand-student survey",
+        "cited_by_count": 5768,
+        "openalex_id": "https://openalex.org/W2008785686"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25672,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 9267,
+        "openalex_id": "https://openalex.org/W2123184471"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Creswell",
+        "title": "Determining Validity in Qualitative Inquiry",
+        "cited_by_count": 8829,
+        "openalex_id": "https://openalex.org/W2150374398"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Taber",
+        "title": "The Use of Cronbach’s Alpha When Developing and Reporting Research Instruments i",
+        "cited_by_count": 9513,
+        "openalex_id": "https://openalex.org/W2623703952"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Zawacki‐Richter",
+        "title": "Systematic review of research on artificial intelligence applications in higher ",
+        "cited_by_count": 4267,
+        "openalex_id": "https://openalex.org/W2981863007"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Sams",
+        "title": "Flip Your Classroom: Reach Every Student in Every Class Every Day",
+        "cited_by_count": 3851,
+        "openalex_id": "https://openalex.org/W228428956"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Flavell",
+        "title": "Metacognitive Aspects of Problem Solving",
+        "cited_by_count": 2778,
+        "openalex_id": "https://openalex.org/W48809960"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Rapanta",
+        "title": "Online University Teaching During and After the Covid-19 Crisis: Refocusing Teac",
+        "cited_by_count": 1989,
+        "openalex_id": "https://openalex.org/W3042009104"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Blyth",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 1115,
+        "openalex_id": "https://openalex.org/W2326141067"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Wallach",
+        "title": "Torrance Tests of Creative Thinking: Norms -- Technical Manual",
+        "cited_by_count": 850,
+        "openalex_id": "https://openalex.org/W2318160544"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ennis",
+        "title": "A Concept of Critical Thinking.",
+        "cited_by_count": 630,
+        "openalex_id": "https://openalex.org/W1937956958"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Sinclair",
+        "title": "Towards an analysis of discourse : the English used by teachers and pupils",
+        "cited_by_count": 1970,
+        "openalex_id": "https://openalex.org/W2084522697"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1971,
+        "first_author": "Moore",
+        "title": "Science of Education and the Psychology of the Child",
+        "cited_by_count": 1910,
+        "openalex_id": "https://openalex.org/W1606308705"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Binnick",
+        "title": "Towards an analysis of discourse: The English used by teachers and pupils",
+        "cited_by_count": 1693,
+        "openalex_id": "https://openalex.org/W2607589791"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17762,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Dewey",
+        "title": "Experience and Education",
+        "cited_by_count": 13347,
+        "openalex_id": "https://openalex.org/W2075355359"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31037,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Pintrich",
+        "title": "Motivational and self-regulated learning components of classroom academic perfor",
+        "cited_by_count": 7639,
+        "openalex_id": "https://openalex.org/W2106760415"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Rogoff",
+        "title": "Apprenticeship in Thinking",
+        "cited_by_count": 4521,
+        "openalex_id": "https://openalex.org/W4388250340"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 9267,
+        "openalex_id": "https://openalex.org/W2123184471"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Creswell",
+        "title": "Determining Validity in Qualitative Inquiry",
+        "cited_by_count": 8829,
+        "openalex_id": "https://openalex.org/W2150374398"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6761,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Zawacki‐Richter",
+        "title": "Systematic review of research on artificial intelligence applications in higher ",
+        "cited_by_count": 4267,
+        "openalex_id": "https://openalex.org/W2981863007"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Sams",
+        "title": "Flip Your Classroom: Reach Every Student in Every Class Every Day",
+        "cited_by_count": 3851,
+        "openalex_id": "https://openalex.org/W228428956"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Michelene",
+        "title": "The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes",
+        "cited_by_count": 2364,
+        "openalex_id": "https://openalex.org/W2108617939"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Lo",
+        "title": "What Is the Impact of ChatGPT on Education? A Rapid Review of the Literature",
+        "cited_by_count": 1582,
+        "openalex_id": "https://openalex.org/W4366420437"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Rudolph",
+        "title": "ChatGPT: Bullshit spewer or the end of traditional assessments in higher educati",
+        "cited_by_count": 1560,
+        "openalex_id": "https://openalex.org/W4317910584"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1970s",
+        "year": 1970,
+        "first_author": "Brislin",
+        "title": "Back-Translation for Cross-Cultural Research",
+        "cited_by_count": 12641,
+        "openalex_id": "https://openalex.org/W2157575844"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Schneider",
+        "title": "Controlled and automatic human information processing: I. Detection, search, and",
+        "cited_by_count": 5708,
+        "openalex_id": "https://openalex.org/W2013068849"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Pask",
+        "title": "Conversation, Cognition and Learning",
+        "cited_by_count": 416,
+        "openalex_id": "https://openalex.org/W2965968314"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Rumelhart",
+        "title": "Parallel Distributed Processing",
+        "cited_by_count": 15259,
+        "openalex_id": "https://openalex.org/W4300402905"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Sweller",
+        "title": "Cognitive Load During Problem Solving: Effects on Learning",
+        "cited_by_count": 7509,
+        "openalex_id": "https://openalex.org/W2130736456"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Anderson",
+        "title": "Intelligent Tutoring Systems",
+        "cited_by_count": 3099,
+        "openalex_id": "https://openalex.org/W2136208491"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "John",
+        "title": "The Big Five Trait taxonomy: History, measurement, and theoretical perspectives.",
+        "cited_by_count": 7820,
+        "openalex_id": "https://openalex.org/W1641003075"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Wooldridge",
+        "title": "Intelligent agents: theory and practice",
+        "cited_by_count": 6530,
+        "openalex_id": "https://openalex.org/W2124344619"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Corbett",
+        "title": "Knowledge tracing: Modeling the acquisition of procedural knowledge",
+        "cited_by_count": 2016,
+        "openalex_id": "https://openalex.org/W2015040676"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Papineni",
+        "title": "BLEU",
+        "cited_by_count": 20797,
+        "openalex_id": "https://openalex.org/W2101105183"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Unknown",
+        "title": "Advances in Neural Information Processing Systems 19",
+        "cited_by_count": 15615,
+        "openalex_id": "https://openalex.org/W2990138404"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Sebastiani",
+        "title": "Machine learning in automated text categorization",
+        "cited_by_count": 7833,
+        "openalex_id": "https://openalex.org/W2118020653"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Devlin",
+        "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Con",
+        "cited_by_count": 45246,
+        "openalex_id": "https://openalex.org/W2896457183"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Pennington",
+        "title": "Glove: Global Vectors for Word Representation",
+        "cited_by_count": 33159,
+        "openalex_id": "https://openalex.org/W2250539671"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Hair",
+        "title": "When to use and how to report the results of PLS-SEM",
+        "cited_by_count": 21403,
+        "openalex_id": "https://openalex.org/W2905811773"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Vaswani",
+        "title": "MizAR 60 for Mizar 50",
+        "cited_by_count": 72601,
+        "openalex_id": "https://openalex.org/W4385245566"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Brown",
+        "title": "Evaluating the Effectiveness of Large Language Models in Representing Textual De",
+        "cited_by_count": 14095,
+        "openalex_id": "https://openalex.org/W4292779060"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Goodfellow",
+        "title": "Generative adversarial networks",
+        "cited_by_count": 12586,
+        "openalex_id": "https://openalex.org/W3096831136"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Davis",
+        "title": "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information ",
+        "cited_by_count": 61217,
+        "openalex_id": "https://openalex.org/W1791587663"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Davis",
+        "title": "User Acceptance of Computer Technology: A Comparison of Two Theoretical Models",
+        "cited_by_count": 24906,
+        "openalex_id": "https://openalex.org/W2033943395"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Edmondson",
+        "title": "Psychological Safety and Learning Behavior in Work Teams",
+        "cited_by_count": 9800,
+        "openalex_id": "https://openalex.org/W2156435103"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Compeau",
+        "title": "Computer Self-Efficacy: Development of a Measure and Initial Test",
+        "cited_by_count": 6111,
+        "openalex_id": "https://openalex.org/W2126512988"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Goodhue",
+        "title": "Task-Technology Fit and Individual Performance",
+        "cited_by_count": 5532,
+        "openalex_id": "https://openalex.org/W1587451402"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Venkatesh",
+        "title": "User Acceptance of Information Technology: Toward A Unified View1",
+        "cited_by_count": 40010,
+        "openalex_id": "https://openalex.org/W2100379340"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 9267,
+        "openalex_id": "https://openalex.org/W2123184471"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6761,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Chen",
+        "title": "Business Intelligence and Analytics: From Big Data to Big Impact",
+        "cited_by_count": 5851,
+        "openalex_id": "https://openalex.org/W2141975087"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Hamari",
+        "title": "Does Gamification Work? -- A Literature Review of Empirical Studies on Gamificat",
+        "cited_by_count": 4627,
+        "openalex_id": "https://openalex.org/W1998933811"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Dwivedi",
+        "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challen",
+        "cited_by_count": 3684,
+        "openalex_id": "https://openalex.org/W2969625533"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Kasneci",
+        "title": "ChatGPT for good? On opportunities and challenges of large language models for e",
+        "cited_by_count": 4062,
+        "openalex_id": "https://openalex.org/W4323655724"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3200,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Knowledge management",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Chen",
+        "title": "Artificial Intelligence in Education: A Review",
+        "cited_by_count": 3037,
+        "openalex_id": "https://openalex.org/W3017131514"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1950s",
+        "year": 1959,
+        "first_author": "Mills",
+        "title": "The Sociological Imagination",
+        "cited_by_count": 8166,
+        "openalex_id": "https://openalex.org/W2135679398"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1960s",
+        "year": 1967,
+        "first_author": "Rose",
+        "title": "The Social Construction of Reality",
+        "cited_by_count": 13947,
+        "openalex_id": "https://openalex.org/W2023116690"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Blyth",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 1115,
+        "openalex_id": "https://openalex.org/W2326141067"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ennis",
+        "title": "A Concept of Critical Thinking.",
+        "cited_by_count": 630,
+        "openalex_id": "https://openalex.org/W1937956958"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Kytle",
+        "title": "Social Learning Theory.",
+        "cited_by_count": 25678,
+        "openalex_id": "https://openalex.org/W1550621568"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Pierce",
+        "title": "Social Learning Theory",
+        "cited_by_count": 9747,
+        "openalex_id": "https://openalex.org/W4243846760"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Wood",
+        "title": "THE ROLE OF TUTORING IN PROBLEM SOLVING <sup>*</sup>",
+        "cited_by_count": 8014,
+        "openalex_id": "https://openalex.org/W1970209023"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Haraway",
+        "title": "Situated Knowledges: The Science Question in Feminism and the Privilege of Parti",
+        "cited_by_count": 16635,
+        "openalex_id": "https://openalex.org/W3146083582"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Dewey",
+        "title": "Experience and Education",
+        "cited_by_count": 13347,
+        "openalex_id": "https://openalex.org/W2075355359"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Qualitative Data Analysis: An Expanded Sourcebook",
+        "cited_by_count": 45597,
+        "openalex_id": "https://openalex.org/W1556808170"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31037,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Wenger",
+        "title": "Communities of Practice",
+        "cited_by_count": 21283,
+        "openalex_id": "https://openalex.org/W4210702550"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 168887,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Charmaz",
+        "title": "Constructing grounded theory : a practical guide through qualitative analysis",
+        "cited_by_count": 18755,
+        "openalex_id": "https://openalex.org/W1605824561"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Latour",
+        "title": "Reassembling the Social",
+        "cited_by_count": 14692,
+        "openalex_id": "https://openalex.org/W4388174267"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Lewis",
+        "title": "Qualitative Inquiry and Research Design: Choosing Among Five Approaches",
+        "cited_by_count": 22230,
+        "openalex_id": "https://openalex.org/W2149868499"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Gioia",
+        "title": "Seeking Qualitative Rigor in Inductive Research",
+        "cited_by_count": 10960,
+        "openalex_id": "https://openalex.org/W2002554683"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Saunders",
+        "title": "Saturation in qualitative research: exploring its conceptualization and operatio",
+        "cited_by_count": 10547,
+        "openalex_id": "https://openalex.org/W2754799758"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Braun",
+        "title": "Conceptual and design thinking for thematic analysis.",
+        "cited_by_count": 3389,
+        "openalex_id": "https://openalex.org/W3154463802"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3200,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Weizenbaum",
+        "title": "ELIZA—a computer program for the study of natural language communication between",
+        "cited_by_count": 4020,
+        "openalex_id": "https://openalex.org/W4236521339"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1980s",
+        "year": 1981,
+        "first_author": "Malone",
+        "title": "What Makes Things Fun to Learn? A Study of Intrinsically Motivating Computer Gam",
+        "cited_by_count": 436,
+        "openalex_id": "https://openalex.org/W1520782643"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Lepper",
+        "title": "Socializing the Intelligent Tutor: Bringing Empathy to Computer Tutors",
+        "cited_by_count": 127,
+        "openalex_id": "https://openalex.org/W1550902376"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Garrison",
+        "title": "Critical Inquiry in a Text-Based Environment: Computer Conferencing in Higher Ed",
+        "cited_by_count": 6198,
+        "openalex_id": "https://openalex.org/W2014858765"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Mayer",
+        "title": "For whom is a picture worth a thousand words? Extensions of a dual-coding theory",
+        "cited_by_count": 1117,
+        "openalex_id": "https://openalex.org/W2133318677"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Brusilovsky",
+        "title": "ELM-ART: An intelligent tutoring system on world wide web",
+        "cited_by_count": 502,
+        "openalex_id": "https://openalex.org/W1644672739"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Mayer",
+        "title": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+        "cited_by_count": 3929,
+        "openalex_id": "https://openalex.org/W2126153334"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Burdea",
+        "title": "Virtual Reality Technology",
+        "cited_by_count": 2279,
+        "openalex_id": "https://openalex.org/W1988455886"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Moreno",
+        "title": "The Case for Social Agency in Computer-Based Teaching: Do Students Learn More De",
+        "cited_by_count": 884,
+        "openalex_id": "https://openalex.org/W2035546865"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Kapp",
+        "title": "The Gamification of Learning and Instruction: Game-based Methods and Strategies ",
+        "cited_by_count": 3779,
+        "openalex_id": "https://openalex.org/W48268975"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "VanLehn",
+        "title": "The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and ",
+        "cited_by_count": 1783,
+        "openalex_id": "https://openalex.org/W2051339053"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gikas",
+        "title": "Mobile computing devices in higher education: Student perspectives on learning w",
+        "cited_by_count": 1331,
+        "openalex_id": "https://openalex.org/W2059604126"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Chen",
+        "title": "Artificial Intelligence in Education: A Review",
+        "cited_by_count": 3037,
+        "openalex_id": "https://openalex.org/W3017131514"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Pavlik",
+        "title": "Collaborating With ChatGPT: Considering the Implications of Generative Artificia",
+        "cited_by_count": 859,
+        "openalex_id": "https://openalex.org/W4313678819"
+      },
+      {
+        "concept": "Multimedia",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Smutný",
+        "title": "Chatbots for learning: A review of educational chatbots for the Facebook Messeng",
+        "cited_by_count": 697,
+        "openalex_id": "https://openalex.org/W3009335665"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1950s",
+        "year": 1957,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 23178,
+        "openalex_id": "https://openalex.org/W4300107936"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives: The Classification of Educational Goals, Han",
+        "cited_by_count": 9380,
+        "openalex_id": "https://openalex.org/W2573894086"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 4672,
+        "openalex_id": "https://openalex.org/W1622896514"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Blyth",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 1115,
+        "openalex_id": "https://openalex.org/W2326141067"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Bandura",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+        "cited_by_count": 10494,
+        "openalex_id": "https://openalex.org/W2179683524"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Flavell",
+        "title": "Metacognition and cognitive monitoring: A new area of cognitive–developmental in",
+        "cited_by_count": 9452,
+        "openalex_id": "https://openalex.org/W2093950336"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Schneider",
+        "title": "Controlled and automatic human information processing: I. Detection, search, and",
+        "cited_by_count": 5708,
+        "openalex_id": "https://openalex.org/W2013068849"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Rumelhart",
+        "title": "Parallel Distributed Processing",
+        "cited_by_count": 15259,
+        "openalex_id": "https://openalex.org/W4300402905"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Sweller",
+        "title": "Cognitive Load During Problem Solving: Effects on Learning",
+        "cited_by_count": 7509,
+        "openalex_id": "https://openalex.org/W2130736456"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Ekman",
+        "title": "An argument for basic emotions",
+        "cited_by_count": 9089,
+        "openalex_id": "https://openalex.org/W1966797434"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Bandura",
+        "title": "Perceived Self-Efficacy in Cognitive Development and Functioning",
+        "cited_by_count": 7459,
+        "openalex_id": "https://openalex.org/W2021765444"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Bandura",
+        "title": "Social cognitive theory of self-regulation",
+        "cited_by_count": 6369,
+        "openalex_id": "https://openalex.org/W2062121040"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Podsakoff",
+        "title": "Common method biases in behavioral research: A critical review of the literature",
+        "cited_by_count": 72284,
+        "openalex_id": "https://openalex.org/W2106096361"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Anderson",
+        "title": "A taxonomy for learning, teaching, and assessing : a revision of Bloom's taxonom",
+        "cited_by_count": 14021,
+        "openalex_id": "https://openalex.org/W2116817443"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Fredricks",
+        "title": "School Engagement: Potential of the Concept, State of the Evidence",
+        "cited_by_count": 11165,
+        "openalex_id": "https://openalex.org/W2169570446"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 18338,
+        "openalex_id": "https://openalex.org/W1966114254"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Anderson",
+        "title": "The Architecture of Cognition",
+        "cited_by_count": 6789,
+        "openalex_id": "https://openalex.org/W1708874574"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Christenson",
+        "title": "Handbook of Research on Student Engagement",
+        "cited_by_count": 2917,
+        "openalex_id": "https://openalex.org/W2588855640"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Eccles",
+        "title": "From expectancy-value theory to situated expectancy-value theory: A developmenta",
+        "cited_by_count": 1904,
+        "openalex_id": "https://openalex.org/W3031051743"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Bubeck",
+        "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+        "cited_by_count": 1516,
+        "openalex_id": "https://openalex.org/W4360836968"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Zhai",
+        "title": "The effects of over-reliance on AI dialogue systems on students' cognitive abili",
+        "cited_by_count": 653,
+        "openalex_id": "https://openalex.org/W4399790131"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Schön",
+        "title": "The Reflective Practitioner: How Professionals Think in Action",
+        "cited_by_count": 3192,
+        "openalex_id": "https://openalex.org/W2168341514"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Bogumil",
+        "title": "The reflective practitioner: How professionals think in action",
+        "cited_by_count": 2333,
+        "openalex_id": "https://openalex.org/W2045510465"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Cohen",
+        "title": "Educational Outcomes of Tutoring: A Meta-analysis of Findings",
+        "cited_by_count": 1118,
+        "openalex_id": "https://openalex.org/W2117076205"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Topping",
+        "title": "Peer Assessment Between Students in Colleges and Universities",
+        "cited_by_count": 1979,
+        "openalex_id": "https://openalex.org/W2151242492"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Halpern",
+        "title": "Teaching critical thinking for transfer across domains: Disposition, skills, str",
+        "cited_by_count": 1052,
+        "openalex_id": "https://openalex.org/W4294115107"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Paul",
+        "title": "California Teacher Preparation for Instruction in Critical Thinking: Research Fi",
+        "cited_by_count": 249,
+        "openalex_id": "https://openalex.org/W63938883"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Tong",
+        "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item chec",
+        "cited_by_count": 37546,
+        "openalex_id": "https://openalex.org/W2138664283"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Ericsson",
+        "title": "The Influence of Experience and Deliberate Practice on the Development of Superi",
+        "cited_by_count": 1560,
+        "openalex_id": "https://openalex.org/W2103483792"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Jeffries",
+        "title": "A framework for designing, implementing, and evaluating simulations used as teac",
+        "cited_by_count": 1212,
+        "openalex_id": "https://openalex.org/W2125524278"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Sugand",
+        "title": "The anatomy of anatomy: A review for its modernization",
+        "cited_by_count": 957,
+        "openalex_id": "https://openalex.org/W1964809186"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Estai",
+        "title": "Best teaching practices in anatomy education: A critical review",
+        "cited_by_count": 940,
+        "openalex_id": "https://openalex.org/W2306408052"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Kebritchi",
+        "title": "Issues and Challenges for Teaching Successful Online Courses in Higher Education",
+        "cited_by_count": 927,
+        "openalex_id": "https://openalex.org/W2744962673"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Kung",
+        "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education usi",
+        "cited_by_count": 3260,
+        "openalex_id": "https://openalex.org/W4319662928"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Sallam",
+        "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Revi",
+        "cited_by_count": 2502,
+        "openalex_id": "https://openalex.org/W4327946446"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Skinner",
+        "title": "Teaching Science in High School— What Is Wrong?",
+        "cited_by_count": 43,
+        "openalex_id": "https://openalex.org/W2005886298"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1970s",
+        "year": 1972,
+        "first_author": "Ary",
+        "title": "Introduction to research in education",
+        "cited_by_count": 7491,
+        "openalex_id": "https://openalex.org/W1590937613"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Nunnally",
+        "title": "An Overview of Psychological Measurement",
+        "cited_by_count": 1464,
+        "openalex_id": "https://openalex.org/W2020985"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Clayton",
+        "title": "Materials science and engineering: An introduction",
+        "cited_by_count": 5960,
+        "openalex_id": "https://openalex.org/W2612686989"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Ruggiero",
+        "title": "The art of thinking : a guide to critical and creative thought",
+        "cited_by_count": 131,
+        "openalex_id": "https://openalex.org/W1509140161"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Ennals",
+        "title": "History teaching and artificial intelligence",
+        "cited_by_count": 3,
+        "openalex_id": "https://openalex.org/W27786929"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Facione",
+        "title": "Critical Thinking: A Statement of Expert Consensus for Purposes of Educational A",
+        "cited_by_count": 2036,
+        "openalex_id": "https://openalex.org/W1566043400"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Barry",
+        "title": "Using Reflexivity to Optimize Teamwork in Qualitative Research",
+        "cited_by_count": 728,
+        "openalex_id": "https://openalex.org/W2152633400"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Facione",
+        "title": "Critical Thinking: A Statement of Expert Consensus for Purposes of Educational A",
+        "cited_by_count": 505,
+        "openalex_id": "https://openalex.org/W2559639070"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 9267,
+        "openalex_id": "https://openalex.org/W2123184471"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Prince",
+        "title": "Does Active Learning Work? A Review of the Research",
+        "cited_by_count": 6761,
+        "openalex_id": "https://openalex.org/W2134512579"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Johnson",
+        "title": "Toward a Definition of Mixed Methods Research",
+        "cited_by_count": 6132,
+        "openalex_id": "https://openalex.org/W2165935007"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Lewis",
+        "title": "Qualitative Inquiry and Research Design: Choosing Among Five Approaches",
+        "cited_by_count": 22230,
+        "openalex_id": "https://openalex.org/W2149868499"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Gioia",
+        "title": "Seeking Qualitative Rigor in Inductive Research",
+        "cited_by_count": 10960,
+        "openalex_id": "https://openalex.org/W2002554683"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Zawacki‐Richter",
+        "title": "Systematic review of research on artificial intelligence applications in higher ",
+        "cited_by_count": 4267,
+        "openalex_id": "https://openalex.org/W2981863007"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Kasneci",
+        "title": "ChatGPT for good? On opportunities and challenges of large language models for e",
+        "cited_by_count": 4062,
+        "openalex_id": "https://openalex.org/W4323655724"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Calude",
+        "title": "Journal of Universal Computer Science",
+        "cited_by_count": 3391,
+        "openalex_id": "https://openalex.org/W4292003697"
+      },
+      {
+        "concept": "Engineering ethics",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3200,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Anderson",
+        "title": "Intelligent Tutoring Systems",
+        "cited_by_count": 3099,
+        "openalex_id": "https://openalex.org/W2136208491"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1980s",
+        "year": 1981,
+        "first_author": "Malone",
+        "title": "What Makes Things Fun to Learn? A Study of Intrinsically Motivating Computer Gam",
+        "cited_by_count": 436,
+        "openalex_id": "https://openalex.org/W1520782643"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Unknown",
+        "title": "Proceedings of the 1982 conference on Human factors in computing systems - CHI '",
+        "cited_by_count": 355,
+        "openalex_id": "https://openalex.org/W4231463113"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Sweller",
+        "title": "Cognitive Architecture and Instructional Design",
+        "cited_by_count": 5364,
+        "openalex_id": "https://openalex.org/W2096036274"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Sweller",
+        "title": "Cognitive load theory, learning difficulty, and instructional design",
+        "cited_by_count": 3510,
+        "openalex_id": "https://openalex.org/W2137576942"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Anderson",
+        "title": "Cognitive Tutors: Lessons Learned",
+        "cited_by_count": 1883,
+        "openalex_id": "https://openalex.org/W2163640453"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Lee",
+        "title": "Trust in Automation: Designing for Appropriate Reliance",
+        "cited_by_count": 3298,
+        "openalex_id": "https://openalex.org/W4243342770"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Zeng",
+        "title": "A Survey of Affect Recognition Methods: Audio, Visual, and Spontaneous Expressio",
+        "cited_by_count": 2731,
+        "openalex_id": "https://openalex.org/W2156503193"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Hollan",
+        "title": "Distributed cognition",
+        "cited_by_count": 2072,
+        "openalex_id": "https://openalex.org/W2016540947"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Pennington",
+        "title": "Glove: Global Vectors for Word Representation",
+        "cited_by_count": 33159,
+        "openalex_id": "https://openalex.org/W2250539671"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Hamari",
+        "title": "Does Gamification Work? -- A Literature Review of Empirical Studies on Gamificat",
+        "cited_by_count": 4627,
+        "openalex_id": "https://openalex.org/W1998933811"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "VanLehn",
+        "title": "The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and ",
+        "cited_by_count": 1783,
+        "openalex_id": "https://openalex.org/W2051339053"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Ouyang",
+        "title": "Training language models to follow instructions with human feedback",
+        "cited_by_count": 4246,
+        "openalex_id": "https://openalex.org/W4226278401"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Park",
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "cited_by_count": 1096,
+        "openalex_id": "https://openalex.org/W4387835442"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Adamopoulou",
+        "title": "Chatbots: History, technology, and applications",
+        "cited_by_count": 979,
+        "openalex_id": "https://openalex.org/W3103891289"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Rumelhart",
+        "title": "Parallel Distributed Processing",
+        "cited_by_count": 15259,
+        "openalex_id": "https://openalex.org/W4300402905"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Browne",
+        "title": "Asking the Right Questions : A Guide to Critical Thinking",
+        "cited_by_count": 384,
+        "openalex_id": "https://openalex.org/W1504083137"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Edmondson",
+        "title": "Psychological Safety and Learning Behavior in Work Teams",
+        "cited_by_count": 9800,
+        "openalex_id": "https://openalex.org/W2156435103"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Rogoff",
+        "title": "Apprenticeship in Thinking",
+        "cited_by_count": 4521,
+        "openalex_id": "https://openalex.org/W4388250340"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Patton",
+        "title": "Enhancing the quality and credibility of qualitative analysis.",
+        "cited_by_count": 4178,
+        "openalex_id": "https://openalex.org/W1925613010"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Tong",
+        "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item chec",
+        "cited_by_count": 37546,
+        "openalex_id": "https://openalex.org/W2138664283"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Thomas",
+        "title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+        "cited_by_count": 10325,
+        "openalex_id": "https://openalex.org/W2150104072"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Kirschner",
+        "title": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failur",
+        "cited_by_count": 6527,
+        "openalex_id": "https://openalex.org/W1976637107"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Kock",
+        "title": "Common Method Bias in PLS-SEM",
+        "cited_by_count": 7189,
+        "openalex_id": "https://openalex.org/W1204404493"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Cao",
+        "title": "Realtime Multi-person 2D Pose Estimation Using Part Affinity Fields",
+        "cited_by_count": 7123,
+        "openalex_id": "https://openalex.org/W2559085405"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Hamari",
+        "title": "Does Gamification Work? -- A Literature Review of Empirical Studies on Gamificat",
+        "cited_by_count": 4627,
+        "openalex_id": "https://openalex.org/W1998933811"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Sallam",
+        "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Revi",
+        "cited_by_count": 2502,
+        "openalex_id": "https://openalex.org/W4327946446"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Sarker",
+        "title": "Deep Learning: A Comprehensive Overview on Techniques, Taxonomy, Applications an",
+        "cited_by_count": 2262,
+        "openalex_id": "https://openalex.org/W3194730353"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Rudolph",
+        "title": "ChatGPT: Bullshit spewer or the end of traditional assessments in higher educati",
+        "cited_by_count": 1560,
+        "openalex_id": "https://openalex.org/W4317910584"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "VanGundy",
+        "title": "BRAIN WRITING FOR NEW PRODUCT IDEAS: AN ALTERNATIVE TO BRAINSTORMING",
+        "cited_by_count": 138,
+        "openalex_id": "https://openalex.org/W2082739961"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Ruggiero",
+        "title": "The art of thinking : a guide to critical and creative thought",
+        "cited_by_count": 131,
+        "openalex_id": "https://openalex.org/W1509140161"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Lepper",
+        "title": "Socializing the Intelligent Tutor: Bringing Empathy to Computer Tutors",
+        "cited_by_count": 127,
+        "openalex_id": "https://openalex.org/W1550902376"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31037,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Wenger",
+        "title": "Communities of Practice",
+        "cited_by_count": 21283,
+        "openalex_id": "https://openalex.org/W4210702550"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Carver",
+        "title": "On the Self-Regulation of Behavior",
+        "cited_by_count": 3821,
+        "openalex_id": "https://openalex.org/W4298102205"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25672,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Kirschner",
+        "title": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failur",
+        "cited_by_count": 6527,
+        "openalex_id": "https://openalex.org/W1976637107"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Hmelo‐Silver",
+        "title": "Problem-Based Learning: What and How Do Students Learn?",
+        "cited_by_count": 4792,
+        "openalex_id": "https://openalex.org/W2101338329"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Lewis",
+        "title": "Qualitative Inquiry and Research Design: Choosing Among Five Approaches",
+        "cited_by_count": 22230,
+        "openalex_id": "https://openalex.org/W2149868499"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Nowell",
+        "title": "Thematic Analysis",
+        "cited_by_count": 11588,
+        "openalex_id": "https://openalex.org/W2763766763"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Cao",
+        "title": "Realtime Multi-person 2D Pose Estimation Using Part Affinity Fields",
+        "cited_by_count": 7123,
+        "openalex_id": "https://openalex.org/W2559085405"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "OpenAI",
+        "title": "GPT-4 Technical Report",
+        "cited_by_count": 2198,
+        "openalex_id": "https://openalex.org/W4327810158"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Holmes",
+        "title": "Researcher Positionality - A Consideration of Its Influence and Place in Qualita",
+        "cited_by_count": 1135,
+        "openalex_id": "https://openalex.org/W3082121050"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Biswas",
+        "title": "Intelligent Clinical Documentation: Harnessing Generative AI for Patient-Centric",
+        "cited_by_count": 1010,
+        "openalex_id": "https://openalex.org/W4399083018"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ennis",
+        "title": "A Concept of Critical Thinking.",
+        "cited_by_count": 630,
+        "openalex_id": "https://openalex.org/W1937956958"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Ennis",
+        "title": "A Logical Basis for Measuring Critical Thinking Skills.",
+        "cited_by_count": 1027,
+        "openalex_id": "https://openalex.org/W1589780619"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Browne",
+        "title": "Asking the Right Questions : A Guide to Critical Thinking",
+        "cited_by_count": 384,
+        "openalex_id": "https://openalex.org/W1504083137"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Flew",
+        "title": "Critical Thinking and Education",
+        "cited_by_count": 194,
+        "openalex_id": "https://openalex.org/W2797926303"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Facione",
+        "title": "Critical Thinking: A Statement of Expert Consensus for Purposes of Educational A",
+        "cited_by_count": 2036,
+        "openalex_id": "https://openalex.org/W1566043400"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Bean",
+        "title": "Engaging Ideas: The Professor's Guide to Integrating Writing, Critical Thinking,",
+        "cited_by_count": 1459,
+        "openalex_id": "https://openalex.org/W1545958036"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Ennis",
+        "title": "Critical thinking assessment",
+        "cited_by_count": 1061,
+        "openalex_id": "https://openalex.org/W2152976353"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Garrison",
+        "title": "Critical thinking, cognitive presence, and computer conferencing in distance edu",
+        "cited_by_count": 2947,
+        "openalex_id": "https://openalex.org/W2055854942"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Carini",
+        "title": "Student Engagement and Student Learning: Testing the Linkages*",
+        "cited_by_count": 1745,
+        "openalex_id": "https://openalex.org/W2167214196"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Rodgers",
+        "title": "Defining Reflection: Another Look at John Dewey and Reflective Thinking",
+        "cited_by_count": 1559,
+        "openalex_id": "https://openalex.org/W2108707473"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Laar",
+        "title": "The relation between 21st-century skills and digital skills: A systematic litera",
+        "cited_by_count": 1792,
+        "openalex_id": "https://openalex.org/W2593962681"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Razzouk",
+        "title": "What Is Design Thinking and Why Is It Important?",
+        "cited_by_count": 1256,
+        "openalex_id": "https://openalex.org/W2116470496"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Johansson‐Sköldberg",
+        "title": "Design Thinking: Past, Present and Possible Futures",
+        "cited_by_count": 1097,
+        "openalex_id": "https://openalex.org/W2076426378"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Laar",
+        "title": "Determinants of 21st-Century Skills and 21st-Century Digital Skills for Workers:",
+        "cited_by_count": 802,
+        "openalex_id": "https://openalex.org/W3001428562"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Walter",
+        "title": "Embracing the future of Artificial Intelligence in the classroom: the relevance ",
+        "cited_by_count": 599,
+        "openalex_id": "https://openalex.org/W4392773210"
+      },
+      {
+        "concept": "Critical thinking",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Thornhill-Miller",
+        "title": "Creativity, Critical Thinking, Communication, and Collaboration: Assessment, Cer",
+        "cited_by_count": 534,
+        "openalex_id": "https://openalex.org/W4327597860"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Nunnally",
+        "title": "An Overview of Psychological Measurement",
+        "cited_by_count": 1464,
+        "openalex_id": "https://openalex.org/W2020985"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Muller",
+        "title": "Statistical Power Analysis for the Behavioral Sciences",
+        "cited_by_count": 83851,
+        "openalex_id": "https://openalex.org/W4300870773"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Lachenbruch",
+        "title": "Statistical Power Analysis for the Behavioral Sciences (2nd ed.).",
+        "cited_by_count": 37542,
+        "openalex_id": "https://openalex.org/W2037124948"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Unknown",
+        "title": "Proceedings of the 1982 conference on Human factors in computing systems - CHI '",
+        "cited_by_count": 355,
+        "openalex_id": "https://openalex.org/W4231463113"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "John",
+        "title": "The Big Five Trait taxonomy: History, measurement, and theoretical perspectives.",
+        "cited_by_count": 7820,
+        "openalex_id": "https://openalex.org/W1641003075"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Bland",
+        "title": "Statistics notes: Cronbach's alpha: Table 1",
+        "cited_by_count": 5151,
+        "openalex_id": "https://openalex.org/W2140739497"
+      },
+      {
+        "concept": "Data science",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Patton",
+        "title": "Enhancing the quality and credibility of qualitative analysis.",
+        "cited_by_count": 4178,
+        "openalex_id": "https://openalex.org/W1925613010"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Unknown",
+        "title": "Advances in Neural Information Processing Systems 19",
+        "cited_by_count": 15615,
+        "openalex_id": "https://openalex.org/W2990138404"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Thomas",
+        "title": "A General Inductive Approach for Analyzing Qualitative Evaluation Data",
+        "cited_by_count": 10325,
+        "openalex_id": "https://openalex.org/W2150104072"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Ivankova",
+        "title": "Using Mixed-Methods Sequential Explanatory Design: From Theory to Practice",
+        "cited_by_count": 2871,
+        "openalex_id": "https://openalex.org/W2168391307"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Nowell",
+        "title": "Thematic Analysis",
+        "cited_by_count": 11588,
+        "openalex_id": "https://openalex.org/W2763766763"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Yin",
+        "title": "Case study research and applications design and methods",
+        "cited_by_count": 9692,
+        "openalex_id": "https://openalex.org/W2925515791"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Arrieta",
+        "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities a",
+        "cited_by_count": 8041,
+        "openalex_id": "https://openalex.org/W2981731882"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Sarker",
+        "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+        "cited_by_count": 4695,
+        "openalex_id": "https://openalex.org/W3135028703"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Bender",
+        "title": "On the Dangers of Stochastic Parrots",
+        "cited_by_count": 4632,
+        "openalex_id": "https://openalex.org/W3133702157"
+      },
+      {
+        "concept": "Data science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Calude",
+        "title": "Journal of Universal Computer Science",
+        "cited_by_count": 3391,
+        "openalex_id": "https://openalex.org/W4292003697"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1950s",
+        "year": 1957,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 23178,
+        "openalex_id": "https://openalex.org/W4300107936"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Miller",
+        "title": "The magical number seven, plus or minus two: Some limits on our capacity for pro",
+        "cited_by_count": 17209,
+        "openalex_id": "https://openalex.org/W2579555219"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1950s",
+        "year": 1954,
+        "first_author": "Symonds",
+        "title": "Science and Human Behavior.",
+        "cited_by_count": 4908,
+        "openalex_id": "https://openalex.org/W2317130090"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53842,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Larasati",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+        "cited_by_count": 41103,
+        "openalex_id": "https://openalex.org/W4292808503"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Bandura",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+        "cited_by_count": 10494,
+        "openalex_id": "https://openalex.org/W2179683524"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Deci",
+        "title": "Intrinsic Motivation and Self-Determination in Human Behavior",
+        "cited_by_count": 25187,
+        "openalex_id": "https://openalex.org/W2052729098"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Sweller",
+        "title": "Cognitive Load During Problem Solving: Effects on Learning",
+        "cited_by_count": 7509,
+        "openalex_id": "https://openalex.org/W2130736456"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Anderson",
+        "title": "Acquisition of cognitive skill.",
+        "cited_by_count": 3501,
+        "openalex_id": "https://openalex.org/W2044754442"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Ajzen",
+        "title": "The theory of planned behavior",
+        "cited_by_count": 81010,
+        "openalex_id": "https://openalex.org/W2099697766"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Ekman",
+        "title": "An argument for basic emotions",
+        "cited_by_count": 9089,
+        "openalex_id": "https://openalex.org/W1966797434"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Ericsson",
+        "title": "The role of deliberate practice in the acquisition of expert performance.",
+        "cited_by_count": 8577,
+        "openalex_id": "https://openalex.org/W2137247190"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Podsakoff",
+        "title": "Common method biases in behavioral research: A critical review of the literature",
+        "cited_by_count": 72284,
+        "openalex_id": "https://openalex.org/W2106096361"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Self-determination theory and the facilitation of intrinsic motivation, social d",
+        "cited_by_count": 32797,
+        "openalex_id": "https://openalex.org/W4242883546"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions",
+        "cited_by_count": 17618,
+        "openalex_id": "https://openalex.org/W2170899200"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 18338,
+        "openalex_id": "https://openalex.org/W1966114254"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "The Standard Definition of Creativity",
+        "cited_by_count": 3356,
+        "openalex_id": "https://openalex.org/W2171960331"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Caliskan",
+        "title": "Semantics derived automatically from language corpora contain human-like biases",
+        "cited_by_count": 2663,
+        "openalex_id": "https://openalex.org/W2893425640"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Unknown",
+        "title": "The Psychology of Learning and Motivation",
+        "cited_by_count": 5068,
+        "openalex_id": "https://openalex.org/W4207080468"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Flavell",
+        "title": "Metacognitive Aspects of Problem Solving",
+        "cited_by_count": 2778,
+        "openalex_id": "https://openalex.org/W48809960"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Eccles",
+        "title": "From expectancy-value theory to situated expectancy-value theory: A developmenta",
+        "cited_by_count": 1904,
+        "openalex_id": "https://openalex.org/W3031051743"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Fiorella",
+        "title": "Eight Ways to Promote Generative Learning",
+        "cited_by_count": 709,
+        "openalex_id": "https://openalex.org/W2173798076"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Irani",
+        "title": "Postcolonial computing",
+        "cited_by_count": 694,
+        "openalex_id": "https://openalex.org/W2130645129"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Hussain",
+        "title": "A Survey on Conversational Agents/Chatbots Classification and Design Techniques",
+        "cited_by_count": 254,
+        "openalex_id": "https://openalex.org/W2922256442"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Goodfellow",
+        "title": "Generative adversarial networks",
+        "cited_by_count": 12586,
+        "openalex_id": "https://openalex.org/W3096831136"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3200,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Generative grammar",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Ji",
+        "title": "Survey of Hallucination in Natural Language Generation",
+        "cited_by_count": 2732,
+        "openalex_id": "https://openalex.org/W4309674289"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1950s",
+        "year": 1957,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 23178,
+        "openalex_id": "https://openalex.org/W4300107936"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1950s",
+        "year": 1958,
+        "first_author": "Newcomb",
+        "title": "The Psychology of Interpersonal Relations.",
+        "cited_by_count": 11956,
+        "openalex_id": "https://openalex.org/W1986936900"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Bandura",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+        "cited_by_count": 10494,
+        "openalex_id": "https://openalex.org/W2179683524"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Marton",
+        "title": "ON QUALITATIVE DIFFERENCES IN LEARNING: I—OUTCOME AND PROCESS*",
+        "cited_by_count": 4496,
+        "openalex_id": "https://openalex.org/W1975912968"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Mehan",
+        "title": "‘What time is it, Denise?”: Asking known information questions in classroom disc",
+        "cited_by_count": 593,
+        "openalex_id": "https://openalex.org/W2036756748"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Lincoln",
+        "title": "Naturalistic inquiry",
+        "cited_by_count": 31954,
+        "openalex_id": "https://openalex.org/W79229537"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Watson",
+        "title": "Development and validation of brief measures of positive and negative affect: Th",
+        "cited_by_count": 31321,
+        "openalex_id": "https://openalex.org/W4292994367"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Deci",
+        "title": "Intrinsic Motivation and Self-Determination in Human Behavior",
+        "cited_by_count": 25187,
+        "openalex_id": "https://openalex.org/W2052729098"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Ajzen",
+        "title": "The theory of planned behavior",
+        "cited_by_count": 81010,
+        "openalex_id": "https://openalex.org/W2099697766"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Corbin",
+        "title": "Grounded theory research: Procedures, canons, and evaluative criteria",
+        "cited_by_count": 10626,
+        "openalex_id": "https://openalex.org/W1607675442"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Edmondson",
+        "title": "Psychological Safety and Learning Behavior in Work Teams",
+        "cited_by_count": 9800,
+        "openalex_id": "https://openalex.org/W2156435103"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Self-determination theory and the facilitation of intrinsic motivation, social d",
+        "cited_by_count": 32797,
+        "openalex_id": "https://openalex.org/W4242883546"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Deci",
+        "title": "The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of",
+        "cited_by_count": 30246,
+        "openalex_id": "https://openalex.org/W2122517769"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions",
+        "cited_by_count": 17618,
+        "openalex_id": "https://openalex.org/W2170899200"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 18338,
+        "openalex_id": "https://openalex.org/W1966114254"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Unknown",
+        "title": "Self-Determination Theory: Basic Psychological Needs in Motivation, Development,",
+        "cited_by_count": 10993,
+        "openalex_id": "https://openalex.org/W2902999784"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "The Standard Definition of Creativity",
+        "cited_by_count": 3356,
+        "openalex_id": "https://openalex.org/W2171960331"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Ryan",
+        "title": "Intrinsic and extrinsic motivation from a self-determination theory perspective:",
+        "cited_by_count": 4471,
+        "openalex_id": "https://openalex.org/W3016249157"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Eccles",
+        "title": "From expectancy-value theory to situated expectancy-value theory: A developmenta",
+        "cited_by_count": 1904,
+        "openalex_id": "https://openalex.org/W3031051743"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Vansteenkiste",
+        "title": "Basic psychological need theory: Advancements, critical themes, and future direc",
+        "cited_by_count": 1529,
+        "openalex_id": "https://openalex.org/W3001065916"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Jonassen",
+        "title": "Instructional design models for well-structured and III-structured problem-solvi",
+        "cited_by_count": 1553,
+        "openalex_id": "https://openalex.org/W1971492392"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Harel",
+        "title": "Software Design as a Learning Environment",
+        "cited_by_count": 442,
+        "openalex_id": "https://openalex.org/W2149136931"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Lin",
+        "title": "Designing technology to support reflection",
+        "cited_by_count": 342,
+        "openalex_id": "https://openalex.org/W1964459817"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 9267,
+        "openalex_id": "https://openalex.org/W2123184471"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2660,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Feng",
+        "title": "Design-based research and technology-enhanced learning environments",
+        "cited_by_count": 2088,
+        "openalex_id": "https://openalex.org/W2027890252"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Popenici",
+        "title": "Exploring the impact of artificial intelligence on teaching and learning in high",
+        "cited_by_count": 1605,
+        "openalex_id": "https://openalex.org/W2770717476"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Dziuban",
+        "title": "Blended learning: the new normal and emerging technologies",
+        "cited_by_count": 1197,
+        "openalex_id": "https://openalex.org/W2783757893"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Laurillard",
+        "title": "Teaching as a Design Science: Building Pedagogical Patterns for Learning and Tec",
+        "cited_by_count": 1157,
+        "openalex_id": "https://openalex.org/W1488640476"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Adedoyın",
+        "title": "Covid-19 pandemic and online learning: the challenges and opportunities",
+        "cited_by_count": 2626,
+        "openalex_id": "https://openalex.org/W3082384720"
+      },
+      {
+        "concept": "Educational technology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Chernikova",
+        "title": "Simulation-Based Learning in Higher Education: A Meta-Analysis",
+        "cited_by_count": 897,
+        "openalex_id": "https://openalex.org/W3039587732"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives: The Classification of Educational Goals, Han",
+        "cited_by_count": 9380,
+        "openalex_id": "https://openalex.org/W2573894086"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1950s",
+        "year": 1954,
+        "first_author": "Symonds",
+        "title": "Science and Human Behavior.",
+        "cited_by_count": 4908,
+        "openalex_id": "https://openalex.org/W2317130090"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 4672,
+        "openalex_id": "https://openalex.org/W1622896514"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Blyth",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 1115,
+        "openalex_id": "https://openalex.org/W2326141067"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53842,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Larasati",
+        "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+        "cited_by_count": 41103,
+        "openalex_id": "https://openalex.org/W4292808503"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Yalow",
+        "title": "ON EDUCATIONAL PSYCHOLOGY: A COGNITIVE VIEW",
+        "cited_by_count": 1570,
+        "openalex_id": "https://openalex.org/W2027170947"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Deci",
+        "title": "Intrinsic Motivation and Self-Determination in Human Behavior",
+        "cited_by_count": 25187,
+        "openalex_id": "https://openalex.org/W2052729098"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Rumelhart",
+        "title": "Parallel Distributed Processing",
+        "cited_by_count": 15259,
+        "openalex_id": "https://openalex.org/W4300402905"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Ericsson",
+        "title": "The role of deliberate practice in the acquisition of expert performance.",
+        "cited_by_count": 8577,
+        "openalex_id": "https://openalex.org/W2137247190"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Sweller",
+        "title": "Cognitive Architecture and Instructional Design",
+        "cited_by_count": 5364,
+        "openalex_id": "https://openalex.org/W2096036274"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Rogoff",
+        "title": "Apprenticeship in Thinking",
+        "cited_by_count": 4521,
+        "openalex_id": "https://openalex.org/W4388250340"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Unknown",
+        "title": "Advances in Neural Information Processing Systems 19",
+        "cited_by_count": 15615,
+        "openalex_id": "https://openalex.org/W2990138404"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Kirschner",
+        "title": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failur",
+        "cited_by_count": 6527,
+        "openalex_id": "https://openalex.org/W1976637107"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Epley",
+        "title": "On seeing human: A three-factor theory of anthropomorphism.",
+        "cited_by_count": 3377,
+        "openalex_id": "https://openalex.org/W2115040353"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Anderson",
+        "title": "The Architecture of Cognition",
+        "cited_by_count": 6789,
+        "openalex_id": "https://openalex.org/W1708874574"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Kridel",
+        "title": "Taxonomy of Educational Objectives, Handbook I: Cognitive Domain",
+        "cited_by_count": 2333,
+        "openalex_id": "https://openalex.org/W4253944259"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Panadero",
+        "title": "A Review of Self-regulated Learning: Six Models and Four Directions for Research",
+        "cited_by_count": 2244,
+        "openalex_id": "https://openalex.org/W2597900308"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Unknown",
+        "title": "The Psychology of Learning and Motivation",
+        "cited_by_count": 5068,
+        "openalex_id": "https://openalex.org/W4207080468"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Lee",
+        "title": "BNAI, NO-TOKEN, and MIND-UNITY: Pillars of a Systemic Revolution in Artificial I",
+        "cited_by_count": 4191,
+        "openalex_id": "https://openalex.org/W4221143046"
+      },
+      {
+        "concept": "Cognitive science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Vansteenkiste",
+        "title": "Basic psychological need theory: Advancements, critical themes, and future direc",
+        "cited_by_count": 1529,
+        "openalex_id": "https://openalex.org/W3001065916"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Linzer",
+        "title": "The journal club and medical education: over one hundred years of unrecorded his",
+        "cited_by_count": 325,
+        "openalex_id": "https://openalex.org/W2036340439"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Biggs",
+        "title": "Towards a Model of School-based Curriculum Development and Assessment Using the ",
+        "cited_by_count": 202,
+        "openalex_id": "https://openalex.org/W88351812"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Brennan",
+        "title": "Preparing students for employment",
+        "cited_by_count": 28,
+        "openalex_id": "https://openalex.org/W2076378604"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Biggs",
+        "title": "Enhancing teaching through constructive alignment",
+        "cited_by_count": 3564,
+        "openalex_id": "https://openalex.org/W1967747674"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Barrows",
+        "title": "Problem‐based learning in medicine and beyond: A brief overview",
+        "cited_by_count": 1939,
+        "openalex_id": "https://openalex.org/W1977644847"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Eisner",
+        "title": "The Educational Imagination: On the Design and Evaluation of School Programs",
+        "cited_by_count": 1905,
+        "openalex_id": "https://openalex.org/W1535662214"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Kolb",
+        "title": "Learning Styles and Learning Spaces: Enhancing Experiential Learning in Higher E",
+        "cited_by_count": 4738,
+        "openalex_id": "https://openalex.org/W2147454772"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Gilbert",
+        "title": "On the Nature of “Context” in Chemical Education",
+        "cited_by_count": 765,
+        "openalex_id": "https://openalex.org/W1976988822"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Older",
+        "title": "Anatomy: A must for teaching the next generation",
+        "cited_by_count": 537,
+        "openalex_id": "https://openalex.org/W1986749152"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Sugand",
+        "title": "The anatomy of anatomy: A review for its modernization",
+        "cited_by_count": 957,
+        "openalex_id": "https://openalex.org/W1964809186"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Estai",
+        "title": "Best teaching practices in anatomy education: A critical review",
+        "cited_by_count": 940,
+        "openalex_id": "https://openalex.org/W2306408052"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Mann",
+        "title": "Theoretical perspectives in medical education: past experience and future possib",
+        "cited_by_count": 552,
+        "openalex_id": "https://openalex.org/W1876873779"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Kasneci",
+        "title": "ChatGPT for good? On opportunities and challenges of large language models for e",
+        "cited_by_count": 4062,
+        "openalex_id": "https://openalex.org/W4323655724"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Chen",
+        "title": "Artificial Intelligence in Education: A Review",
+        "cited_by_count": 3037,
+        "openalex_id": "https://openalex.org/W3017131514"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Eysenbach",
+        "title": "The Role of ChatGPT, Generative Language Models, and Artificial Intelligence in ",
+        "cited_by_count": 779,
+        "openalex_id": "https://openalex.org/W4322761615"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53842,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Rumelhart",
+        "title": "Parallel Distributed Processing",
+        "cited_by_count": 15259,
+        "openalex_id": "https://openalex.org/W4300402905"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Gopher",
+        "title": "On the Psychophysics of Workload: Why Bother with Subjective Measures?",
+        "cited_by_count": 280,
+        "openalex_id": "https://openalex.org/W1888386172"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Ajzen",
+        "title": "The theory of planned behavior",
+        "cited_by_count": 81010,
+        "openalex_id": "https://openalex.org/W2099697766"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Kanwisher",
+        "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Fa",
+        "cited_by_count": 7852,
+        "openalex_id": "https://openalex.org/W2123341385"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Black",
+        "title": "Assessment and Classroom Learning",
+        "cited_by_count": 7443,
+        "openalex_id": "https://openalex.org/W1967555382"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Zeng",
+        "title": "A Survey of Affect Recognition Methods: Audio, Visual, and Spontaneous Expressio",
+        "cited_by_count": 2731,
+        "openalex_id": "https://openalex.org/W2156503193"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Church",
+        "title": "Perceptions of classroom environment, achievement goals, and achievement outcome",
+        "cited_by_count": 809,
+        "openalex_id": "https://openalex.org/W2028813208"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Dinsmore",
+        "title": "Focusing the Conceptual Lens on Metacognition, Self-regulation, and Self-regulat",
+        "cited_by_count": 776,
+        "openalex_id": "https://openalex.org/W1965275228"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Dewaele",
+        "title": "The two faces of Janus? Anxiety and enjoyment in the foreign language classroom",
+        "cited_by_count": 1450,
+        "openalex_id": "https://openalex.org/W2018765701"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Gikas",
+        "title": "Mobile computing devices in higher education: Student perspectives on learning w",
+        "cited_by_count": 1331,
+        "openalex_id": "https://openalex.org/W2059604126"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Martin",
+        "title": "Engagement Matters: Student Perceptions on the Importance of Engagement Strategi",
+        "cited_by_count": 1324,
+        "openalex_id": "https://openalex.org/W2792695307"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Chan",
+        "title": "Students’ voices on generative AI: perceptions, benefits, and challenges in high",
+        "cited_by_count": 1405,
+        "openalex_id": "https://openalex.org/W4384464487"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Wang",
+        "title": "The effect of using Kahoot! for learning – A literature review",
+        "cited_by_count": 809,
+        "openalex_id": "https://openalex.org/W3003825427"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Ferrara",
+        "title": "Fairness and Bias in Artificial Intelligence: A Brief Survey of Sources, Impacts",
+        "cited_by_count": 580,
+        "openalex_id": "https://openalex.org/W4390229867"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Brennan",
+        "title": "Preparing students for employment",
+        "cited_by_count": 28,
+        "openalex_id": "https://openalex.org/W2076378604"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Biggs",
+        "title": "Enhancing teaching through constructive alignment",
+        "cited_by_count": 3564,
+        "openalex_id": "https://openalex.org/W1967747674"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Topping",
+        "title": "Peer Assessment Between Students in Colleges and Universities",
+        "cited_by_count": 1979,
+        "openalex_id": "https://openalex.org/W2151242492"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Walker",
+        "title": "Skill Development and Critical Thinking in Higher Education",
+        "cited_by_count": 93,
+        "openalex_id": "https://openalex.org/W2016700624"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Nicol",
+        "title": "Formative assessment and self‐regulated learning: a model and seven principles o",
+        "cited_by_count": 5242,
+        "openalex_id": "https://openalex.org/W2142995122"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Kolb",
+        "title": "Learning Styles and Learning Spaces: Enhancing Experiential Learning in Higher E",
+        "cited_by_count": 4738,
+        "openalex_id": "https://openalex.org/W2147454772"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Carini",
+        "title": "Student Engagement and Student Learning: Testing the Linkages*",
+        "cited_by_count": 1745,
+        "openalex_id": "https://openalex.org/W2167214196"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Zawacki‐Richter",
+        "title": "Systematic review of research on artificial intelligence applications in higher ",
+        "cited_by_count": 4267,
+        "openalex_id": "https://openalex.org/W2981863007"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Carless",
+        "title": "The development of student feedback literacy: enabling uptake of feedback",
+        "cited_by_count": 1807,
+        "openalex_id": "https://openalex.org/W2801630847"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Popenici",
+        "title": "Exploring the impact of artificial intelligence on teaching and learning in high",
+        "cited_by_count": 1605,
+        "openalex_id": "https://openalex.org/W2770717476"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Cotton",
+        "title": "Chatting and cheating: Ensuring academic integrity in the era of ChatGPT",
+        "cited_by_count": 1683,
+        "openalex_id": "https://openalex.org/W4324046518"
+      },
+      {
+        "concept": "Higher education",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Rudolph",
+        "title": "ChatGPT: Bullshit spewer or the end of traditional assessments in higher educati",
+        "cited_by_count": 1560,
+        "openalex_id": "https://openalex.org/W4317910584"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Frantz",
+        "title": "Variability in dentists' designs of a removable maxillary partial denture",
+        "cited_by_count": 29,
+        "openalex_id": "https://openalex.org/W1991724212"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Frantz",
+        "title": "Variations in a removable maxillary partial denture design by dentists",
+        "cited_by_count": 25,
+        "openalex_id": "https://openalex.org/W2095373722"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Marrone",
+        "title": "Nursing Research: Principles and Methods",
+        "cited_by_count": 3241,
+        "openalex_id": "https://openalex.org/W1998391736"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Bogumil",
+        "title": "The reflective practitioner: How professionals think in action",
+        "cited_by_count": 2333,
+        "openalex_id": "https://openalex.org/W2045510465"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Linzer",
+        "title": "The journal club and medical education: over one hundred years of unrecorded his",
+        "cited_by_count": 325,
+        "openalex_id": "https://openalex.org/W2036340439"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Harvard business review",
+        "cited_by_count": 46509,
+        "openalex_id": "https://openalex.org/W4297081765"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Collins",
+        "title": "Becoming a Critically Reflective Teacher",
+        "cited_by_count": 113,
+        "openalex_id": "https://openalex.org/W2555320448"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Walmsley",
+        "title": "Clinical removable partial prosthodontics",
+        "cited_by_count": 78,
+        "openalex_id": "https://openalex.org/W2315873276"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Tong",
+        "title": "Consolidated criteria for reporting qualitative research (COREQ): a 32-item chec",
+        "cited_by_count": 37546,
+        "openalex_id": "https://openalex.org/W2138664283"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Robinson",
+        "title": "Designing and Conducting Mixed Methods Research",
+        "cited_by_count": 23526,
+        "openalex_id": "https://openalex.org/W1914972138"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Jarlais",
+        "title": "Improving the Reporting Quality of Nonrandomized Evaluations of Behavioral and P",
+        "cited_by_count": 2365,
+        "openalex_id": "https://openalex.org/W2110448405"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Frenk",
+        "title": "Health professionals for a new century: transforming education to strengthen hea",
+        "cited_by_count": 5617,
+        "openalex_id": "https://openalex.org/W1981665776"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Korstjens",
+        "title": "Series: Practical guidance to qualitative research. Part 4: Trustworthiness and ",
+        "cited_by_count": 2789,
+        "openalex_id": "https://openalex.org/W2771402750"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "McCambridge",
+        "title": "Systematic review of the Hawthorne effect: New concepts are needed to study rese",
+        "cited_by_count": 2486,
+        "openalex_id": "https://openalex.org/W1984982865"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Sallam",
+        "title": "ChatGPT Utility in Healthcare Education, Research, and Practice: Systematic Revi",
+        "cited_by_count": 2502,
+        "openalex_id": "https://openalex.org/W4327946446"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Alkaissi",
+        "title": "Artificial Hallucinations in ChatGPT: Implications in Scientific Writing",
+        "cited_by_count": 1371,
+        "openalex_id": "https://openalex.org/W4321351832"
+      },
+      {
+        "concept": "Medicine",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Biswas",
+        "title": "Intelligent Clinical Documentation: Harnessing Generative AI for Patient-Centric",
+        "cited_by_count": 1010,
+        "openalex_id": "https://openalex.org/W4399083018"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "1970s",
+        "year": 1974,
+        "first_author": "Millham",
+        "title": "Two components of need for approval score and their relationship to cheating fol",
+        "cited_by_count": 126,
+        "openalex_id": "https://openalex.org/W2085966791"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Compeau",
+        "title": "Computer Self-Efficacy: Development of a Measure and Initial Test",
+        "cited_by_count": 6111,
+        "openalex_id": "https://openalex.org/W2126512988"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Hake",
+        "title": "Interactive-engagement versus traditional methods: A six-thousand-student survey",
+        "cited_by_count": 5768,
+        "openalex_id": "https://openalex.org/W2008785686"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Pintrich",
+        "title": "Reliability and Predictive Validity of the Motivated Strategies for Learning Que",
+        "cited_by_count": 3534,
+        "openalex_id": "https://openalex.org/W2070635017"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Faul",
+        "title": "G*Power 3: A flexible statistical power analysis program for the social, behavio",
+        "cited_by_count": 60806,
+        "openalex_id": "https://openalex.org/W2087484885"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Elliot",
+        "title": "A 2 × 2 achievement goal framework.",
+        "cited_by_count": 3437,
+        "openalex_id": "https://openalex.org/W2013811491"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Roediger",
+        "title": "Test-Enhanced Learning",
+        "cited_by_count": 2613,
+        "openalex_id": "https://openalex.org/W2163569782"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Caliskan",
+        "title": "Semantics derived automatically from language corpora contain human-like biases",
+        "cited_by_count": 2663,
+        "openalex_id": "https://openalex.org/W2893425640"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Brookhart",
+        "title": "How to Assess Higher-Order Thinking Skills in Your Classroom",
+        "cited_by_count": 852,
+        "openalex_id": "https://openalex.org/W87428235"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Kulik",
+        "title": "Effectiveness of Intelligent Tutoring Systems",
+        "cited_by_count": 678,
+        "openalex_id": "https://openalex.org/W1985824294"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Song",
+        "title": "Enhancing academic writing skills and motivation: assessing the efficacy of Chat",
+        "cited_by_count": 442,
+        "openalex_id": "https://openalex.org/W4389793309"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Rudolph",
+        "title": "War of the chatbots: Bard, Bing Chat, ChatGPT, Ernie and beyond. The new AI gold",
+        "cited_by_count": 384,
+        "openalex_id": "https://openalex.org/W4366989878"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Sun",
+        "title": "Design of online intelligent English teaching platform based on artificial intel",
+        "cited_by_count": 384,
+        "openalex_id": "https://openalex.org/W3090363550"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1950s",
+        "year": 1957,
+        "first_author": "Festinger",
+        "title": "A Theory of Cognitive Dissonance",
+        "cited_by_count": 23178,
+        "openalex_id": "https://openalex.org/W4300107936"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "Bloom",
+        "title": "Taxonomy of Educational Objectives. Handbook I: Cognitive Domain",
+        "cited_by_count": 4672,
+        "openalex_id": "https://openalex.org/W1622896514"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1960s",
+        "year": 1962,
+        "first_author": "Ennis",
+        "title": "A Concept of Critical Thinking.",
+        "cited_by_count": 630,
+        "openalex_id": "https://openalex.org/W1937956958"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53842,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1977,
+        "first_author": "Pierce",
+        "title": "Social Learning Theory",
+        "cited_by_count": 9747,
+        "openalex_id": "https://openalex.org/W4243846760"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Jick",
+        "title": "Mixing Qualitative and Quantitative Methods: Triangulation in Action",
+        "cited_by_count": 6860,
+        "openalex_id": "https://openalex.org/W2056683859"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12833,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Bourdıeu",
+        "title": "Social Space and Symbolic Power",
+        "cited_by_count": 4247,
+        "openalex_id": "https://openalex.org/W2073700701"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Lincoln",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "cited_by_count": 3418,
+        "openalex_id": "https://openalex.org/W1997084088"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Wenger",
+        "title": "Communities of Practice",
+        "cited_by_count": 21283,
+        "openalex_id": "https://openalex.org/W4210702550"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Corbin",
+        "title": "Grounded theory research: Procedures, canons, and evaluative criteria",
+        "cited_by_count": 10626,
+        "openalex_id": "https://openalex.org/W1607675442"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Finnemore",
+        "title": "International Norm Dynamics and Political Change",
+        "cited_by_count": 7907,
+        "openalex_id": "https://openalex.org/W2164304100"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 168887,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Charmaz",
+        "title": "Constructing grounded theory : a practical guide through qualitative analysis",
+        "cited_by_count": 18755,
+        "openalex_id": "https://openalex.org/W1605824561"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Ryan",
+        "title": "Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions",
+        "cited_by_count": 17618,
+        "openalex_id": "https://openalex.org/W2170899200"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Tabri",
+        "title": "Principles and Practice of Structural Equation Modeling",
+        "cited_by_count": 13371,
+        "openalex_id": "https://openalex.org/W4236523229"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Gioia",
+        "title": "Seeking Qualitative Rigor in Inductive Research",
+        "cited_by_count": 10960,
+        "openalex_id": "https://openalex.org/W2002554683"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Saunders",
+        "title": "Saturation in qualitative research: exploring its conceptualization and operatio",
+        "cited_by_count": 10547,
+        "openalex_id": "https://openalex.org/W2754799758"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Braun",
+        "title": "Conceptual and design thinking for thematic analysis.",
+        "cited_by_count": 3389,
+        "openalex_id": "https://openalex.org/W3154463802"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Holmes",
+        "title": "Researcher Positionality - A Consideration of Its Influence and Place in Qualita",
+        "cited_by_count": 1135,
+        "openalex_id": "https://openalex.org/W3082121050"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Lim",
+        "title": "Generative AI and the future of education: Ragnarök or reformation? A paradoxica",
+        "cited_by_count": 892,
+        "openalex_id": "https://openalex.org/W4322617812"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1960s",
+        "year": 1968,
+        "first_author": "Wallach",
+        "title": "Torrance Tests of Creative Thinking: Norms -- Technical Manual",
+        "cited_by_count": 850,
+        "openalex_id": "https://openalex.org/W2318160544"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Amabile",
+        "title": "Social psychology of creativity: A consensual assessment technique.",
+        "cited_by_count": 2042,
+        "openalex_id": "https://openalex.org/W2038333915"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Ruggiero",
+        "title": "The art of thinking : a guide to critical and creative thought",
+        "cited_by_count": 131,
+        "openalex_id": "https://openalex.org/W1509140161"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Tierney",
+        "title": "AN EXAMINATION OF LEADERSHIP AND EMPLOYEE CREATIVITY: THE RELEVANCE OF TRAITS AN",
+        "cited_by_count": 1682,
+        "openalex_id": "https://openalex.org/W2141650717"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Besemer",
+        "title": "Confirming the Three-Factor Creative Product Analysis Matrix Model in an America",
+        "cited_by_count": 292,
+        "openalex_id": "https://openalex.org/W2100026901"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Hyatt",
+        "title": "Creativity Through Intrapersonal Communication Dialog",
+        "cited_by_count": 9,
+        "openalex_id": "https://openalex.org/W2046337158"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Dorst",
+        "title": "Creativity in the design process: co-evolution of problem–solution",
+        "cited_by_count": 2199,
+        "openalex_id": "https://openalex.org/W2116104206"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Plucker",
+        "title": "Why Isn't Creativity More Important to Educational Psychologists? Potentials, Pi",
+        "cited_by_count": 1700,
+        "openalex_id": "https://openalex.org/W2095965470"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Cropley",
+        "title": "In Praise of Convergent Thinking",
+        "cited_by_count": 1134,
+        "openalex_id": "https://openalex.org/W2038443646"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "The Standard Definition of Creativity",
+        "cited_by_count": 3356,
+        "openalex_id": "https://openalex.org/W2171960331"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Laar",
+        "title": "The relation between 21st-century skills and digital skills: A systematic litera",
+        "cited_by_count": 1792,
+        "openalex_id": "https://openalex.org/W2593962681"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Razzouk",
+        "title": "What Is Design Thinking and Why Is It Important?",
+        "cited_by_count": 1256,
+        "openalex_id": "https://openalex.org/W2116470496"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Laar",
+        "title": "Determinants of 21st-Century Skills and 21st-Century Digital Skills for Workers:",
+        "cited_by_count": 802,
+        "openalex_id": "https://openalex.org/W3001428562"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Thornhill-Miller",
+        "title": "Creativity, Critical Thinking, Communication, and Collaboration: Assessment, Cer",
+        "cited_by_count": 534,
+        "openalex_id": "https://openalex.org/W4327597860"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Malik",
+        "title": "Exploring Artificial Intelligence in Academic Essay: Higher Education Student's ",
+        "cited_by_count": 303,
+        "openalex_id": "https://openalex.org/W4387815597"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1980s",
+        "year": 1980,
+        "first_author": "VYGOTSKY",
+        "title": "Mind in Society",
+        "cited_by_count": 2585,
+        "openalex_id": "https://openalex.org/W4235114045"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Stevenson",
+        "title": "Child development and education in Japan.",
+        "cited_by_count": 834,
+        "openalex_id": "https://openalex.org/W1660388999"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Finnemore",
+        "title": "International Norm Dynamics and Political Change",
+        "cited_by_count": 7907,
+        "openalex_id": "https://openalex.org/W2164304100"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Haraway",
+        "title": "A manifesto for cyborgs: Science, technology, and socialist feminism in the 1980",
+        "cited_by_count": 2040,
+        "openalex_id": "https://openalex.org/W1998619251"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Spady",
+        "title": "Outcome-based education : critical issues and answers",
+        "cited_by_count": 722,
+        "openalex_id": "https://openalex.org/W55265354"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Adler",
+        "title": "Social Capital: Prospects for a New Concept",
+        "cited_by_count": 3004,
+        "openalex_id": "https://openalex.org/W3123690996"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Andrews",
+        "title": "Graduate Employability, ‘Soft Skills’ Versus ‘Hard’ Business Knowledge: A Europe",
+        "cited_by_count": 1037,
+        "openalex_id": "https://openalex.org/W2151290208"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Kirkpatrick",
+        "title": "English as a Lingua Franca: Attitude and Identity",
+        "cited_by_count": 805,
+        "openalex_id": "https://openalex.org/W2045342260"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Frenk",
+        "title": "Health professionals for a new century: transforming education to strengthen hea",
+        "cited_by_count": 5617,
+        "openalex_id": "https://openalex.org/W1981665776"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Freeman",
+        "title": "Strategic Management",
+        "cited_by_count": 3746,
+        "openalex_id": "https://openalex.org/W4242709221"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "O’Neil",
+        "title": "Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Dem",
+        "cited_by_count": 1945,
+        "openalex_id": "https://openalex.org/W2573660794"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Dhawan",
+        "title": "Online Learning: A Panacea in the Time of COVID-19 Crisis",
+        "cited_by_count": 4895,
+        "openalex_id": "https://openalex.org/W3035915797"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dwivedi",
+        "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on ",
+        "cited_by_count": 3200,
+        "openalex_id": "https://openalex.org/W4360620450"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Adedoyın",
+        "title": "Covid-19 pandemic and online learning: the challenges and opportunities",
+        "cited_by_count": 2626,
+        "openalex_id": "https://openalex.org/W3082384720"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Palincsar",
+        "title": "Reciprocal Teaching of Comprehension-Fostering and Comprehension-Monitoring Acti",
+        "cited_by_count": 5147,
+        "openalex_id": "https://openalex.org/W2001564915"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Barrows",
+        "title": "A taxonomy of problem‐based learning methods",
+        "cited_by_count": 2221,
+        "openalex_id": "https://openalex.org/W2034868451"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Callaway",
+        "title": "GROUPTHINK: EFFECTS OF COHESIVENESS AND PROBLEM-SOLVING PROCEDURES ON GROUP DECI",
+        "cited_by_count": 102,
+        "openalex_id": "https://openalex.org/W2078336700"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Patton",
+        "title": "Enhancing the quality and credibility of qualitative analysis.",
+        "cited_by_count": 4178,
+        "openalex_id": "https://openalex.org/W1925613010"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Graesser",
+        "title": "Question Asking During Tutoring",
+        "cited_by_count": 794,
+        "openalex_id": "https://openalex.org/W2098555131"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Barry",
+        "title": "Using Reflexivity to Optimize Teamwork in Qualitative Research",
+        "cited_by_count": 728,
+        "openalex_id": "https://openalex.org/W2152633400"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Garrison",
+        "title": "Critical thinking, cognitive presence, and computer conferencing in distance edu",
+        "cited_by_count": 2947,
+        "openalex_id": "https://openalex.org/W2055854942"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Jarlais",
+        "title": "Improving the Reporting Quality of Nonrandomized Evaluations of Behavioral and P",
+        "cited_by_count": 2365,
+        "openalex_id": "https://openalex.org/W2110448405"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Halevy",
+        "title": "The Unreasonable Effectiveness of Data",
+        "cited_by_count": 1745,
+        "openalex_id": "https://openalex.org/W2103018059"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Korstjens",
+        "title": "Series: Practical guidance to qualitative research. Part 4: Trustworthiness and ",
+        "cited_by_count": 2789,
+        "openalex_id": "https://openalex.org/W2771402750"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Sugand",
+        "title": "The anatomy of anatomy: A review for its modernization",
+        "cited_by_count": 957,
+        "openalex_id": "https://openalex.org/W1964809186"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Siemens",
+        "title": "Learning analytics and educational data mining",
+        "cited_by_count": 919,
+        "openalex_id": "https://openalex.org/W2078482049"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Tlili",
+        "title": "What if the devil is my guardian angel: ChatGPT as a case study of using chatbot",
+        "cited_by_count": 1419,
+        "openalex_id": "https://openalex.org/W4321499901"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Dowling",
+        "title": "ChatGPT for (Finance) research: The Bananarama Conjecture",
+        "cited_by_count": 579,
+        "openalex_id": "https://openalex.org/W4318014888"
+      },
+      {
+        "concept": "Quality (philosophy)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Jeon",
+        "title": "Large language models in education: A focus on the complementary relationship be",
+        "cited_by_count": 540,
+        "openalex_id": "https://openalex.org/W4367678106"
+      }
+    ]
+  },
+  "cooccurrence": {
+    "n_refs_with_multiple_concepts": 6447,
+    "n_unique_pairs": 426,
+    "top_pairs": [
+      {
+        "concepts": [
+          "Mathematics education",
+          "Psychology"
+        ],
+        "count": 2395
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Psychology"
+        ],
+        "count": 1933
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Mathematics education"
+        ],
+        "count": 1710
+      },
+      {
+        "concepts": [
+          "Artificial intelligence",
+          "Computer science"
+        ],
+        "count": 1283
+      },
+      {
+        "concepts": [
+          "Pedagogy",
+          "Psychology"
+        ],
+        "count": 1239
+      },
+      {
+        "concepts": [
+          "Mathematics education",
+          "Pedagogy"
+        ],
+        "count": 1130
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Knowledge management"
+        ],
+        "count": 639
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Multimedia"
+        ],
+        "count": 633
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Human–computer interaction"
+        ],
+        "count": 577
+      },
+      {
+        "concepts": [
+          "Cognition",
+          "Psychology"
+        ],
+        "count": 543
+      },
+      {
+        "concepts": [
+          "Medical education",
+          "Psychology"
+        ],
+        "count": 539
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Data science"
+        ],
+        "count": 507
+      },
+      {
+        "concepts": [
+          "Cognitive psychology",
+          "Psychology"
+        ],
+        "count": 496
+      },
+      {
+        "concepts": [
+          "Critical thinking",
+          "Psychology"
+        ],
+        "count": 495
+      },
+      {
+        "concepts": [
+          "Psychology",
+          "Social psychology"
+        ],
+        "count": 486
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Process (computing)"
+        ],
+        "count": 467
+      },
+      {
+        "concepts": [
+          "Psychology",
+          "Sociology"
+        ],
+        "count": 457
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Pedagogy"
+        ],
+        "count": 444
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Generative grammar"
+        ],
+        "count": 417
+      },
+      {
+        "concepts": [
+          "Critical thinking",
+          "Mathematics education"
+        ],
+        "count": 416
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#E3F2FD', 'secondaryColor': '#FFF3E0', 'tertiaryColor': '#E8F5E9', 'primaryBorderColor': '#1565C0', 'secondaryBorderColor': '#E65100', 'tertiaryBorderColor': '#2E7D32', 'lineColor': '#37474F', 'fontSize': '13px'}}}%%
+flowchart TB
+    %% ── Input ──
+    CSV["<b>Scopus / WoS / ERIC CSV</b><br/>330 articles · minimal metadata"]
+    CSV --> P0
+
+    subgraph P0["Phase 0 — Data Loading"]
+        LOAD["Parse CSV<br/>Normalize fields<br/>Generate unique keys"]
+    end
+
+    P0 --> ARTS["articles.json<br/><i>Base checkpoint</i>"]
+    ARTS --> P1
+
+    subgraph P1["Phase 1 — Multi-Source Enrichment Pipeline"]
+        direction TB
+
+        subgraph API_BLOCK["API-based enrichment  (rate-limited + disk-cached)"]
+            direction LR
+            OA["<b>1a · OpenAlex</b><br/>Citations, concepts,<br/>affiliations, OA status"]
+            CR["<b>1b · Crossref</b><br/>Funders, licenses,<br/>ORCIDs, references"]
+            S2["<b>1c · Semantic Scholar</b><br/>TLDR, SPECTER2 embeddings,<br/>citation intents,<br/>influential citations"]
+        end
+
+        subgraph META_BLOCK["Source & author metrics"]
+            direction LR
+            OAM["<b>1d · OpenAlex Meta</b><br/>Journal h-index, i10,<br/>author career metrics"]
+            SJR["<b>1e · SCImago</b><br/>SJR quartile, ranking<br/><i>(offline CSV lookup)</i>"]
+        end
+
+        subgraph IMPACT_BLOCK["Impact & access indicators"]
+            direction LR
+            ALT["<b>1f · Altmetric</b><br/>Social media mentions,<br/>policy citations<br/><i>(optional, needs key)</i>"]
+            OC["<b>1g · OpenCitations</b><br/>Self-citation rate,<br/>citation velocity"]
+            UPW["<b>1h · Unpaywall</b><br/>OA color, PDF URLs,<br/>repository locations"]
+        end
+
+        subgraph REF_BLOCK["Reference enhancement"]
+            direction LR
+            RR["<b>1i · Reference Resolver</b><br/>Concepts & topics<br/>for each cited work<br/><i>(batch OpenAlex)</i>"]
+            MC["<b>1j · Metadata Completer</b><br/>Language, volume, ISSN,<br/>journal abbreviation<br/><i>(cache-first, minimal API)</i>"]
+        end
+
+        API_BLOCK --> META_BLOCK --> IMPACT_BLOCK --> REF_BLOCK
+    end
+
+    P1 --> ENRICHED["<b>enriched_articles.json</b><br/>Fully enriched checkpoint<br/>~120 fields per article"]
+
+    %% ── Legend ──
+    subgraph LEGEND["Legend"]
+        direction LR
+        L1["Each sub-phase uses<br/><b>DiskCache</b> for persistence<br/>and <b>RateLimiter</b> for throttling"]
+        L2["Sub-phases are <b>sequential</b>;<br/>each builds on prior data"]
+    end
+
+    style CSV fill:#FFECB3,stroke:#F57F17,stroke-width:2px
+    style ENRICHED fill:#C8E6C9,stroke:#2E7D32,stroke-width:2px
+    style ARTS fill:#E1F5FE,stroke:#0277BD
+    style P0 fill:#F3E5F5,stroke:#7B1FA2
+    style P1 fill:#FAFAFA,stroke:#455A64,stroke-width:2px
+    style API_BLOCK fill:#E3F2FD,stroke:#1565C0
+    style META_BLOCK fill:#FFF3E0,stroke:#E65100
+    style IMPACT_BLOCK fill:#FCE4EC,stroke:#C62828
+    style REF_BLOCK fill:#E8F5E9,stroke:#2E7D32
+    style LEGEND fill:#F5F5F5,stroke:#9E9E9E,stroke-dasharray: 5 5

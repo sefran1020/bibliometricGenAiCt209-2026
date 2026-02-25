@@ -1,0 +1,3461 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-02-19">
+    <creator>NetworkX 3.2.1</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="frequency" type="long" />
+      <attribute id="1" title="total_cites" type="long" />
+      <attribute id="2" title="community" type="long" />
+      <attribute id="3" title="degree_centrality" type="double" />
+      <attribute id="4" title="betweenness_centrality" type="double" />
+      <attribute id="5" title="pagerank" type="double" />
+    </attributes>
+    <nodes>
+      <node id="Murdoch University" label="Murdoch University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="31" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Curtin University" label="Curtin University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="41" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Wenzhou University of Technology" label="Wenzhou University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="54" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0022317188983855644" />
+          <attvalue for="5" value="0.020671057963595366" />
+        </attvalues>
+      </node>
+      <node id="Fu Jen Catholic University" label="Fu Jen Catholic University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="54" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0022317188983855644" />
+          <attvalue for="5" value="0.020671057963595366" />
+        </attvalues>
+      </node>
+      <node id="Wenzhou University" label="Wenzhou University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="57" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.25" />
+          <attvalue for="4" value="0.01763668430335097" />
+          <attvalue for="5" value="0.041780430732849996" />
+        </attvalues>
+      </node>
+      <node id="National Taichung University of Education" label="National Taichung University of Education">
+        <attvalues>
+          <attvalue for="0" value="10" />
+          <attvalue for="1" value="136" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.6428571428571428" />
+          <attvalue for="4" value="0.26889644746787605" />
+          <attvalue for="5" value="0.1437116432025441" />
+        </attvalues>
+      </node>
+      <node id="National Taiwan University of Science and Technology" label="National Taiwan University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="9" />
+          <attvalue for="1" value="117" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.6071428571428571" />
+          <attvalue for="4" value="0.24036281179138325" />
+          <attvalue for="5" value="0.1343106919805185" />
+        </attvalues>
+      </node>
+      <node id="Nantong University" label="Nantong University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="Affiliated Hospital of Nantong University" label="Affiliated Hospital of Nantong University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="National Cheng Kung University" label="National Cheng Kung University">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="71" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.10714285714285714" />
+          <attvalue for="4" value="0.19841269841269837" />
+          <attvalue for="5" value="0.03809447300611055" />
+        </attvalues>
+      </node>
+      <node id="National Yunlin University of Science and Technology" label="National Yunlin University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="58" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.17857142857142855" />
+          <attvalue for="4" value="0.25492875730970965" />
+          <attvalue for="5" value="0.040337574604973496" />
+        </attvalues>
+      </node>
+      <node id="Beijing Normal University" label="Beijing Normal University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.07142857142857142" />
+          <attvalue for="5" value="0.02375945898198724" />
+        </attvalues>
+      </node>
+      <node id="Central China Normal University" label="Central China Normal University">
+        <attvalues>
+          <attvalue for="0" value="5" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.3214285714285714" />
+          <attvalue for="4" value="0.3283855474331665" />
+          <attvalue for="5" value="0.059369409886412094" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang University" label="Zhejiang University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang University of Science and Technology" label="Zhejiang University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Jinan University" label="Jinan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Guangzhou University" label="Guangzhou University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="Shandong Normal University" label="Shandong Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="National Chin-Yi University of Technology" label="National Chin-Yi University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0009605033414557223" />
+          <attvalue for="5" value="0.02019155428784627" />
+        </attvalues>
+      </node>
+      <node id="Ling Tung University" label="Ling Tung University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0009605033414557223" />
+          <attvalue for="5" value="0.02019155428784627" />
+        </attvalues>
+      </node>
+      <node id="Yuan Ze University" label="Yuan Ze University">
+        <attvalues>
+          <attvalue for="0" value="7" />
+          <attvalue for="1" value="61" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.5" />
+          <attvalue for="4" value="0.19135802469135796" />
+          <attvalue for="5" value="0.10914826821699407" />
+        </attvalues>
+      </node>
+      <node id="Universitas Muhammadiyah Kalimantan Timur" label="Universitas Muhammadiyah Kalimantan Timur">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="40" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0009605033414557223" />
+          <attvalue for="5" value="0.02019155428784627" />
+        </attvalues>
+      </node>
+      <node id="Providence University" label="Providence University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="40" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0009605033414557223" />
+          <attvalue for="5" value="0.02019155428784627" />
+        </attvalues>
+      </node>
+      <node id="National University of Lesotho" label="National University of Lesotho">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="University of Pretoria" label="University of Pretoria">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="University of Nigeria" label="University of Nigeria">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="Taipei Medical University-Shuang Ho Hospital" label="Taipei Medical University-Shuang Ho Hospital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.14285714285714285" />
+          <attvalue for="4" value="0.0018423375566232708" />
+          <attvalue for="5" value="0.020042911283986487" />
+        </attvalues>
+      </node>
+      <node id="Taipei Medical University" label="Taipei Medical University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="22" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.17857142857142855" />
+          <attvalue for="4" value="0.0074211502782931356" />
+          <attvalue for="5" value="0.029238114772427607" />
+        </attvalues>
+      </node>
+      <node id="Northwest Normal University" label="Northwest Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Education University of Hong Kong" label="Education University of Hong Kong">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="80" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="KTH Royal Institute of Technology" label="KTH Royal Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="École Polytechnique Fédérale de Lausanne" label="École Polytechnique Fédérale de Lausanne">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Institute of Public Health" label="Institute of Public Health">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Institute of Medical Sciences" label="Institute of Medical Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Parul University" label="Parul University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Hangzhou Normal University" label="Hangzhou Normal University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang Shuren University" label="Zhejiang Shuren University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Changchun Normal University" label="Changchun Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="Xinyang Normal University" label="Xinyang Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="University of Hong Kong" label="University of Hong Kong">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="47" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="South China Normal University" label="South China Normal University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Chinese University of Hong Kong" label="Chinese University of Hong Kong">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="85" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Deakin University" label="Deakin University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Coventry University" label="Coventry University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Sun Yat-sen University" label="Sun Yat-sen University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Beni-Suef University" label="Beni-Suef University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Damietta University" label="Damietta University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Menoufia University" label="Menoufia University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Alexandria University" label="Alexandria University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="Westminster College - Missouri" label="Westminster College - Missouri">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Zagazig University" label="Zagazig University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Old Dominion University" label="Old Dominion University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="University of South Carolina Upstate" label="University of South Carolina Upstate">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Northern Arizona University" label="Northern Arizona University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Tohono O'odham Community College" label="Tohono O'odham Community College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Arizona State University" label="Arizona State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="University Town of Shenzhen" label="University Town of Shenzhen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Zhejiang Normal University" label="Zhejiang Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="National Taiwan Normal University" label="National Taiwan Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Shenzhen University" label="Shenzhen University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Qingdao University" label="Qingdao University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Qingdao University of Science and Technology" label="Qingdao University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Capital Normal University" label="Capital Normal University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Institute of Food Science &amp; Technology" label="Institute of Food Science &amp; Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="19" />
+        </attvalues>
+      </node>
+      <node id="Macao Polytechnic University" label="Macao Polytechnic University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="50" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Hangzhou City University" label="Hangzhou City University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="Jiangxi College of Applied Technology" label="Jiangxi College of Applied Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="Communication University of Zhejiang" label="Communication University of Zhejiang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="21" />
+        </attvalues>
+      </node>
+      <node id="Affiliated Hospital of Chengde Medical College" label="Affiliated Hospital of Chengde Medical College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="China University of Petroleum, Beijing" label="China University of Petroleum, Beijing">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Chengde Medical University" label="Chengde Medical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="Saint Ambrose University" label="Saint Ambrose University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Creighton University" label="Creighton University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="University of Iowa" label="University of Iowa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Aichi Gakuin University" label="Aichi Gakuin University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Nagoya Gakuin University" label="Nagoya Gakuin University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Hamilton Technical College" label="Hamilton Technical College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Eastern Iowa Community College" label="Eastern Iowa Community College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="A.T. Still University" label="A.T. Still University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Davenport University" label="Davenport University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="Keimyung University" label="Keimyung University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="Kyungwoon University" label="Kyungwoon University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="23" />
+        </attvalues>
+      </node>
+      <node id="University of Auckland" label="University of Auckland">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="Google (United States)" label="Google (United States)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="Abilene Christian University" label="Abilene Christian University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="Aalto University" label="Aalto University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="Temple University" label="Temple University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="North China University of Water Resources and Electric Power" label="North China University of Water Resources and Electric Power">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="108" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="Nanjing Normal University" label="Nanjing Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="108" />
+          <attvalue for="2" value="25" />
+        </attvalues>
+      </node>
+      <node id="UNSW Sydney" label="UNSW Sydney">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="57" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Jilin University" label="Jilin University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Harbin University of Science and Technology" label="Harbin University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="26" />
+        </attvalues>
+      </node>
+      <node id="Jönköping University" label="Jönköping University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="Bauhaus-Universität Weimar" label="Bauhaus-Universität Weimar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="European University Viadrina" label="European University Viadrina">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="27" />
+        </attvalues>
+      </node>
+      <node id="Shanghai Jiao Tong University" label="Shanghai Jiao Tong University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Harvard University" label="Harvard University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="University of Toronto" label="University of Toronto">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Tai Po Hospital" label="Tai Po Hospital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Boston University" label="Boston University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Institute for Christian Studies" label="Institute for Christian Studies">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Technical University of Liberec" label="Technical University of Liberec">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="53" />
+          <attvalue for="2" value="29" />
+        </attvalues>
+      </node>
+      <node id="Masaryk University" label="Masaryk University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="53" />
+          <attvalue for="2" value="29" />
+        </attvalues>
+      </node>
+      <node id="King's College School" label="King's College School">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="146" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="University of Bath" label="University of Bath">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="146" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="The King's College" label="The King's College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="146" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="University of Bristol" label="University of Bristol">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="146" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="King's College London" label="King's College London">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="146" />
+          <attvalue for="2" value="30" />
+        </attvalues>
+      </node>
+      <node id="Human Computer Interaction (Switzerland)" label="Human Computer Interaction (Switzerland)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Carnegie Mellon University" label="Carnegie Mellon University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="The Hang Seng University of Hong Kong" label="The Hang Seng University of Hong Kong">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Institute for the Future" label="Institute for the Future">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="70" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Tecnológico de Monterrey" label="Tecnológico de Monterrey">
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="74" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Chaoyang University of Technology" label="Chaoyang University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="St. Martin de Porres Hospital" label="St. Martin de Porres Hospital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="Chung Hua University" label="Chung Hua University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="32" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="Tamkang University" label="Tamkang University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.0008818342151675485" />
+          <attvalue for="5" value="0.012907110890718426" />
+        </attvalues>
+      </node>
+      <node id="Hunan University" label="Hunan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Hunan Normal University" label="Hunan Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="Sichuan University" label="Sichuan University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="San Jose State University" label="San Jose State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="35" />
+        </attvalues>
+      </node>
+      <node id="Texas A&amp;M University" label="Texas A&amp;M University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="Boston College" label="Boston College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="Pennsylvania State University" label="Pennsylvania State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="36" />
+        </attvalues>
+      </node>
+      <node id="SUNY Oneonta" label="SUNY Oneonta">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="37" />
+        </attvalues>
+      </node>
+      <node id="University of Hartford" label="University of Hartford">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="37" />
+        </attvalues>
+      </node>
+      <node id="Polytechnic University of Bari" label="Polytechnic University of Bari">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="38" />
+        </attvalues>
+      </node>
+      <node id="Washington State University" label="Washington State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="22" />
+          <attvalue for="2" value="39" />
+        </attvalues>
+      </node>
+      <node id="University College Dublin" label="University College Dublin">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="40" />
+        </attvalues>
+      </node>
+      <node id="University of Limerick" label="University of Limerick">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="40" />
+        </attvalues>
+      </node>
+      <node id="Ohio University" label="Ohio University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="41" />
+        </attvalues>
+      </node>
+      <node id="Universidad Autónoma de Occidente" label="Universidad Autónoma de Occidente">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="42" />
+        </attvalues>
+      </node>
+      <node id="Jiangsu Normal University" label="Jiangsu Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Universidad Autónoma de Coahuila" label="Universidad Autónoma de Coahuila">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="University of Leeds" label="University of Leeds">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Leicester College" label="Leicester College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Queen Mary University of London" label="Queen Mary University of London">
+        <attvalues>
+          <attvalue for="0" value="6" />
+          <attvalue for="1" value="21" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Leeds Arts University" label="Leeds Arts University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="University of Leicester" label="University of Leicester">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Beijing University of Chemical Technology" label="Beijing University of Chemical Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Allameh Tabataba'i University" label="Allameh Tabataba'i University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="45" />
+        </attvalues>
+      </node>
+      <node id="Criminal Investigation Police University of China" label="Criminal Investigation Police University of China">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="45" />
+        </attvalues>
+      </node>
+      <node id="Jinggangshan University" label="Jinggangshan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="Beykoz Vocational School of Logistics" label="Beykoz Vocational School of Logistics">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="46" />
+        </attvalues>
+      </node>
+      <node id="Bingöl University" label="Bingöl University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="46" />
+        </attvalues>
+      </node>
+      <node id="Florida Gulf Coast University" label="Florida Gulf Coast University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="47" />
+        </attvalues>
+      </node>
+      <node id="American University of the Middle East" label="American University of the Middle East">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="48" />
+        </attvalues>
+      </node>
+      <node id="AAA College of Engineering and Technology" label="AAA College of Engineering and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="48" />
+        </attvalues>
+      </node>
+      <node id="Lebanese University" label="Lebanese University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="48" />
+        </attvalues>
+      </node>
+      <node id="Lebanese International University" label="Lebanese International University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="48" />
+        </attvalues>
+      </node>
+      <node id="Kwame Nkrumah University of Science and Technology" label="Kwame Nkrumah University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="201" />
+          <attvalue for="2" value="49" />
+        </attvalues>
+      </node>
+      <node id="Erasmus University Rotterdam" label="Erasmus University Rotterdam">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="201" />
+          <attvalue for="2" value="49" />
+        </attvalues>
+      </node>
+      <node id="University of Castilla-La Mancha" label="University of Castilla-La Mancha">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="36" />
+          <attvalue for="2" value="50" />
+        </attvalues>
+      </node>
+      <node id="Northern Alberta Institute of Technology" label="Northern Alberta Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="51" />
+        </attvalues>
+      </node>
+      <node id="Pharmaceutical Biotechnology (Czechia)" label="Pharmaceutical Biotechnology (Czechia)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="52" />
+        </attvalues>
+      </node>
+      <node id="Monash University" label="Monash University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="52" />
+        </attvalues>
+      </node>
+      <node id="Australian Regenerative Medicine Institute" label="Australian Regenerative Medicine Institute">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="10" />
+          <attvalue for="2" value="52" />
+        </attvalues>
+      </node>
+      <node id="University of Exeter" label="University of Exeter">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="53" />
+        </attvalues>
+      </node>
+      <node id="Covenant University" label="Covenant University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="53" />
+        </attvalues>
+      </node>
+      <node id="Luleå University of Technology" label="Luleå University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="53" />
+        </attvalues>
+      </node>
+      <node id="University of Eastern Finland" label="University of Eastern Finland">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="53" />
+        </attvalues>
+      </node>
+      <node id="Al Asyariah Mandar University" label="Al Asyariah Mandar University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="University of Lisbon" label="University of Lisbon">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="A'Sharqiyah University" label="A'Sharqiyah University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="Polytechnic Institute of Portalegre" label="Polytechnic Institute of Portalegre">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="Universitas Swadaya Gunung Jati" label="Universitas Swadaya Gunung Jati">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="College of Applied Sciences, Nizwa" label="College of Applied Sciences, Nizwa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="Shanghai Academy of Educational Sciences" label="Shanghai Academy of Educational Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.018747025999820983" />
+        </attvalues>
+      </node>
+      <node id="Wuhan Academy of Agricultural Sciences" label="Wuhan Academy of Agricultural Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.018747025999820983" />
+        </attvalues>
+      </node>
+      <node id="Ionian University" label="Ionian University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="56" />
+        </attvalues>
+      </node>
+      <node id="University of Crete" label="University of Crete">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="56" />
+        </attvalues>
+      </node>
+      <node id="Crete University Press" label="Crete University Press">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="56" />
+        </attvalues>
+      </node>
+      <node id="Universidad Complutense de Madrid" label="Universidad Complutense de Madrid">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="57" />
+        </attvalues>
+      </node>
+      <node id="Hindustan Aeronautics Limited (India)" label="Hindustan Aeronautics Limited (India)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="Politeknik Negeri Jember" label="Politeknik Negeri Jember">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="58" />
+        </attvalues>
+      </node>
+      <node id="Universitas Mulia" label="Universitas Mulia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="58" />
+        </attvalues>
+      </node>
+      <node id="Universitas Jember" label="Universitas Jember">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="58" />
+        </attvalues>
+      </node>
+      <node id="Universitas Balikpapan" label="Universitas Balikpapan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="58" />
+        </attvalues>
+      </node>
+      <node id="Southern Taiwan University of Science and Technology" label="Southern Taiwan University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.10714285714285714" />
+          <attvalue for="4" value="0.07142857142857141" />
+          <attvalue for="5" value="0.032876021186617914" />
+        </attvalues>
+      </node>
+      <node id="National Quemoy University" label="National Quemoy University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.020964954758989744" />
+        </attvalues>
+      </node>
+      <node id="Tokyo Gakugei University" label="Tokyo Gakugei University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="60" />
+        </attvalues>
+      </node>
+      <node id="Symbiosis International University" label="Symbiosis International University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="61" />
+        </attvalues>
+      </node>
+      <node id="University of Northern Iowa" label="University of Northern Iowa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="61" />
+        </attvalues>
+      </node>
+      <node id="National University of Tainan" label="National University of Tainan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.03571428571428571" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.014488336344999832" />
+        </attvalues>
+      </node>
+      <node id="King Faisal University" label="King Faisal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="62" />
+        </attvalues>
+      </node>
+      <node id="Universiti Teknologi Petronas" label="Universiti Teknologi Petronas">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="62" />
+        </attvalues>
+      </node>
+      <node id="Ajman University" label="Ajman University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="63" />
+        </attvalues>
+      </node>
+      <node id="Inner Mongolia Medical University" label="Inner Mongolia Medical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="64" />
+        </attvalues>
+      </node>
+      <node id="Jambi University" label="Jambi University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="65" />
+        </attvalues>
+      </node>
+      <node id="Baotou Teachers College" label="Baotou Teachers College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="66" />
+        </attvalues>
+      </node>
+      <node id="Empowerment Program" label="Empowerment Program">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Usmanu Danfodiyo University" label="Usmanu Danfodiyo University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="57" />
+          <attvalue for="2" value="67" />
+        </attvalues>
+      </node>
+      <node id="Sokoto State University" label="Sokoto State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="57" />
+          <attvalue for="2" value="67" />
+        </attvalues>
+      </node>
+      <node id="North South University" label="North South University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="57" />
+          <attvalue for="2" value="67" />
+        </attvalues>
+      </node>
+      <node id="Rivne State University of Humanities" label="Rivne State University of Humanities">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="68" />
+        </attvalues>
+      </node>
+      <node id="Tel Aviv University" label="Tel Aviv University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="69" />
+        </attvalues>
+      </node>
+      <node id="Al-Zaytoonah University of Jordan" label="Al-Zaytoonah University of Jordan">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="70" />
+        </attvalues>
+      </node>
+      <node id="King Khalid University" label="King Khalid University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="71" />
+        </attvalues>
+      </node>
+      <node id="Public Authority for Applied Education and Training" label="Public Authority for Applied Education and Training">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="29" />
+        </attvalues>
+      </node>
+      <node id="Necmettin Erbakan University" label="Necmettin Erbakan University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="51" />
+          <attvalue for="2" value="72" />
+        </attvalues>
+      </node>
+      <node id="Universitat de València" label="Universitat de València">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="73" />
+        </attvalues>
+      </node>
+      <node id="Shahid Rajaee Teacher Training University" label="Shahid Rajaee Teacher Training University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="73" />
+        </attvalues>
+      </node>
+      <node id="Hunan University of Science and Technology" label="Hunan University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="74" />
+        </attvalues>
+      </node>
+      <node id="Chihlee Institute of Technology" label="Chihlee Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.17857142857142855" />
+          <attvalue for="4" value="0.07238907477002714" />
+          <attvalue for="5" value="0.02945166886387376" />
+        </attvalues>
+      </node>
+      <node id="University of Newcastle Australia" label="University of Newcastle Australia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="75" />
+        </attvalues>
+      </node>
+      <node id="Qatar Science and Technology Park" label="Qatar Science and Technology Park">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="75" />
+        </attvalues>
+      </node>
+      <node id="National Institution for Transforming India Aayog" label="National Institution for Transforming India Aayog">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="75" />
+        </attvalues>
+      </node>
+      <node id="University of Foggia" label="University of Foggia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="76" />
+        </attvalues>
+      </node>
+      <node id="University of Modena and Reggio Emilia" label="University of Modena and Reggio Emilia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="76" />
+        </attvalues>
+      </node>
+      <node id="Institute for Biomedical Research and Innovation" label="Institute for Biomedical Research and Innovation">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="76" />
+        </attvalues>
+      </node>
+      <node id="University of Palermo" label="University of Palermo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="76" />
+        </attvalues>
+      </node>
+      <node id="Shanghai International Studies University" label="Shanghai International Studies University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="77" />
+        </attvalues>
+      </node>
+      <node id="Sri Venkateswara University" label="Sri Venkateswara University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="78" />
+        </attvalues>
+      </node>
+      <node id="Saveetha University" label="Saveetha University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="78" />
+        </attvalues>
+      </node>
+      <node id="Annamalai University" label="Annamalai University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="78" />
+        </attvalues>
+      </node>
+      <node id="Islamic Azad University, Tehran" label="Islamic Azad University, Tehran">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="79" />
+        </attvalues>
+      </node>
+      <node id="Universidad de La Laguna" label="Universidad de La Laguna">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="80" />
+        </attvalues>
+      </node>
+      <node id="University of Bengkulu" label="University of Bengkulu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="81" />
+        </attvalues>
+      </node>
+      <node id="University of Indonesia" label="University of Indonesia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="81" />
+        </attvalues>
+      </node>
+      <node id="University of Malaya" label="University of Malaya">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="81" />
+        </attvalues>
+      </node>
+      <node id="Universitas Dehasen Bengkulu" label="Universitas Dehasen Bengkulu">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="81" />
+        </attvalues>
+      </node>
+      <node id="State University of Padang" label="State University of Padang">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="82" />
+        </attvalues>
+      </node>
+      <node id="Yogyakarta State University" label="Yogyakarta State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="82" />
+        </attvalues>
+      </node>
+      <node id="Universidade da Madeira" label="Universidade da Madeira">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="Iscte – Instituto Universitário de Lisboa" label="Iscte – Instituto Universitário de Lisboa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="83" />
+        </attvalues>
+      </node>
+      <node id="Universidad Nacional del Santa" label="Universidad Nacional del Santa">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="84" />
+        </attvalues>
+      </node>
+      <node id="National University of Trujillo" label="National University of Trujillo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="84" />
+        </attvalues>
+      </node>
+      <node id="Universidad César Vallejo" label="Universidad César Vallejo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="84" />
+        </attvalues>
+      </node>
+      <node id="Chulalongkorn University" label="Chulalongkorn University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="85" />
+        </attvalues>
+      </node>
+      <node id="Universidad de Granada" label="Universidad de Granada">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="85" />
+        </attvalues>
+      </node>
+      <node id="University of Alicante" label="University of Alicante">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="ELLIS Alicante" label="ELLIS Alicante">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="35" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="National Taipei University of Technology" label="National Taipei University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.07142857142857142" />
+          <attvalue for="4" value="0.0002035002035002035" />
+          <attvalue for="5" value="0.012332691077102326" />
+        </attvalues>
+      </node>
+      <node id="University College London" label="University College London">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="33" />
+          <attvalue for="2" value="87" />
+        </attvalues>
+      </node>
+      <node id="Universitas Negeri Surabaya" label="Universitas Negeri Surabaya">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="88" />
+        </attvalues>
+      </node>
+      <node id="City University of New York" label="City University of New York">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="89" />
+        </attvalues>
+      </node>
+      <node id="International Institute of Information Technology" label="International Institute of Information Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Vinayaka Missions University" label="Vinayaka Missions University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Chitkara University" label="Chitkara University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Noida International University" label="Noida International University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="Bar-Ilan University" label="Bar-Ilan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="90" />
+        </attvalues>
+      </node>
+      <node id="University of Memphis" label="University of Memphis">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="388" />
+          <attvalue for="2" value="91" />
+        </attvalues>
+      </node>
+      <node id="University of Notre Dame" label="University of Notre Dame">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="388" />
+          <attvalue for="2" value="91" />
+        </attvalues>
+      </node>
+      <node id="Universidad de Salamanca" label="Universidad de Salamanca">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Logistics University of People's Armed Police Force" label="Logistics University of People's Armed Police Force">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="92" />
+        </attvalues>
+      </node>
+      <node id="Tianjin Agricultural University" label="Tianjin Agricultural University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="92" />
+        </attvalues>
+      </node>
+      <node id="Tianjin Medical University" label="Tianjin Medical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="92" />
+        </attvalues>
+      </node>
+      <node id="Tianjin Tianhe Hospital" label="Tianjin Tianhe Hospital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="92" />
+        </attvalues>
+      </node>
+      <node id="Singapore Institute of Technology" label="Singapore Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="93" />
+        </attvalues>
+      </node>
+      <node id="Dalat University" label="Dalat University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="94" />
+        </attvalues>
+      </node>
+      <node id="University of Milan" label="University of Milan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="95" />
+        </attvalues>
+      </node>
+      <node id="University of Calicut" label="University of Calicut">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="96" />
+        </attvalues>
+      </node>
+      <node id="Lovely Professional University" label="Lovely Professional University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="96" />
+        </attvalues>
+      </node>
+      <node id="Universitat de Lleida" label="Universitat de Lleida">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="97" />
+        </attvalues>
+      </node>
+      <node id="University of Taipei" label="University of Taipei">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.03571428571428571" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.010179199483926716" />
+        </attvalues>
+      </node>
+      <node id="Wuhan University" label="Wuhan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="98" />
+        </attvalues>
+      </node>
+      <node id="Bern University of Applied Sciences" label="Bern University of Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Admiral Makarov National University of Shipbuilding" label="Admiral Makarov National University of Shipbuilding">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="99" />
+        </attvalues>
+      </node>
+      <node id="Kherson State Maritime Academy" label="Kherson State Maritime Academy">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="99" />
+        </attvalues>
+      </node>
+      <node id="University of Huddersfield" label="University of Huddersfield">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="100" />
+        </attvalues>
+      </node>
+      <node id="Sanda University" label="Sanda University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="King Mongkut's University of Technology North Bangkok" label="King Mongkut's University of Technology North Bangkok">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="101" />
+        </attvalues>
+      </node>
+      <node id="Baylor College of Medicine" label="Baylor College of Medicine">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="102" />
+        </attvalues>
+      </node>
+      <node id="The University of Texas at Austin" label="The University of Texas at Austin">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="102" />
+        </attvalues>
+      </node>
+      <node id="Universidad Técnica de Ambato" label="Universidad Técnica de Ambato">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="103" />
+        </attvalues>
+      </node>
+      <node id="Pontificia Universidad Católica del Ecuador" label="Pontificia Universidad Católica del Ecuador">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="103" />
+        </attvalues>
+      </node>
+      <node id="National Taichung University of Science and Technology" label="National Taichung University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.10714285714285714" />
+          <attvalue for="4" value="0.0009605033414557223" />
+          <attvalue for="5" value="0.01590093367218048" />
+        </attvalues>
+      </node>
+      <node id="Carnegie Mellon University Qatar" label="Carnegie Mellon University Qatar">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="Musamus Merauke University" label="Musamus Merauke University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="104" />
+        </attvalues>
+      </node>
+      <node id="Universitas Muhammadiyah Tapanuli Selatan" label="Universitas Muhammadiyah Tapanuli Selatan">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="104" />
+        </attvalues>
+      </node>
+      <node id="New York University" label="New York University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.03571428571428571" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.015270322268014034" />
+        </attvalues>
+      </node>
+      <node id="Jiangxi Normal University" label="Jiangxi Normal University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Shangrao Normal University" label="Shangrao Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="17" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Communication University of China" label="Communication University of China">
+        <attvalues>
+          <attvalue for="0" value="4" />
+          <attvalue for="1" value="25" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Vinnytsia Mykhailo Kotsiubynskyi State Pedagogical University" label="Vinnytsia Mykhailo Kotsiubynskyi State Pedagogical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="107" />
+        </attvalues>
+      </node>
+      <node id="Université Ibn-Tofail" label="Université Ibn-Tofail">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="108" />
+        </attvalues>
+      </node>
+      <node id="Mohammed V University" label="Mohammed V University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="108" />
+        </attvalues>
+      </node>
+      <node id="Max Planck Institute for Software Systems" label="Max Planck Institute for Software Systems">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="National Tsing Hua University" label="National Tsing Hua University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="109" />
+        </attvalues>
+      </node>
+      <node id="National Taiwan University of Arts" label="National Taiwan University of Arts">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="109" />
+        </attvalues>
+      </node>
+      <node id="Supreme Court of the United States" label="Supreme Court of the United States">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="110" />
+        </attvalues>
+      </node>
+      <node id="Beijing University of Posts and Telecommunications" label="Beijing University of Posts and Telecommunications">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="110" />
+        </attvalues>
+      </node>
+      <node id="Zhengzhou University of Light Industry" label="Zhengzhou University of Light Industry">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="110" />
+        </attvalues>
+      </node>
+      <node id="Zhetysu University named after Ilyas Zhansugurov" label="Zhetysu University named after Ilyas Zhansugurov">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="111" />
+        </attvalues>
+      </node>
+      <node id="Universidad de Valladolid" label="Universidad de Valladolid">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="57" />
+        </attvalues>
+      </node>
+      <node id="Universidad de León" label="Universidad de León">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="57" />
+        </attvalues>
+      </node>
+      <node id="University of Florence" label="University of Florence">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="112" />
+        </attvalues>
+      </node>
+      <node id="Georgia Tech Research Institute" label="Georgia Tech Research Institute">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="113" />
+        </attvalues>
+      </node>
+      <node id="Michigan Technological University" label="Michigan Technological University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="113" />
+        </attvalues>
+      </node>
+      <node id="Georgia Institute of Technology" label="Georgia Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="113" />
+        </attvalues>
+      </node>
+      <node id="University College Cork" label="University College Cork">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Georg Simon Ohm University of Applied Sciences Nuremberg" label="Georg Simon Ohm University of Applied Sciences Nuremberg">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="114" />
+        </attvalues>
+      </node>
+      <node id="Uppsala University" label="Uppsala University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="24" />
+          <attvalue for="2" value="114" />
+        </attvalues>
+      </node>
+      <node id="California Polytechnic State University" label="California Polytechnic State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="115" />
+        </attvalues>
+      </node>
+      <node id="University of Baghdad" label="University of Baghdad">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="116" />
+        </attvalues>
+      </node>
+      <node id="Iraqi University" label="Iraqi University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="116" />
+        </attvalues>
+      </node>
+      <node id="Universiti Putra Malaysia" label="Universiti Putra Malaysia">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="59" />
+          <attvalue for="2" value="106" />
+        </attvalues>
+      </node>
+      <node id="Peru State College" label="Peru State College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="117" />
+        </attvalues>
+      </node>
+      <node id="Zhongshan Hospital" label="Zhongshan Hospital">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="118" />
+        </attvalues>
+      </node>
+      <node id="Korea Advanced Institute of Science and Technology" label="Korea Advanced Institute of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="119" />
+        </attvalues>
+      </node>
+      <node id="University of Michigan–Ann Arbor" label="University of Michigan–Ann Arbor">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="16" />
+          <attvalue for="2" value="119" />
+        </attvalues>
+      </node>
+      <node id="Polytechnic University of Turin" label="Polytechnic University of Turin">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="120" />
+        </attvalues>
+      </node>
+      <node id="Radiotelevisione Italiana (Italy)" label="Radiotelevisione Italiana (Italy)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="120" />
+        </attvalues>
+      </node>
+      <node id="Wuhan University of Technology" label="Wuhan University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.03571428571428571" />
+          <attvalue for="4" value="0.0" />
+          <attvalue for="5" value="0.010779512574685924" />
+        </attvalues>
+      </node>
+      <node id="St. Paul University Philippines" label="St. Paul University Philippines">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="Chengdu University of Technology" label="Chengdu University of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="University of Girona" label="University of Girona">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="Guangzhou Electronic Technology (China)" label="Guangzhou Electronic Technology (China)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="Chengdu Medical College" label="Chengdu Medical College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="Science and Technology Department of Sichuan Province" label="Science and Technology Department of Sichuan Province">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="121" />
+        </attvalues>
+      </node>
+      <node id="Ural Federal University" label="Ural Federal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="122" />
+        </attvalues>
+      </node>
+      <node id="Soochow University" label="Soochow University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="1" />
+          <attvalue for="3" value="0.17857142857142855" />
+          <attvalue for="4" value="0.0029887220363410843" />
+          <attvalue for="5" value="0.025453887131869163" />
+        </attvalues>
+      </node>
+      <node id="Technical University of Košice" label="Technical University of Košice">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="123" />
+        </attvalues>
+      </node>
+      <node id="Sumy State A.S.Makarenko Pedagogical University" label="Sumy State A.S.Makarenko Pedagogical University">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="124" />
+        </attvalues>
+      </node>
+      <node id="Vinnytsia National Technical University" label="Vinnytsia National Technical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="8" />
+          <attvalue for="2" value="124" />
+        </attvalues>
+      </node>
+      <node id="Xi’an Jiaotong-Liverpool University" label="Xi’an Jiaotong-Liverpool University">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="Golestan University" label="Golestan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="45" />
+        </attvalues>
+      </node>
+      <node id="University of Waterloo" label="University of Waterloo">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="126" />
+        </attvalues>
+      </node>
+      <node id="Ningxia Normal University" label="Ningxia Normal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="127" />
+        </attvalues>
+      </node>
+      <node id="Kings Health Partners" label="Kings Health Partners">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Colorado State University" label="Colorado State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="128" />
+        </attvalues>
+      </node>
+      <node id="University of Technology Sydney" label="University of Technology Sydney">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="129" />
+        </attvalues>
+      </node>
+      <node id="University of Padua" label="University of Padua">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="130" />
+        </attvalues>
+      </node>
+      <node id="George Washington University" label="George Washington University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="131" />
+        </attvalues>
+      </node>
+      <node id="George Washington University Virginia Campus" label="George Washington University Virginia Campus">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="131" />
+        </attvalues>
+      </node>
+      <node id="University of St. Gallen" label="University of St. Gallen">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="132" />
+        </attvalues>
+      </node>
+      <node id="William &amp; Mary" label="William &amp; Mary">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="89" />
+          <attvalue for="2" value="133" />
+        </attvalues>
+      </node>
+      <node id="Williams (United States)" label="Williams (United States)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="89" />
+          <attvalue for="2" value="133" />
+        </attvalues>
+      </node>
+      <node id="Aga Khan Development Network" label="Aga Khan Development Network">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="134" />
+        </attvalues>
+      </node>
+      <node id="Aga Khan University" label="Aga Khan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="134" />
+        </attvalues>
+      </node>
+      <node id="Universitas Pendidikan Ganesha" label="Universitas Pendidikan Ganesha">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="135" />
+        </attvalues>
+      </node>
+      <node id="Indonesia University of Education" label="Indonesia University of Education">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="135" />
+        </attvalues>
+      </node>
+      <node id="Emirates College for Advanced Education" label="Emirates College for Advanced Education">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="136" />
+        </attvalues>
+      </node>
+      <node id="Benemérita Universidad Autónoma de Puebla" label="Benemérita Universidad Autónoma de Puebla">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Surgut State University" label="Surgut State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="137" />
+        </attvalues>
+      </node>
+      <node id="Alibaba Group (China)" label="Alibaba Group (China)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="20" />
+          <attvalue for="2" value="28" />
+        </attvalues>
+      </node>
+      <node id="Central Queensland University" label="Central Queensland University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="138" />
+        </attvalues>
+      </node>
+      <node id="Rochester Institute of Technology" label="Rochester Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="139" />
+        </attvalues>
+      </node>
+      <node id="Universidade Lusófona" label="Universidade Lusófona">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="140" />
+        </attvalues>
+      </node>
+      <node id="University of Economics Varna" label="University of Economics Varna">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="141" />
+        </attvalues>
+      </node>
+      <node id="Tecnológico Nacional de México" label="Tecnológico Nacional de México">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="Southeast Asia University" label="Southeast Asia University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="142" />
+        </attvalues>
+      </node>
+      <node id="Bangkok University" label="Bangkok University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="142" />
+        </attvalues>
+      </node>
+      <node id="Innova HealthCare Services" label="Innova HealthCare Services">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="142" />
+        </attvalues>
+      </node>
+      <node id="Haaga-Helia University of Applied Sciences" label="Haaga-Helia University of Applied Sciences">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="Norwegian University of Science and Technology" label="Norwegian University of Science and Technology">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="University of Aveiro" label="University of Aveiro">
+        <attvalues>
+          <attvalue for="0" value="2" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="144" />
+        </attvalues>
+      </node>
+      <node id="Universitas Muhammadiyah Kupang" label="Universitas Muhammadiyah Kupang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="9" />
+          <attvalue for="2" value="88" />
+        </attvalues>
+      </node>
+      <node id="City University of Macau" label="City University of Macau">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="145" />
+        </attvalues>
+      </node>
+      <node id="Management and Science University" label="Management and Science University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="145" />
+        </attvalues>
+      </node>
+      <node id="Institute for Literature" label="Institute for Literature">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="146" />
+        </attvalues>
+      </node>
+      <node id="Nevşehir Hacı Bektaş Veli University" label="Nevşehir Hacı Bektaş Veli University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="72" />
+        </attvalues>
+      </node>
+      <node id="Karadeniz Technical University" label="Karadeniz Technical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="72" />
+        </attvalues>
+      </node>
+      <node id="Universitas Muhammadiyah Prof Dr Hamka" label="Universitas Muhammadiyah Prof Dr Hamka">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="147" />
+        </attvalues>
+      </node>
+      <node id="University of Malta" label="University of Malta">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="148" />
+        </attvalues>
+      </node>
+      <node id="King Mongkut's Institute of Technology Ladkrabang" label="King Mongkut's Institute of Technology Ladkrabang">
+        <attvalues>
+          <attvalue for="0" value="3" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="149" />
+        </attvalues>
+      </node>
+      <node id="Shandong University" label="Shandong University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="150" />
+        </attvalues>
+      </node>
+      <node id="Shandong First Medical University" label="Shandong First Medical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="150" />
+        </attvalues>
+      </node>
+      <node id="Drexel University" label="Drexel University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="151" />
+        </attvalues>
+      </node>
+      <node id="Auburn University" label="Auburn University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="151" />
+        </attvalues>
+      </node>
+      <node id="East Carolina University" label="East Carolina University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="151" />
+        </attvalues>
+      </node>
+      <node id="Southwest University" label="Southwest University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="152" />
+        </attvalues>
+      </node>
+      <node id="Southwest Minzu University" label="Southwest Minzu University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="6" />
+          <attvalue for="2" value="152" />
+        </attvalues>
+      </node>
+      <node id="University of Central Florida" label="University of Central Florida">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="153" />
+        </attvalues>
+      </node>
+      <node id="Assumption College" label="Assumption College">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="153" />
+        </attvalues>
+      </node>
+      <node id="University of Applied Sciences St. Gallen" label="University of Applied Sciences St. Gallen">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="132" />
+        </attvalues>
+      </node>
+      <node id="Salahaddin University-Erbil" label="Salahaddin University-Erbil">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="154" />
+        </attvalues>
+      </node>
+      <node id="University of Kurdistan Hewler" label="University of Kurdistan Hewler">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="154" />
+        </attvalues>
+      </node>
+      <node id="Universidade do Porto" label="Universidade do Porto">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="144" />
+        </attvalues>
+      </node>
+      <node id="State University of Jakarta" label="State University of Jakarta">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="155" />
+        </attvalues>
+      </node>
+      <node id="Jiangnan University" label="Jiangnan University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="156" />
+        </attvalues>
+      </node>
+      <node id="Naval University of Engineering" label="Naval University of Engineering">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="157" />
+        </attvalues>
+      </node>
+      <node id="University of Sousse" label="University of Sousse">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="158" />
+        </attvalues>
+      </node>
+      <node id="Tunis University" label="Tunis University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Universidad a Distancia de Madrid" label="Universidad a Distancia de Madrid">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="Queen's University Belfast" label="Queen's University Belfast">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="159" />
+        </attvalues>
+      </node>
+      <node id="Wuhan Institute of Technology" label="Wuhan Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="160" />
+        </attvalues>
+      </node>
+      <node id="Tashkent State Pedagogical University named after Nizami" label="Tashkent State Pedagogical University named after Nizami">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="161" />
+        </attvalues>
+      </node>
+      <node id="Kokand State Pedagogical Institute named after Mukimi" label="Kokand State Pedagogical Institute named after Mukimi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="161" />
+        </attvalues>
+      </node>
+      <node id="Tashkent University of Information Technology" label="Tashkent University of Information Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="161" />
+        </attvalues>
+      </node>
+      <node id="University of California, Irvine" label="University of California, Irvine">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="162" />
+        </attvalues>
+      </node>
+      <node id="North Minzu University" label="North Minzu University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="163" />
+        </attvalues>
+      </node>
+      <node id="Alfaisal University" label="Alfaisal University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="70" />
+        </attvalues>
+      </node>
+      <node id="University of Nicosia" label="University of Nicosia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="164" />
+        </attvalues>
+      </node>
+      <node id="Chongqing Vocational and Technical University of Mechatronics" label="Chongqing Vocational and Technical University of Mechatronics">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="165" />
+        </attvalues>
+      </node>
+      <node id="Chongqing Vocational Institute of Engineering" label="Chongqing Vocational Institute of Engineering">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="165" />
+        </attvalues>
+      </node>
+      <node id="Changzhou Vocational Institute of Light Industry" label="Changzhou Vocational Institute of Light Industry">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="165" />
+        </attvalues>
+      </node>
+      <node id="Jakarta Theological Seminary" label="Jakarta Theological Seminary">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="166" />
+        </attvalues>
+      </node>
+      <node id="Guangdong University Of Finances and Economics" label="Guangdong University Of Finances and Economics">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="167" />
+        </attvalues>
+      </node>
+      <node id="Guangdong University of Foreign Studies" label="Guangdong University of Foreign Studies">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="167" />
+        </attvalues>
+      </node>
+      <node id="Guangzhou Academy of Special Equipment Inspection and Testing" label="Guangzhou Academy of Special Equipment Inspection and Testing">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="168" />
+        </attvalues>
+      </node>
+      <node id="Bulacan State University" label="Bulacan State University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="169" />
+        </attvalues>
+      </node>
+      <node id="State University of New York" label="State University of New York">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="170" />
+        </attvalues>
+      </node>
+      <node id="Amrita Vishwa Vidyapeetham" label="Amrita Vishwa Vidyapeetham">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="171" />
+        </attvalues>
+      </node>
+      <node id="Hainan Medical University" label="Hainan Medical University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="Victoria University of Wellington" label="Victoria University of Wellington">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="Burdur Mehmet Akif Ersoy Üniversitesi" label="Burdur Mehmet Akif Ersoy Üniversitesi">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Adam Mickiewicz University in Poznań" label="Adam Mickiewicz University in Poznań">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="Universidad Autónoma de Madrid" label="Universidad Autónoma de Madrid">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="7" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="Universidad de Murcia" label="Universidad de Murcia">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="Citadel" label="Citadel">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="105" />
+        </attvalues>
+      </node>
+      <node id="Fashion Institute of Technology" label="Fashion Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="Assumption University" label="Assumption University">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="College of Tourism" label="College of Tourism">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="143" />
+        </attvalues>
+      </node>
+      <node id="Shanghai Shipbuilding Technology Research Institute" label="Shanghai Shipbuilding Technology Research Institute">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="University of Calgary" label="University of Calgary">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="54" />
+        </attvalues>
+      </node>
+      <node id="Karlsruhe Institute of Technology" label="Karlsruhe Institute of Technology">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="55" />
+        </attvalues>
+      </node>
+      <node id="Dominion (United States)" label="Dominion (United States)">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="17" />
+        </attvalues>
+      </node>
+      <node id="National Technical University of Athens" label="National Technical University of Athens">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="86" />
+        </attvalues>
+      </node>
+      <node id="State University of Malang" label="State University of Malang">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="59" />
+        </attvalues>
+      </node>
+      <node id="Universidad del Norte" label="Universidad del Norte">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="125" />
+        </attvalues>
+      </node>
+      <node id="University of Cartagena" label="University of Cartagena">
+        <attvalues>
+          <attvalue for="0" value="1" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="125" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Murdoch University" target="Curtin University" id="0" weight="2" />
+      <edge source="Murdoch University" target="Hindustan Aeronautics Limited (India)" id="1" weight="1" />
+      <edge source="Curtin University" target="Hindustan Aeronautics Limited (India)" id="2" weight="1" />
+      <edge source="Wenzhou University of Technology" target="Fu Jen Catholic University" id="3" weight="1" />
+      <edge source="Wenzhou University of Technology" target="Wenzhou University" id="4" weight="1" />
+      <edge source="Wenzhou University of Technology" target="National Taichung University of Education" id="5" weight="1" />
+      <edge source="Wenzhou University of Technology" target="National Taiwan University of Science and Technology" id="6" weight="1" />
+      <edge source="Fu Jen Catholic University" target="Wenzhou University" id="7" weight="1" />
+      <edge source="Fu Jen Catholic University" target="National Taichung University of Education" id="8" weight="1" />
+      <edge source="Fu Jen Catholic University" target="National Taiwan University of Science and Technology" id="9" weight="1" />
+      <edge source="Wenzhou University" target="National Taichung University of Education" id="10" weight="2" />
+      <edge source="Wenzhou University" target="National Taiwan University of Science and Technology" id="11" weight="2" />
+      <edge source="Wenzhou University" target="Central China Normal University" id="12" weight="1" />
+      <edge source="Wenzhou University" target="Soochow University" id="13" weight="1" />
+      <edge source="Wenzhou University" target="Yuan Ze University" id="14" weight="1" />
+      <edge source="National Taichung University of Education" target="National Taiwan University of Science and Technology" id="15" weight="9" />
+      <edge source="National Taichung University of Education" target="National Chin-Yi University of Technology" id="16" weight="1" />
+      <edge source="National Taichung University of Education" target="Ling Tung University" id="17" weight="1" />
+      <edge source="National Taichung University of Education" target="Yuan Ze University" id="18" weight="7" />
+      <edge source="National Taichung University of Education" target="Universitas Muhammadiyah Kalimantan Timur" id="19" weight="1" />
+      <edge source="National Taichung University of Education" target="Providence University" id="20" weight="1" />
+      <edge source="National Taichung University of Education" target="Taipei Medical University-Shuang Ho Hospital" id="21" weight="1" />
+      <edge source="National Taichung University of Education" target="Taipei Medical University" id="22" weight="2" />
+      <edge source="National Taichung University of Education" target="Tamkang University" id="23" weight="1" />
+      <edge source="National Taichung University of Education" target="National Yunlin University of Science and Technology" id="24" weight="1" />
+      <edge source="National Taichung University of Education" target="Chihlee Institute of Technology" id="25" weight="1" />
+      <edge source="National Taichung University of Education" target="National Taipei University of Technology" id="26" weight="1" />
+      <edge source="National Taichung University of Education" target="National Taichung University of Science and Technology" id="27" weight="1" />
+      <edge source="National Taichung University of Education" target="Central China Normal University" id="28" weight="1" />
+      <edge source="National Taichung University of Education" target="Soochow University" id="29" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="National Chin-Yi University of Technology" id="30" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Ling Tung University" id="31" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Yuan Ze University" id="32" weight="7" />
+      <edge source="National Taiwan University of Science and Technology" target="Universitas Muhammadiyah Kalimantan Timur" id="33" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Providence University" id="34" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Taipei Medical University-Shuang Ho Hospital" id="35" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Taipei Medical University" id="36" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="National Yunlin University of Science and Technology" id="37" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Chihlee Institute of Technology" id="38" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="National Taipei University of Technology" id="39" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="National Taichung University of Science and Technology" id="40" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Central China Normal University" id="41" weight="1" />
+      <edge source="National Taiwan University of Science and Technology" target="Soochow University" id="42" weight="1" />
+      <edge source="Nantong University" target="Affiliated Hospital of Nantong University" id="43" weight="1" />
+      <edge source="National Cheng Kung University" target="National Yunlin University of Science and Technology" id="44" weight="3" />
+      <edge source="National Cheng Kung University" target="Southern Taiwan University of Science and Technology" id="45" weight="1" />
+      <edge source="National Cheng Kung University" target="National Quemoy University" id="46" weight="1" />
+      <edge source="National Yunlin University of Science and Technology" target="Chihlee Institute of Technology" id="47" weight="1" />
+      <edge source="National Yunlin University of Science and Technology" target="Yuan Ze University" id="48" weight="1" />
+      <edge source="Beijing Normal University" target="Central China Normal University" id="49" weight="1" />
+      <edge source="Beijing Normal University" target="New York University" id="50" weight="1" />
+      <edge source="Central China Normal University" target="Shanghai Academy of Educational Sciences" id="51" weight="1" />
+      <edge source="Central China Normal University" target="Wuhan Academy of Agricultural Sciences" id="52" weight="1" />
+      <edge source="Central China Normal University" target="Wuhan University of Technology" id="53" weight="1" />
+      <edge source="Central China Normal University" target="Soochow University" id="54" weight="1" />
+      <edge source="Central China Normal University" target="Yuan Ze University" id="55" weight="1" />
+      <edge source="Zhejiang University" target="Zhejiang University of Science and Technology" id="56" weight="1" />
+      <edge source="Zhejiang University" target="University Town of Shenzhen" id="57" weight="1" />
+      <edge source="Zhejiang University" target="Zhejiang Normal University" id="58" weight="1" />
+      <edge source="Zhejiang University" target="National Taiwan Normal University" id="59" weight="1" />
+      <edge source="Zhejiang University" target="Shenzhen University" id="60" weight="1" />
+      <edge source="Zhejiang University" target="Qingdao University" id="61" weight="1" />
+      <edge source="Zhejiang University" target="Qingdao University of Science and Technology" id="62" weight="1" />
+      <edge source="Jinan University" target="Guangzhou University" id="63" weight="1" />
+      <edge source="National Chin-Yi University of Technology" target="Ling Tung University" id="64" weight="1" />
+      <edge source="National Chin-Yi University of Technology" target="Yuan Ze University" id="65" weight="1" />
+      <edge source="Ling Tung University" target="Yuan Ze University" id="66" weight="1" />
+      <edge source="Yuan Ze University" target="Universitas Muhammadiyah Kalimantan Timur" id="67" weight="1" />
+      <edge source="Yuan Ze University" target="Providence University" id="68" weight="1" />
+      <edge source="Yuan Ze University" target="Taipei Medical University-Shuang Ho Hospital" id="69" weight="1" />
+      <edge source="Yuan Ze University" target="Taipei Medical University" id="70" weight="1" />
+      <edge source="Yuan Ze University" target="Chihlee Institute of Technology" id="71" weight="1" />
+      <edge source="Yuan Ze University" target="National Taichung University of Science and Technology" id="72" weight="1" />
+      <edge source="Yuan Ze University" target="Soochow University" id="73" weight="1" />
+      <edge source="Universitas Muhammadiyah Kalimantan Timur" target="Providence University" id="74" weight="1" />
+      <edge source="National University of Lesotho" target="University of Pretoria" id="75" weight="1" />
+      <edge source="National University of Lesotho" target="University of Nigeria" id="76" weight="1" />
+      <edge source="University of Pretoria" target="University of Nigeria" id="77" weight="1" />
+      <edge source="Taipei Medical University-Shuang Ho Hospital" target="Taipei Medical University" id="78" weight="1" />
+      <edge source="Taipei Medical University" target="Tamkang University" id="79" weight="1" />
+      <edge source="Northwest Normal University" target="Education University of Hong Kong" id="80" weight="1" />
+      <edge source="Education University of Hong Kong" target="Chinese University of Hong Kong" id="81" weight="2" />
+      <edge source="Education University of Hong Kong" target="UNSW Sydney" id="82" weight="1" />
+      <edge source="Education University of Hong Kong" target="Shanghai Jiao Tong University" id="83" weight="1" />
+      <edge source="Education University of Hong Kong" target="Harvard University" id="84" weight="1" />
+      <edge source="Education University of Hong Kong" target="University of Toronto" id="85" weight="1" />
+      <edge source="Education University of Hong Kong" target="Tai Po Hospital" id="86" weight="1" />
+      <edge source="Education University of Hong Kong" target="Boston University" id="87" weight="1" />
+      <edge source="Education University of Hong Kong" target="Institute for Christian Studies" id="88" weight="1" />
+      <edge source="Education University of Hong Kong" target="Empowerment Program" id="89" weight="1" />
+      <edge source="Education University of Hong Kong" target="Sanda University" id="90" weight="1" />
+      <edge source="KTH Royal Institute of Technology" target="École Polytechnique Fédérale de Lausanne" id="91" weight="2" />
+      <edge source="KTH Royal Institute of Technology" target="Bern University of Applied Sciences" id="92" weight="1" />
+      <edge source="École Polytechnique Fédérale de Lausanne" target="University of Alicante" id="93" weight="1" />
+      <edge source="École Polytechnique Fédérale de Lausanne" target="ELLIS Alicante" id="94" weight="1" />
+      <edge source="École Polytechnique Fédérale de Lausanne" target="Bern University of Applied Sciences" id="95" weight="1" />
+      <edge source="École Polytechnique Fédérale de Lausanne" target="Tunis University" id="96" weight="1" />
+      <edge source="Institute of Public Health" target="Institute of Medical Sciences" id="97" weight="1" />
+      <edge source="Institute of Public Health" target="Parul University" id="98" weight="1" />
+      <edge source="Institute of Medical Sciences" target="Parul University" id="99" weight="1" />
+      <edge source="Parul University" target="International Institute of Information Technology" id="100" weight="1" />
+      <edge source="Parul University" target="Vinayaka Missions University" id="101" weight="1" />
+      <edge source="Parul University" target="Chitkara University" id="102" weight="1" />
+      <edge source="Parul University" target="Noida International University" id="103" weight="1" />
+      <edge source="Hangzhou Normal University" target="Zhejiang Shuren University" id="104" weight="1" />
+      <edge source="Hangzhou Normal University" target="Affiliated Hospital of Chengde Medical College" id="105" weight="1" />
+      <edge source="Hangzhou Normal University" target="China University of Petroleum, Beijing" id="106" weight="1" />
+      <edge source="Hangzhou Normal University" target="Chengde Medical University" id="107" weight="1" />
+      <edge source="Changchun Normal University" target="Xinyang Normal University" id="108" weight="1" />
+      <edge source="University of Hong Kong" target="South China Normal University" id="109" weight="1" />
+      <edge source="University of Hong Kong" target="Chinese University of Hong Kong" id="110" weight="1" />
+      <edge source="University of Hong Kong" target="Deakin University" id="111" weight="1" />
+      <edge source="University of Hong Kong" target="Coventry University" id="112" weight="1" />
+      <edge source="University of Hong Kong" target="Sun Yat-sen University" id="113" weight="1" />
+      <edge source="University of Hong Kong" target="The Hang Seng University of Hong Kong" id="114" weight="1" />
+      <edge source="South China Normal University" target="Chinese University of Hong Kong" id="115" weight="1" />
+      <edge source="South China Normal University" target="Deakin University" id="116" weight="1" />
+      <edge source="South China Normal University" target="Coventry University" id="117" weight="1" />
+      <edge source="South China Normal University" target="Sun Yat-sen University" id="118" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="Deakin University" id="119" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="Coventry University" id="120" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="Sun Yat-sen University" id="121" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="UNSW Sydney" id="122" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="Sanda University" id="123" weight="1" />
+      <edge source="Chinese University of Hong Kong" target="Alibaba Group (China)" id="124" weight="1" />
+      <edge source="Deakin University" target="Coventry University" id="125" weight="1" />
+      <edge source="Deakin University" target="Sun Yat-sen University" id="126" weight="1" />
+      <edge source="Coventry University" target="Sun Yat-sen University" id="127" weight="1" />
+      <edge source="Beni-Suef University" target="Damietta University" id="128" weight="1" />
+      <edge source="Beni-Suef University" target="Menoufia University" id="129" weight="1" />
+      <edge source="Beni-Suef University" target="Alexandria University" id="130" weight="1" />
+      <edge source="Damietta University" target="Menoufia University" id="131" weight="1" />
+      <edge source="Damietta University" target="Alexandria University" id="132" weight="1" />
+      <edge source="Menoufia University" target="Alexandria University" id="133" weight="1" />
+      <edge source="Westminster College - Missouri" target="Zagazig University" id="134" weight="1" />
+      <edge source="Westminster College - Missouri" target="Old Dominion University" id="135" weight="1" />
+      <edge source="Westminster College - Missouri" target="University of South Carolina Upstate" id="136" weight="1" />
+      <edge source="Westminster College - Missouri" target="Northern Arizona University" id="137" weight="1" />
+      <edge source="Westminster College - Missouri" target="Tohono O'odham Community College" id="138" weight="1" />
+      <edge source="Westminster College - Missouri" target="Arizona State University" id="139" weight="1" />
+      <edge source="Zagazig University" target="Old Dominion University" id="140" weight="1" />
+      <edge source="Zagazig University" target="University of South Carolina Upstate" id="141" weight="1" />
+      <edge source="Zagazig University" target="Northern Arizona University" id="142" weight="1" />
+      <edge source="Zagazig University" target="Tohono O'odham Community College" id="143" weight="1" />
+      <edge source="Zagazig University" target="Arizona State University" id="144" weight="1" />
+      <edge source="Old Dominion University" target="University of South Carolina Upstate" id="145" weight="1" />
+      <edge source="Old Dominion University" target="Northern Arizona University" id="146" weight="1" />
+      <edge source="Old Dominion University" target="Tohono O'odham Community College" id="147" weight="1" />
+      <edge source="Old Dominion University" target="Arizona State University" id="148" weight="1" />
+      <edge source="Old Dominion University" target="Dominion (United States)" id="149" weight="1" />
+      <edge source="Old Dominion University" target="Xi’an Jiaotong-Liverpool University" id="150" weight="1" />
+      <edge source="University of South Carolina Upstate" target="Northern Arizona University" id="151" weight="1" />
+      <edge source="University of South Carolina Upstate" target="Tohono O'odham Community College" id="152" weight="1" />
+      <edge source="University of South Carolina Upstate" target="Arizona State University" id="153" weight="1" />
+      <edge source="Northern Arizona University" target="Tohono O'odham Community College" id="154" weight="1" />
+      <edge source="Northern Arizona University" target="Arizona State University" id="155" weight="1" />
+      <edge source="Tohono O'odham Community College" target="Arizona State University" id="156" weight="1" />
+      <edge source="University Town of Shenzhen" target="Zhejiang Normal University" id="157" weight="1" />
+      <edge source="University Town of Shenzhen" target="National Taiwan Normal University" id="158" weight="1" />
+      <edge source="University Town of Shenzhen" target="Shenzhen University" id="159" weight="1" />
+      <edge source="University Town of Shenzhen" target="Qingdao University" id="160" weight="1" />
+      <edge source="University Town of Shenzhen" target="Qingdao University of Science and Technology" id="161" weight="1" />
+      <edge source="Zhejiang Normal University" target="National Taiwan Normal University" id="162" weight="1" />
+      <edge source="Zhejiang Normal University" target="Shenzhen University" id="163" weight="1" />
+      <edge source="Zhejiang Normal University" target="Qingdao University" id="164" weight="1" />
+      <edge source="Zhejiang Normal University" target="Qingdao University of Science and Technology" id="165" weight="1" />
+      <edge source="National Taiwan Normal University" target="Shenzhen University" id="166" weight="1" />
+      <edge source="National Taiwan Normal University" target="Qingdao University" id="167" weight="1" />
+      <edge source="National Taiwan Normal University" target="Qingdao University of Science and Technology" id="168" weight="1" />
+      <edge source="Shenzhen University" target="Qingdao University" id="169" weight="1" />
+      <edge source="Shenzhen University" target="Qingdao University of Science and Technology" id="170" weight="1" />
+      <edge source="Shenzhen University" target="Macao Polytechnic University" id="171" weight="1" />
+      <edge source="Qingdao University" target="Qingdao University of Science and Technology" id="172" weight="1" />
+      <edge source="Capital Normal University" target="Jinggangshan University" id="173" weight="1" />
+      <edge source="Macao Polytechnic University" target="Jiangxi Normal University" id="174" weight="1" />
+      <edge source="Macao Polytechnic University" target="Universiti Putra Malaysia" id="175" weight="1" />
+      <edge source="Hangzhou City University" target="Jiangxi College of Applied Technology" id="176" weight="1" />
+      <edge source="Hangzhou City University" target="Communication University of Zhejiang" id="177" weight="1" />
+      <edge source="Jiangxi College of Applied Technology" target="Communication University of Zhejiang" id="178" weight="1" />
+      <edge source="Affiliated Hospital of Chengde Medical College" target="China University of Petroleum, Beijing" id="179" weight="1" />
+      <edge source="Affiliated Hospital of Chengde Medical College" target="Chengde Medical University" id="180" weight="1" />
+      <edge source="China University of Petroleum, Beijing" target="Chengde Medical University" id="181" weight="1" />
+      <edge source="Saint Ambrose University" target="Creighton University" id="182" weight="1" />
+      <edge source="Saint Ambrose University" target="University of Iowa" id="183" weight="1" />
+      <edge source="Saint Ambrose University" target="Aichi Gakuin University" id="184" weight="1" />
+      <edge source="Saint Ambrose University" target="Nagoya Gakuin University" id="185" weight="1" />
+      <edge source="Saint Ambrose University" target="Hamilton Technical College" id="186" weight="1" />
+      <edge source="Saint Ambrose University" target="Eastern Iowa Community College" id="187" weight="1" />
+      <edge source="Saint Ambrose University" target="A.T. Still University" id="188" weight="1" />
+      <edge source="Saint Ambrose University" target="Davenport University" id="189" weight="1" />
+      <edge source="Creighton University" target="University of Iowa" id="190" weight="1" />
+      <edge source="Creighton University" target="Aichi Gakuin University" id="191" weight="1" />
+      <edge source="Creighton University" target="Nagoya Gakuin University" id="192" weight="1" />
+      <edge source="Creighton University" target="Hamilton Technical College" id="193" weight="1" />
+      <edge source="Creighton University" target="Eastern Iowa Community College" id="194" weight="1" />
+      <edge source="Creighton University" target="A.T. Still University" id="195" weight="1" />
+      <edge source="Creighton University" target="Davenport University" id="196" weight="1" />
+      <edge source="University of Iowa" target="Aichi Gakuin University" id="197" weight="1" />
+      <edge source="University of Iowa" target="Nagoya Gakuin University" id="198" weight="1" />
+      <edge source="University of Iowa" target="Hamilton Technical College" id="199" weight="1" />
+      <edge source="University of Iowa" target="Eastern Iowa Community College" id="200" weight="1" />
+      <edge source="University of Iowa" target="A.T. Still University" id="201" weight="1" />
+      <edge source="University of Iowa" target="Davenport University" id="202" weight="1" />
+      <edge source="Aichi Gakuin University" target="Nagoya Gakuin University" id="203" weight="1" />
+      <edge source="Aichi Gakuin University" target="Hamilton Technical College" id="204" weight="1" />
+      <edge source="Aichi Gakuin University" target="Eastern Iowa Community College" id="205" weight="1" />
+      <edge source="Aichi Gakuin University" target="A.T. Still University" id="206" weight="1" />
+      <edge source="Aichi Gakuin University" target="Davenport University" id="207" weight="1" />
+      <edge source="Nagoya Gakuin University" target="Hamilton Technical College" id="208" weight="1" />
+      <edge source="Nagoya Gakuin University" target="Eastern Iowa Community College" id="209" weight="1" />
+      <edge source="Nagoya Gakuin University" target="A.T. Still University" id="210" weight="1" />
+      <edge source="Nagoya Gakuin University" target="Davenport University" id="211" weight="1" />
+      <edge source="Hamilton Technical College" target="Eastern Iowa Community College" id="212" weight="1" />
+      <edge source="Hamilton Technical College" target="A.T. Still University" id="213" weight="1" />
+      <edge source="Hamilton Technical College" target="Davenport University" id="214" weight="1" />
+      <edge source="Eastern Iowa Community College" target="A.T. Still University" id="215" weight="1" />
+      <edge source="Eastern Iowa Community College" target="Davenport University" id="216" weight="1" />
+      <edge source="A.T. Still University" target="Davenport University" id="217" weight="1" />
+      <edge source="Keimyung University" target="Kyungwoon University" id="218" weight="1" />
+      <edge source="University of Auckland" target="Google (United States)" id="219" weight="1" />
+      <edge source="University of Auckland" target="Abilene Christian University" id="220" weight="1" />
+      <edge source="University of Auckland" target="Aalto University" id="221" weight="1" />
+      <edge source="University of Auckland" target="Temple University" id="222" weight="1" />
+      <edge source="University of Auckland" target="Max Planck Institute for Software Systems" id="223" weight="1" />
+      <edge source="Google (United States)" target="Abilene Christian University" id="224" weight="1" />
+      <edge source="Google (United States)" target="Aalto University" id="225" weight="1" />
+      <edge source="Google (United States)" target="Temple University" id="226" weight="1" />
+      <edge source="Abilene Christian University" target="Aalto University" id="227" weight="1" />
+      <edge source="Abilene Christian University" target="Temple University" id="228" weight="1" />
+      <edge source="Aalto University" target="Temple University" id="229" weight="1" />
+      <edge source="North China University of Water Resources and Electric Power" target="Nanjing Normal University" id="230" weight="1" />
+      <edge source="Jilin University" target="Harbin University of Science and Technology" id="231" weight="1" />
+      <edge source="Jönköping University" target="Bauhaus-Universität Weimar" id="232" weight="1" />
+      <edge source="Jönköping University" target="European University Viadrina" id="233" weight="1" />
+      <edge source="Bauhaus-Universität Weimar" target="European University Viadrina" id="234" weight="1" />
+      <edge source="Shanghai Jiao Tong University" target="Harvard University" id="235" weight="1" />
+      <edge source="Shanghai Jiao Tong University" target="University of Toronto" id="236" weight="1" />
+      <edge source="Shanghai Jiao Tong University" target="Tai Po Hospital" id="237" weight="1" />
+      <edge source="Shanghai Jiao Tong University" target="Boston University" id="238" weight="1" />
+      <edge source="Shanghai Jiao Tong University" target="Institute for Christian Studies" id="239" weight="1" />
+      <edge source="Harvard University" target="University of Toronto" id="240" weight="1" />
+      <edge source="Harvard University" target="Tai Po Hospital" id="241" weight="1" />
+      <edge source="Harvard University" target="Boston University" id="242" weight="1" />
+      <edge source="Harvard University" target="Institute for Christian Studies" id="243" weight="1" />
+      <edge source="University of Toronto" target="Tai Po Hospital" id="244" weight="1" />
+      <edge source="University of Toronto" target="Boston University" id="245" weight="1" />
+      <edge source="University of Toronto" target="Institute for Christian Studies" id="246" weight="1" />
+      <edge source="Tai Po Hospital" target="Boston University" id="247" weight="1" />
+      <edge source="Tai Po Hospital" target="Institute for Christian Studies" id="248" weight="1" />
+      <edge source="Boston University" target="Institute for Christian Studies" id="249" weight="1" />
+      <edge source="Technical University of Liberec" target="Masaryk University" id="250" weight="1" />
+      <edge source="Masaryk University" target="Public Authority for Applied Education and Training" id="251" weight="1" />
+      <edge source="King's College School" target="University of Bath" id="252" weight="1" />
+      <edge source="King's College School" target="The King's College" id="253" weight="1" />
+      <edge source="King's College School" target="University of Bristol" id="254" weight="1" />
+      <edge source="King's College School" target="King's College London" id="255" weight="1" />
+      <edge source="University of Bath" target="The King's College" id="256" weight="1" />
+      <edge source="University of Bath" target="University of Bristol" id="257" weight="1" />
+      <edge source="University of Bath" target="King's College London" id="258" weight="1" />
+      <edge source="The King's College" target="University of Bristol" id="259" weight="1" />
+      <edge source="The King's College" target="King's College London" id="260" weight="1" />
+      <edge source="University of Bristol" target="King's College London" id="261" weight="1" />
+      <edge source="Human Computer Interaction (Switzerland)" target="Carnegie Mellon University" id="262" weight="1" />
+      <edge source="Carnegie Mellon University" target="Carnegie Mellon University Qatar" id="263" weight="1" />
+      <edge source="Institute for the Future" target="Tecnológico de Monterrey" id="264" weight="6" />
+      <edge source="Institute for the Future" target="Universidad de Salamanca" id="265" weight="1" />
+      <edge source="Institute for the Future" target="Tecnológico Nacional de México" id="266" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Jiangsu Normal University" id="267" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Universidad Autónoma de Coahuila" id="268" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Universidad de Salamanca" id="269" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Benemérita Universidad Autónoma de Puebla" id="270" weight="1" />
+      <edge source="Tecnológico de Monterrey" target="Tecnológico Nacional de México" id="271" weight="1" />
+      <edge source="Chaoyang University of Technology" target="St. Martin de Porres Hospital" id="272" weight="1" />
+      <edge source="Chaoyang University of Technology" target="Chung Hua University" id="273" weight="1" />
+      <edge source="St. Martin de Porres Hospital" target="Chung Hua University" id="274" weight="1" />
+      <edge source="Hunan University" target="Hunan Normal University" id="275" weight="1" />
+      <edge source="Hunan University" target="Sichuan University" id="276" weight="1" />
+      <edge source="Hunan Normal University" target="Sichuan University" id="277" weight="1" />
+      <edge source="Texas A&amp;M University" target="Boston College" id="278" weight="1" />
+      <edge source="Texas A&amp;M University" target="Pennsylvania State University" id="279" weight="1" />
+      <edge source="Boston College" target="Pennsylvania State University" id="280" weight="1" />
+      <edge source="SUNY Oneonta" target="University of Hartford" id="281" weight="1" />
+      <edge source="University College Dublin" target="University of Limerick" id="282" weight="1" />
+      <edge source="Jiangsu Normal University" target="Universidad Autónoma de Coahuila" id="283" weight="1" />
+      <edge source="University of Leeds" target="Leicester College" id="284" weight="1" />
+      <edge source="University of Leeds" target="Queen Mary University of London" id="285" weight="1" />
+      <edge source="University of Leeds" target="Leeds Arts University" id="286" weight="1" />
+      <edge source="University of Leeds" target="University of Leicester" id="287" weight="1" />
+      <edge source="University of Leeds" target="Beijing University of Chemical Technology" id="288" weight="1" />
+      <edge source="Leicester College" target="Queen Mary University of London" id="289" weight="1" />
+      <edge source="Leicester College" target="Leeds Arts University" id="290" weight="1" />
+      <edge source="Leicester College" target="University of Leicester" id="291" weight="1" />
+      <edge source="Leicester College" target="Beijing University of Chemical Technology" id="292" weight="1" />
+      <edge source="Queen Mary University of London" target="Leeds Arts University" id="293" weight="1" />
+      <edge source="Queen Mary University of London" target="University of Leicester" id="294" weight="2" />
+      <edge source="Queen Mary University of London" target="Beijing University of Chemical Technology" id="295" weight="1" />
+      <edge source="Queen Mary University of London" target="Kings Health Partners" id="296" weight="1" />
+      <edge source="Queen Mary University of London" target="Haaga-Helia University of Applied Sciences" id="297" weight="2" />
+      <edge source="Queen Mary University of London" target="Norwegian University of Science and Technology" id="298" weight="2" />
+      <edge source="Queen Mary University of London" target="Xi’an Jiaotong-Liverpool University" id="299" weight="1" />
+      <edge source="Leeds Arts University" target="University of Leicester" id="300" weight="1" />
+      <edge source="Leeds Arts University" target="Beijing University of Chemical Technology" id="301" weight="1" />
+      <edge source="University of Leicester" target="Beijing University of Chemical Technology" id="302" weight="1" />
+      <edge source="Allameh Tabataba'i University" target="Criminal Investigation Police University of China" id="303" weight="1" />
+      <edge source="Allameh Tabataba'i University" target="Golestan University" id="304" weight="1" />
+      <edge source="Beykoz Vocational School of Logistics" target="Bingöl University" id="305" weight="1" />
+      <edge source="American University of the Middle East" target="AAA College of Engineering and Technology" id="306" weight="1" />
+      <edge source="American University of the Middle East" target="Lebanese University" id="307" weight="1" />
+      <edge source="American University of the Middle East" target="Lebanese International University" id="308" weight="1" />
+      <edge source="AAA College of Engineering and Technology" target="Lebanese University" id="309" weight="1" />
+      <edge source="AAA College of Engineering and Technology" target="Lebanese International University" id="310" weight="1" />
+      <edge source="Lebanese University" target="Lebanese International University" id="311" weight="1" />
+      <edge source="Kwame Nkrumah University of Science and Technology" target="Erasmus University Rotterdam" id="312" weight="1" />
+      <edge source="Pharmaceutical Biotechnology (Czechia)" target="Monash University" id="313" weight="1" />
+      <edge source="Pharmaceutical Biotechnology (Czechia)" target="Australian Regenerative Medicine Institute" id="314" weight="1" />
+      <edge source="Monash University" target="Australian Regenerative Medicine Institute" id="315" weight="1" />
+      <edge source="University of Exeter" target="Covenant University" id="316" weight="1" />
+      <edge source="University of Exeter" target="Luleå University of Technology" id="317" weight="1" />
+      <edge source="University of Exeter" target="University of Eastern Finland" id="318" weight="1" />
+      <edge source="Covenant University" target="Luleå University of Technology" id="319" weight="1" />
+      <edge source="Covenant University" target="University of Eastern Finland" id="320" weight="1" />
+      <edge source="Luleå University of Technology" target="University of Eastern Finland" id="321" weight="1" />
+      <edge source="Al Asyariah Mandar University" target="University of Lisbon" id="322" weight="1" />
+      <edge source="Al Asyariah Mandar University" target="A'Sharqiyah University" id="323" weight="1" />
+      <edge source="Al Asyariah Mandar University" target="Polytechnic Institute of Portalegre" id="324" weight="1" />
+      <edge source="Al Asyariah Mandar University" target="Universitas Swadaya Gunung Jati" id="325" weight="1" />
+      <edge source="Al Asyariah Mandar University" target="College of Applied Sciences, Nizwa" id="326" weight="1" />
+      <edge source="University of Lisbon" target="A'Sharqiyah University" id="327" weight="1" />
+      <edge source="University of Lisbon" target="Polytechnic Institute of Portalegre" id="328" weight="1" />
+      <edge source="University of Lisbon" target="Universitas Swadaya Gunung Jati" id="329" weight="1" />
+      <edge source="University of Lisbon" target="College of Applied Sciences, Nizwa" id="330" weight="1" />
+      <edge source="University of Lisbon" target="Universidade da Madeira" id="331" weight="1" />
+      <edge source="University of Lisbon" target="Iscte – Instituto Universitário de Lisboa" id="332" weight="1" />
+      <edge source="A'Sharqiyah University" target="Polytechnic Institute of Portalegre" id="333" weight="1" />
+      <edge source="A'Sharqiyah University" target="Universitas Swadaya Gunung Jati" id="334" weight="1" />
+      <edge source="A'Sharqiyah University" target="College of Applied Sciences, Nizwa" id="335" weight="1" />
+      <edge source="Polytechnic Institute of Portalegre" target="Universitas Swadaya Gunung Jati" id="336" weight="1" />
+      <edge source="Polytechnic Institute of Portalegre" target="College of Applied Sciences, Nizwa" id="337" weight="1" />
+      <edge source="Universitas Swadaya Gunung Jati" target="College of Applied Sciences, Nizwa" id="338" weight="1" />
+      <edge source="Shanghai Academy of Educational Sciences" target="Wuhan Academy of Agricultural Sciences" id="339" weight="1" />
+      <edge source="Ionian University" target="University of Crete" id="340" weight="1" />
+      <edge source="Ionian University" target="Crete University Press" id="341" weight="1" />
+      <edge source="University of Crete" target="Crete University Press" id="342" weight="1" />
+      <edge source="Universidad Complutense de Madrid" target="Universidad de Valladolid" id="343" weight="1" />
+      <edge source="Universidad Complutense de Madrid" target="Universidad de León" id="344" weight="1" />
+      <edge source="Politeknik Negeri Jember" target="Universitas Mulia" id="345" weight="1" />
+      <edge source="Politeknik Negeri Jember" target="Universitas Jember" id="346" weight="1" />
+      <edge source="Politeknik Negeri Jember" target="Universitas Balikpapan" id="347" weight="1" />
+      <edge source="Universitas Mulia" target="Universitas Jember" id="348" weight="1" />
+      <edge source="Universitas Mulia" target="Universitas Balikpapan" id="349" weight="1" />
+      <edge source="Universitas Jember" target="Universitas Balikpapan" id="350" weight="1" />
+      <edge source="Southern Taiwan University of Science and Technology" target="National Quemoy University" id="351" weight="1" />
+      <edge source="Southern Taiwan University of Science and Technology" target="National University of Tainan" id="352" weight="1" />
+      <edge source="Symbiosis International University" target="University of Northern Iowa" id="353" weight="1" />
+      <edge source="King Faisal University" target="Universiti Teknologi Petronas" id="354" weight="1" />
+      <edge source="Usmanu Danfodiyo University" target="Sokoto State University" id="355" weight="1" />
+      <edge source="Usmanu Danfodiyo University" target="North South University" id="356" weight="1" />
+      <edge source="Sokoto State University" target="North South University" id="357" weight="1" />
+      <edge source="Al-Zaytoonah University of Jordan" target="Alfaisal University" id="358" weight="1" />
+      <edge source="Necmettin Erbakan University" target="Nevşehir Hacı Bektaş Veli University" id="359" weight="1" />
+      <edge source="Necmettin Erbakan University" target="Karadeniz Technical University" id="360" weight="1" />
+      <edge source="Universitat de València" target="Shahid Rajaee Teacher Training University" id="361" weight="1" />
+      <edge source="Chihlee Institute of Technology" target="University of Taipei" id="362" weight="1" />
+      <edge source="University of Newcastle Australia" target="Qatar Science and Technology Park" id="363" weight="1" />
+      <edge source="University of Newcastle Australia" target="National Institution for Transforming India Aayog" id="364" weight="1" />
+      <edge source="Qatar Science and Technology Park" target="National Institution for Transforming India Aayog" id="365" weight="1" />
+      <edge source="University of Foggia" target="University of Modena and Reggio Emilia" id="366" weight="1" />
+      <edge source="University of Foggia" target="Institute for Biomedical Research and Innovation" id="367" weight="1" />
+      <edge source="University of Foggia" target="University of Palermo" id="368" weight="1" />
+      <edge source="University of Modena and Reggio Emilia" target="Institute for Biomedical Research and Innovation" id="369" weight="1" />
+      <edge source="University of Modena and Reggio Emilia" target="University of Palermo" id="370" weight="1" />
+      <edge source="Institute for Biomedical Research and Innovation" target="University of Palermo" id="371" weight="1" />
+      <edge source="Sri Venkateswara University" target="Saveetha University" id="372" weight="1" />
+      <edge source="Sri Venkateswara University" target="Annamalai University" id="373" weight="1" />
+      <edge source="Saveetha University" target="Annamalai University" id="374" weight="1" />
+      <edge source="University of Bengkulu" target="University of Indonesia" id="375" weight="1" />
+      <edge source="University of Bengkulu" target="University of Malaya" id="376" weight="1" />
+      <edge source="University of Bengkulu" target="Universitas Dehasen Bengkulu" id="377" weight="1" />
+      <edge source="University of Indonesia" target="University of Malaya" id="378" weight="1" />
+      <edge source="University of Indonesia" target="Universitas Dehasen Bengkulu" id="379" weight="1" />
+      <edge source="University of Malaya" target="Universitas Dehasen Bengkulu" id="380" weight="1" />
+      <edge source="State University of Padang" target="Yogyakarta State University" id="381" weight="1" />
+      <edge source="Universidade da Madeira" target="Iscte – Instituto Universitário de Lisboa" id="382" weight="1" />
+      <edge source="Universidad Nacional del Santa" target="National University of Trujillo" id="383" weight="1" />
+      <edge source="Universidad Nacional del Santa" target="Universidad César Vallejo" id="384" weight="1" />
+      <edge source="National University of Trujillo" target="Universidad César Vallejo" id="385" weight="1" />
+      <edge source="Chulalongkorn University" target="Universidad de Granada" id="386" weight="1" />
+      <edge source="University of Alicante" target="ELLIS Alicante" id="387" weight="1" />
+      <edge source="University of Alicante" target="Universidad a Distancia de Madrid" id="388" weight="1" />
+      <edge source="Universitas Negeri Surabaya" target="Universitas Muhammadiyah Kupang" id="389" weight="1" />
+      <edge source="International Institute of Information Technology" target="Vinayaka Missions University" id="390" weight="1" />
+      <edge source="International Institute of Information Technology" target="Chitkara University" id="391" weight="1" />
+      <edge source="International Institute of Information Technology" target="Noida International University" id="392" weight="1" />
+      <edge source="Vinayaka Missions University" target="Chitkara University" id="393" weight="1" />
+      <edge source="Vinayaka Missions University" target="Noida International University" id="394" weight="1" />
+      <edge source="Chitkara University" target="Noida International University" id="395" weight="1" />
+      <edge source="University of Memphis" target="University of Notre Dame" id="396" weight="1" />
+      <edge source="Logistics University of People's Armed Police Force" target="Tianjin Agricultural University" id="397" weight="1" />
+      <edge source="Logistics University of People's Armed Police Force" target="Tianjin Medical University" id="398" weight="1" />
+      <edge source="Logistics University of People's Armed Police Force" target="Tianjin Tianhe Hospital" id="399" weight="1" />
+      <edge source="Tianjin Agricultural University" target="Tianjin Medical University" id="400" weight="1" />
+      <edge source="Tianjin Agricultural University" target="Tianjin Tianhe Hospital" id="401" weight="1" />
+      <edge source="Tianjin Medical University" target="Tianjin Tianhe Hospital" id="402" weight="1" />
+      <edge source="University of Calicut" target="Lovely Professional University" id="403" weight="1" />
+      <edge source="Admiral Makarov National University of Shipbuilding" target="Kherson State Maritime Academy" id="404" weight="1" />
+      <edge source="Baylor College of Medicine" target="The University of Texas at Austin" id="405" weight="1" />
+      <edge source="Universidad Técnica de Ambato" target="Pontificia Universidad Católica del Ecuador" id="406" weight="1" />
+      <edge source="Musamus Merauke University" target="Universitas Muhammadiyah Tapanuli Selatan" id="407" weight="1" />
+      <edge source="Jiangxi Normal University" target="Shangrao Normal University" id="408" weight="1" />
+      <edge source="Jiangxi Normal University" target="Communication University of China" id="409" weight="1" />
+      <edge source="Shangrao Normal University" target="Communication University of China" id="410" weight="1" />
+      <edge source="Communication University of China" target="University College Cork" id="411" weight="2" />
+      <edge source="Université Ibn-Tofail" target="Mohammed V University" id="412" weight="1" />
+      <edge source="National Tsing Hua University" target="National Taiwan University of Arts" id="413" weight="1" />
+      <edge source="Supreme Court of the United States" target="Beijing University of Posts and Telecommunications" id="414" weight="1" />
+      <edge source="Supreme Court of the United States" target="Zhengzhou University of Light Industry" id="415" weight="1" />
+      <edge source="Beijing University of Posts and Telecommunications" target="Zhengzhou University of Light Industry" id="416" weight="1" />
+      <edge source="Universidad de Valladolid" target="Universidad de León" id="417" weight="1" />
+      <edge source="Georgia Tech Research Institute" target="Michigan Technological University" id="418" weight="1" />
+      <edge source="Georgia Tech Research Institute" target="Georgia Institute of Technology" id="419" weight="1" />
+      <edge source="Michigan Technological University" target="Georgia Institute of Technology" id="420" weight="1" />
+      <edge source="Georg Simon Ohm University of Applied Sciences Nuremberg" target="Uppsala University" id="421" weight="1" />
+      <edge source="University of Baghdad" target="Iraqi University" id="422" weight="1" />
+      <edge source="Korea Advanced Institute of Science and Technology" target="University of Michigan–Ann Arbor" id="423" weight="1" />
+      <edge source="Polytechnic University of Turin" target="Radiotelevisione Italiana (Italy)" id="424" weight="1" />
+      <edge source="St. Paul University Philippines" target="Chengdu University of Technology" id="425" weight="1" />
+      <edge source="St. Paul University Philippines" target="University of Girona" id="426" weight="1" />
+      <edge source="St. Paul University Philippines" target="Guangzhou Electronic Technology (China)" id="427" weight="1" />
+      <edge source="St. Paul University Philippines" target="Chengdu Medical College" id="428" weight="1" />
+      <edge source="St. Paul University Philippines" target="Science and Technology Department of Sichuan Province" id="429" weight="1" />
+      <edge source="Chengdu University of Technology" target="University of Girona" id="430" weight="1" />
+      <edge source="Chengdu University of Technology" target="Guangzhou Electronic Technology (China)" id="431" weight="1" />
+      <edge source="Chengdu University of Technology" target="Chengdu Medical College" id="432" weight="1" />
+      <edge source="Chengdu University of Technology" target="Science and Technology Department of Sichuan Province" id="433" weight="1" />
+      <edge source="University of Girona" target="Guangzhou Electronic Technology (China)" id="434" weight="1" />
+      <edge source="University of Girona" target="Chengdu Medical College" id="435" weight="1" />
+      <edge source="University of Girona" target="Science and Technology Department of Sichuan Province" id="436" weight="1" />
+      <edge source="Guangzhou Electronic Technology (China)" target="Chengdu Medical College" id="437" weight="1" />
+      <edge source="Guangzhou Electronic Technology (China)" target="Science and Technology Department of Sichuan Province" id="438" weight="1" />
+      <edge source="Chengdu Medical College" target="Science and Technology Department of Sichuan Province" id="439" weight="1" />
+      <edge source="Sumy State A.S.Makarenko Pedagogical University" target="Vinnytsia National Technical University" id="440" weight="1" />
+      <edge source="Xi’an Jiaotong-Liverpool University" target="Dominion (United States)" id="441" weight="1" />
+      <edge source="George Washington University" target="George Washington University Virginia Campus" id="442" weight="1" />
+      <edge source="University of St. Gallen" target="University of Applied Sciences St. Gallen" id="443" weight="1" />
+      <edge source="William &amp; Mary" target="Williams (United States)" id="444" weight="1" />
+      <edge source="Aga Khan Development Network" target="Aga Khan University" id="445" weight="1" />
+      <edge source="Universitas Pendidikan Ganesha" target="Indonesia University of Education" id="446" weight="1" />
+      <edge source="Southeast Asia University" target="Bangkok University" id="447" weight="1" />
+      <edge source="Southeast Asia University" target="Innova HealthCare Services" id="448" weight="1" />
+      <edge source="Bangkok University" target="Innova HealthCare Services" id="449" weight="1" />
+      <edge source="Haaga-Helia University of Applied Sciences" target="Norwegian University of Science and Technology" id="450" weight="2" />
+      <edge source="University of Aveiro" target="Universidade do Porto" id="451" weight="1" />
+      <edge source="City University of Macau" target="Management and Science University" id="452" weight="1" />
+      <edge source="Nevşehir Hacı Bektaş Veli University" target="Karadeniz Technical University" id="453" weight="1" />
+      <edge source="Shandong University" target="Shandong First Medical University" id="454" weight="1" />
+      <edge source="Drexel University" target="Auburn University" id="455" weight="1" />
+      <edge source="Drexel University" target="East Carolina University" id="456" weight="1" />
+      <edge source="Auburn University" target="East Carolina University" id="457" weight="1" />
+      <edge source="Southwest University" target="Southwest Minzu University" id="458" weight="1" />
+      <edge source="University of Central Florida" target="Assumption College" id="459" weight="1" />
+      <edge source="Salahaddin University-Erbil" target="University of Kurdistan Hewler" id="460" weight="1" />
+      <edge source="Tashkent State Pedagogical University named after Nizami" target="Kokand State Pedagogical Institute named after Mukimi" id="461" weight="1" />
+      <edge source="Tashkent State Pedagogical University named after Nizami" target="Tashkent University of Information Technology" id="462" weight="1" />
+      <edge source="Kokand State Pedagogical Institute named after Mukimi" target="Tashkent University of Information Technology" id="463" weight="1" />
+      <edge source="Chongqing Vocational and Technical University of Mechatronics" target="Chongqing Vocational Institute of Engineering" id="464" weight="1" />
+      <edge source="Chongqing Vocational and Technical University of Mechatronics" target="Changzhou Vocational Institute of Light Industry" id="465" weight="1" />
+      <edge source="Chongqing Vocational Institute of Engineering" target="Changzhou Vocational Institute of Light Industry" id="466" weight="1" />
+      <edge source="Guangdong University Of Finances and Economics" target="Guangdong University of Foreign Studies" id="467" weight="1" />
+      <edge source="Burdur Mehmet Akif Ersoy Üniversitesi" target="Adam Mickiewicz University in Poznań" id="468" weight="1" />
+      <edge source="Universidad del Norte" target="University of Cartagena" id="469" weight="1" />
+    </edges>
+  </graph>
+</gexf>

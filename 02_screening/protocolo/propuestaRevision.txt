@@ -1,0 +1,24 @@
+Contexto
+
+The development of critical thinking in students has become a central goal across educational systems worldwide. International frameworks (OECD, UNESCO, World Economic Forum) identify critical thinking—encompassing analysis, evaluation, inference, argumentation, and metacognition—as a foundational 21st-century competency. Simultaneously, artificial intelligence has progressively entered educational practice in two distinct waves: (a) traditional AI/machine learning, including intelligent tutoring systems (ITS), adaptive learning platforms, automated feedback engines, and learning analytics; and (b) generative AI, driven by large language models (ChatGPT, Gemini, Claude, Copilot) and conversational agents capable of open-ended dialogue, content generation, and Socratic scaffolding. Both generations share the potential to personalize learning and stimulate higher-order cognitive processes, yet they differ substantially in architecture, interaction modality, and pedagogical affordances. The key challenge is understanding how AI—in any of its forms—has been researched as a tool for fostering critical thinking across educational levels (K-12 through higher education), what methodological approaches have been employed, which dimensions of critical thinking have been measured, and what gaps remain in the evidence base.
+
+Pregunta de investigacion (PICO)
+
+- P (Poblacion/Problema): Students and learners at all educational levels—primary, secondary, K-12, undergraduate, and graduate—in formal educational settings.
+- I (Intervencion): Any form of artificial intelligence applied in educational contexts, including: traditional AI/machine learning (intelligent tutoring systems, adaptive learning systems, ML-based automated feedback, learning analytics with AI components), generative AI (large language models such as ChatGPT, GPT-4, Gemini, Claude, Copilot; AI chatbots; text/image/code generators), and hybrid approaches combining both.
+- C (Comparacion): Conventional instruction without AI; educational technology without AI components; comparison between AI types (traditional vs. generative); pre-post designs without control groups. Comparison is desirable but not mandatory for inclusion.
+- O (Outcome/Resultado): Development, improvement, or strengthening of critical thinking and related higher-order cognitive skills, operationalized as: (a) critical thinking (general construct), (b) higher-order thinking skills (HOTS), (c) thinking skills, (d) analytical thinking, (e) reflective thinking, (f) metacognition. Both quantitative measures (standardized tests such as Watson-Glaser, Cornell, Halpern, CCTDI; rubrics; scales) and qualitative approaches (discourse analysis, observation, interviews) are included.
+
+Pregunta de investigacion formulada
+
+How has the use of artificial intelligence—including both traditional machine learning models and generative AI—been researched in relation to the development of critical thinking and higher-order cognitive skills in students across all educational levels, and what types of AI, pedagogical strategies, methodological designs, and measurement instruments have been employed?
+
+Objetivo
+
+Systematically map, synthesize, and critically analyze the scientific evidence on how artificial intelligence—in all its forms, from traditional machine learning and intelligent tutoring systems to generative large language models—has been investigated as a tool for developing critical thinking (higher-order thinking, analytical thinking, reflective thinking, and metacognition) in students across all educational levels, focusing on: (1) types of AI studied and their relative distribution, (2) dimensions of critical thinking addressed and measurement instruments used, (3) pedagogical strategies and instructional designs employed, (4) methodological characteristics and theoretical frameworks adopted, and (5) gaps and future research directions.
+
+Cadena de busqueda
+
+```
+( "artificial intelligence" OR "generative AI" OR "intelligent tutoring systems" ) AND ( "critical thinking" OR "higher order thinking" OR "thinking skills" OR "analytical thinking" OR "reflective thinking" OR "metacognition" ) AND ( "students" OR "learners" )
+```

@@ -1,0 +1,975 @@
+{
+  "fwci": {
+    "n_articles_with_fwci": 259,
+    "n_articles_with_percentile": 275,
+    "fwci_mean": 29.08,
+    "fwci_median": 4.82,
+    "fwci_std": 81.153,
+    "pct_above_1": 61.8,
+    "pct_top_10": 10.0,
+    "pct_top_1": 1.2,
+    "fwci_by_topic": [
+      {
+        "topic": "Educational and Psychological Assessments",
+        "median": 170.39026186,
+        "mean": 170.39026186,
+        "n": 1
+      },
+      {
+        "topic": "Legal Education and Practice Innovations",
+        "median": 145.41469462,
+        "mean": 145.41469462,
+        "n": 1
+      },
+      {
+        "topic": "Resilience and Mental Health",
+        "median": 88.00543815,
+        "mean": 88.00543815,
+        "n": 1
+      },
+      {
+        "topic": "Scientific Computing and Data Management",
+        "median": 78.72587679,
+        "mean": 78.72587679,
+        "n": 1
+      },
+      {
+        "topic": "Academic Research in Diverse Fields",
+        "median": 67.63941159,
+        "mean": 67.63941159,
+        "n": 1
+      },
+      {
+        "topic": "Open Education and E-Learning",
+        "median": 65.16219688,
+        "mean": 65.16219688,
+        "n": 1
+      },
+      {
+        "topic": "Environmental Engineering and Cultural Studies",
+        "median": 48.31836624,
+        "mean": 48.31836624,
+        "n": 1
+      },
+      {
+        "topic": "Education and Critical Thinking Development",
+        "median": 45.09294106,
+        "mean": 126.31207591037037,
+        "n": 27
+      },
+      {
+        "topic": "Sports and Physical Education Research",
+        "median": 44.38374064,
+        "mean": 44.38374064,
+        "n": 1
+      },
+      {
+        "topic": "EFL/ESL Teaching and Learning",
+        "median": 43.38740199,
+        "mean": 43.38740199,
+        "n": 1
+      },
+      {
+        "topic": "Art, Technology, and Culture",
+        "median": 39.96154101,
+        "mean": 39.96154101,
+        "n": 1
+      },
+      {
+        "topic": "Educational Methods and Media Use",
+        "median": 38.65469299,
+        "mean": 38.65469299,
+        "n": 1
+      },
+      {
+        "topic": "Social Robot Interaction and HRI",
+        "median": 35.69940353,
+        "mean": 35.69940353,
+        "n": 1
+      },
+      {
+        "topic": "Reflective Practices in Education",
+        "median": 33.819705795000004,
+        "mean": 52.50370554,
+        "n": 4
+      },
+      {
+        "topic": "Student Assessment and Feedback",
+        "median": 33.31414891,
+        "mean": 33.31414891,
+        "n": 2
+      },
+      {
+        "topic": "Innovative Teaching Methods",
+        "median": 31.80040078,
+        "mean": 31.80040078,
+        "n": 2
+      },
+      {
+        "topic": "Health and Well-being Studies",
+        "median": 29.33514605,
+        "mean": 29.33514605,
+        "n": 1
+      },
+      {
+        "topic": "Management and Marketing Education",
+        "median": 28.82652063,
+        "mean": 28.82652063,
+        "n": 1
+      },
+      {
+        "topic": "Innovative Teaching and Learning Methods",
+        "median": 23.461834770000003,
+        "mean": 28.224136533000006,
+        "n": 10
+      },
+      {
+        "topic": "Dental Research and COVID-19",
+        "median": 21.4068776,
+        "mean": 21.4068776,
+        "n": 1
+      }
+    ],
+    "fwci_temporal": [
+      {
+        "year": 2009,
+        "median": 0.0,
+        "mean": 0.0,
+        "n": 1
+      },
+      {
+        "year": 2012,
+        "median": 19.327,
+        "mean": 19.327,
+        "n": 1
+      },
+      {
+        "year": 2019,
+        "median": 1.587,
+        "mean": 1.587,
+        "n": 1
+      },
+      {
+        "year": 2021,
+        "median": 0.613,
+        "mean": 0.613,
+        "n": 1
+      },
+      {
+        "year": 2022,
+        "median": 3.329,
+        "mean": 3.329,
+        "n": 1
+      },
+      {
+        "year": 2023,
+        "median": 10.517,
+        "mean": 17.832,
+        "n": 9
+      },
+      {
+        "year": 2024,
+        "median": 5.355,
+        "mean": 34.831,
+        "n": 59
+      },
+      {
+        "year": 2025,
+        "median": 4.788,
+        "mean": 28.448,
+        "n": 186
+      }
+    ]
+  },
+  "price_index": {
+    "n_articles": 243,
+    "price_index_mean": 67.6,
+    "price_index_median": 69.7,
+    "median_ref_age_mean": 3.9,
+    "median_ref_age_median": 3.0,
+    "total_refs": 8641,
+    "median_ref_age_overall": 3.0,
+    "price_index_temporal": [
+      {
+        "year": 2012,
+        "median_pi": 38.1,
+        "n": 1
+      },
+      {
+        "year": 2019,
+        "median_pi": 29.4,
+        "n": 1
+      },
+      {
+        "year": 2021,
+        "median_pi": 50.0,
+        "n": 1
+      },
+      {
+        "year": 2022,
+        "median_pi": 100.0,
+        "n": 1
+      },
+      {
+        "year": 2023,
+        "median_pi": 55.6,
+        "n": 7
+      },
+      {
+        "year": 2024,
+        "median_pi": 72.9,
+        "n": 37
+      },
+      {
+        "year": 2025,
+        "median_pi": 69.7,
+        "n": 171
+      },
+      {
+        "year": 2026,
+        "median_pi": 67.2,
+        "n": 24
+      }
+    ]
+  },
+  "concept_evolution": {
+    "n_concepts_total": 556,
+    "n_top_concepts": 25,
+    "top_concepts": [
+      "Education",
+      "Computer science",
+      "Psychology",
+      "Mathematics education",
+      "Artificial intelligence",
+      "Computer Science",
+      "Engineering",
+      "Pedagogy",
+      "Critical thinking",
+      "Generative grammar",
+      "Human–computer interaction",
+      "Linguistics",
+      "Knowledge management",
+      "Medicine",
+      "Multimedia",
+      "Cognition",
+      "Sociology",
+      "Philosophy",
+      "Teaching method",
+      "Cognitive science",
+      "Neuroscience",
+      "Educational technology",
+      "Engineering ethics",
+      "Social psychology",
+      "Law"
+    ],
+    "lifecycles": [
+      {
+        "concept": "Education",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 260,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Computer science",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 211,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Psychology",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 204,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Mathematics education",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 174,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "first_year": 2021,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 107,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Computer Science",
+        "first_year": 2024,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 86,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Engineering",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 73,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Pedagogy",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 73,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Critical thinking",
+        "first_year": 2022,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 71,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Generative grammar",
+        "first_year": 2024,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 64,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Human–computer interaction",
+        "first_year": 2012,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 47,
+        "phase": "active"
+      },
+      {
+        "concept": "Linguistics",
+        "first_year": 2012,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 40,
+        "phase": "active"
+      },
+      {
+        "concept": "Knowledge management",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 38,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Medicine",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 37,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Multimedia",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 32,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Cognition",
+        "first_year": 2009,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 32,
+        "phase": "active"
+      },
+      {
+        "concept": "Sociology",
+        "first_year": 2021,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 31,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Philosophy",
+        "first_year": 2012,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 30,
+        "phase": "active"
+      },
+      {
+        "concept": "Teaching method",
+        "first_year": 2022,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 30,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Cognitive science",
+        "first_year": 2012,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 29,
+        "phase": "active"
+      },
+      {
+        "concept": "Neuroscience",
+        "first_year": 2009,
+        "last_year": 2025,
+        "peak_year": 2025,
+        "total": 27,
+        "phase": "active"
+      },
+      {
+        "concept": "Educational technology",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 26,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Engineering ethics",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 23,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Social psychology",
+        "first_year": 2023,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 23,
+        "phase": "emerging"
+      },
+      {
+        "concept": "Law",
+        "first_year": 2021,
+        "last_year": 2025,
+        "peak_year": 2025,
+        "total": 22,
+        "phase": "emerging"
+      }
+    ],
+    "diversity": [
+      {
+        "year": 2009,
+        "shannon": 2.7081,
+        "n_concepts": 15
+      },
+      {
+        "year": 2012,
+        "shannon": 2.9444,
+        "n_concepts": 19
+      },
+      {
+        "year": 2019,
+        "shannon": 2.7081,
+        "n_concepts": 15
+      },
+      {
+        "year": 2021,
+        "shannon": 3.0445,
+        "n_concepts": 21
+      },
+      {
+        "year": 2022,
+        "shannon": 2.9444,
+        "n_concepts": 19
+      },
+      {
+        "year": 2023,
+        "shannon": 3.9809,
+        "n_concepts": 71
+      },
+      {
+        "year": 2024,
+        "shannon": 4.4278,
+        "n_concepts": 190
+      },
+      {
+        "year": 2025,
+        "shannon": 4.5631,
+        "n_concepts": 388
+      },
+      {
+        "year": 2026,
+        "shannon": 4.6955,
+        "n_concepts": 181
+      }
+    ]
+  },
+  "topic_flow": {
+    "status": "no_data"
+  },
+  "beauty_coefficient": {
+    "n_articles": 26,
+    "top_sleeping_beauties": [
+      {
+        "key": "Mahrous2023",
+        "title": "The use of artificial intelligence and game-based learning in removable partial ",
+        "year": 2023,
+        "beauty_coefficient": 10.0,
+        "peak_year": 2025,
+        "peak_citations": 20,
+        "cited_by_count": 28,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Almelweth2022",
+        "title": "The Effectiveness of a Proposed Strategy for Teaching Geography through Artifici",
+        "year": 2022,
+        "beauty_coefficient": 2.72,
+        "peak_year": 2025,
+        "peak_citations": 9,
+        "cited_by_count": 17,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Whitaker2019",
+        "title": "Intelligent Tutoring Design Alternatives in a Serious Game",
+        "year": 2019,
+        "beauty_coefficient": 2.0,
+        "peak_year": 2021,
+        "peak_citations": 3,
+        "cited_by_count": 8,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Dai2023",
+        "title": "ChatGPT and its impact on research supervision: Insights from Australian postgra",
+        "year": 2023,
+        "beauty_coefficient": 0.2,
+        "peak_year": 2025,
+        "peak_citations": 35,
+        "cited_by_count": 57,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Tang2024",
+        "title": "A dialogic approach to transform teaching, learning & assessment with generative",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 15,
+        "cited_by_count": 27,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Zheng2024",
+        "title": "Application of AI-empowered scenario-based simulation teaching mode in cardiovas",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 17,
+        "cited_by_count": 24,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Edlbauer2024",
+        "title": "Students' reflections on their experience with ChatGPT",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 36,
+        "cited_by_count": 53,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Essien2024",
+        "title": "The influence of AI text generators on critical thinking skills in UK business s",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 102,
+        "cited_by_count": 146,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Borge2024",
+        "title": "Using generative ai as a simulation to support higher-order thinking",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 23,
+        "cited_by_count": 30,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Pence2024",
+        "title": "Using Generative AI Systems for Critical Thinking Engagement in an Advanced Chem",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 14,
+        "cited_by_count": 20,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Kim2024a",
+        "title": "A Pilot Study Inquiring into the Impact of ChatGPT on Lab Report Writing in Intr",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 14,
+        "cited_by_count": 22,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Essel2024",
+        "title": "ChatGPT effects on cognitive skills of undergraduate students: Receiving instant",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 118,
+        "cited_by_count": 201,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Tirado-Olivares2023",
+        "title": "From Human to Machine: Investigating the Effectiveness of the Conversational AI ",
+        "year": 2023,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2024,
+        "peak_citations": 16,
+        "cited_by_count": 36,
+        "sleeping_years": 1
+      },
+      {
+        "key": "He2023",
+        "title": "Design of blended Learning Mode and Practice Community using Intelligent Cloud T",
+        "year": 2023,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2024,
+        "peak_citations": 11,
+        "cited_by_count": 28,
+        "sleeping_years": 1
+      },
+      {
+        "key": "Yusuf2024",
+        "title": "Implementing a proposed framework for enhancing critical thinking skills in synt",
+        "year": 2024,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2025,
+        "peak_citations": 42,
+        "cited_by_count": 57,
+        "sleeping_years": 1
+      }
+    ],
+    "b_mean": 0.54,
+    "b_median": 0.0,
+    "b_max": 10.0
+  },
+  "css_classification": {
+    "n_articles": 330,
+    "beta_1": 8.47,
+    "beta_2": 37.06,
+    "beta_3": 90.24,
+    "all_betas": [
+      8.47,
+      37.06,
+      90.24,
+      210.75
+    ],
+    "class_distribution": {
+      "Poorly cited": 266,
+      "Fairly cited": 47,
+      "Remarkably cited": 13,
+      "Outstandingly cited": 4
+    },
+    "outstanding_articles": [
+      {
+        "key": "DMello2012",
+        "title": "AutoTutor and affective autotutor: Learning by talking with cognitively and emot",
+        "year": 2012,
+        "cited_by_count": 388,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Essel2024",
+        "title": "ChatGPT effects on cognitive skills of undergraduate students: Receiving instant",
+        "year": 2024,
+        "cited_by_count": 201,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Essien2024",
+        "title": "The influence of AI text generators on critical thinking skills in UK business s",
+        "year": 2024,
+        "cited_by_count": 146,
+        "css_class": "Outstandingly cited"
+      },
+      {
+        "key": "Liu2024a",
+        "title": "The Effects of Using AI Tools on Critical Thinking in English Literature Classes",
+        "year": 2024,
+        "cited_by_count": 108,
+        "css_class": "Outstandingly cited"
+      }
+    ]
+  },
+  "outgrow_index": {
+    "n_articles": 237,
+    "cr_mean": 0.0826,
+    "cr_median": 0.0175,
+    "top_outgrowers": [
+      {
+        "key": "Liu2024a",
+        "title": "The Effects of Using AI Tools on Critical Thinking in English Literature Classes",
+        "year": 2024,
+        "cited_by_count": 108,
+        "n_refs": 47,
+        "rank_in_refs": 15,
+        "outgrow_index": 0.6875
+      },
+      {
+        "key": "DMello2012",
+        "title": "AutoTutor and affective autotutor: Learning by talking with cognitively and emot",
+        "year": 2012,
+        "cited_by_count": 388,
+        "n_refs": 155,
+        "rank_in_refs": 56,
+        "outgrow_index": 0.641
+      },
+      {
+        "key": "Essel2024",
+        "title": "ChatGPT effects on cognitive skills of undergraduate students: Receiving instant",
+        "year": 2024,
+        "cited_by_count": 201,
+        "n_refs": 53,
+        "rank_in_refs": 24,
+        "outgrow_index": 0.5556
+      },
+      {
+        "key": "Kurniawan2025a",
+        "title": "Integrating AI in digital project-based blended learning to enhance critical thi",
+        "year": 2025,
+        "cited_by_count": 10,
+        "n_refs": 35,
+        "rank_in_refs": 16,
+        "outgrow_index": 0.5556
+      },
+      {
+        "key": "Lyu2024",
+        "title": "Evaluating the Effectiveness of LLMs in Introductory Computer Science Education:",
+        "year": 2024,
+        "cited_by_count": 89,
+        "n_refs": 40,
+        "rank_in_refs": 22,
+        "outgrow_index": 0.4634
+      },
+      {
+        "key": "Tang2024",
+        "title": "A dialogic approach to transform teaching, learning & assessment with generative",
+        "year": 2024,
+        "cited_by_count": 27,
+        "n_refs": 8,
+        "rank_in_refs": 5,
+        "outgrow_index": 0.4444
+      },
+      {
+        "key": "Wei2024",
+        "title": "Teaching Practices and Reflections on AIGC in Brand Advertising Design",
+        "year": 2024,
+        "cited_by_count": 8,
+        "n_refs": 6,
+        "rank_in_refs": 4,
+        "outgrow_index": 0.4286
+      },
+      {
+        "key": "Rattanakha2025a",
+        "title": "AI-Powered Smart Classrooms for C-PBL: Enhancing Mobile and Virtual Learning Tec",
+        "year": 2025,
+        "cited_by_count": 3,
+        "n_refs": 37,
+        "rank_in_refs": 22,
+        "outgrow_index": 0.4211
+      },
+      {
+        "key": "Lee2025b",
+        "title": "Exploratory Study on Scaffolding Strategies for Autonomous Generative AI Design ",
+        "year": 2025,
+        "cited_by_count": 3,
+        "n_refs": 23,
+        "rank_in_refs": 14,
+        "outgrow_index": 0.4167
+      },
+      {
+        "key": "Essien2024",
+        "title": "The influence of AI text generators on critical thinking skills in UK business s",
+        "year": 2024,
+        "cited_by_count": 146,
+        "n_refs": 40,
+        "rank_in_refs": 24,
+        "outgrow_index": 0.4146
+      },
+      {
+        "key": "Zheng2024",
+        "title": "Application of AI-empowered scenario-based simulation teaching mode in cardiovas",
+        "year": 2024,
+        "cited_by_count": 24,
+        "n_refs": 37,
+        "rank_in_refs": 23,
+        "outgrow_index": 0.3947
+      },
+      {
+        "key": "Derakhshan2025",
+        "title": "Does Artificial Intelligence (AI) Nurture or Hinder Language Learners' Higher- O",
+        "year": 2025,
+        "cited_by_count": 45,
+        "n_refs": 81,
+        "rank_in_refs": 53,
+        "outgrow_index": 0.3537
+      },
+      {
+        "key": "Bora2025",
+        "title": "Integrating AI into instructional design: A case study on digital photography ed",
+        "year": 2025,
+        "cited_by_count": 5,
+        "n_refs": 103,
+        "rank_in_refs": 70,
+        "outgrow_index": 0.3269
+      },
+      {
+        "key": "Favero2025",
+        "title": "Enhancing Critical Thinking in Education by Means of a Socratic Chatbot",
+        "year": 2025,
+        "cited_by_count": 35,
+        "n_refs": 24,
+        "rank_in_refs": 17,
+        "outgrow_index": 0.32
+      },
+      {
+        "key": "Shen2025a",
+        "title": "Prompts, privacy, and personalized learning: integrating AI into nursing educati",
+        "year": 2025,
+        "cited_by_count": 20,
+        "n_refs": 49,
+        "rank_in_refs": 35,
+        "outgrow_index": 0.3
+      }
+    ]
+  },
+  "citation_genealogy_h1": {
+    "n_refs_total": 8649,
+    "n_unique_concepts": 4220,
+    "n_unique_topics": 177,
+    "top_concepts": [
+      {
+        "concept": "Computer science",
+        "freq": 6683
+      },
+      {
+        "concept": "Psychology",
+        "freq": 6592
+      },
+      {
+        "concept": "Mathematics education",
+        "freq": 4230
+      },
+      {
+        "concept": "Artificial intelligence",
+        "freq": 3262
+      },
+      {
+        "concept": "Pedagogy",
+        "freq": 2396
+      },
+      {
+        "concept": "Philosophy",
+        "freq": 2117
+      },
+      {
+        "concept": "Political science",
+        "freq": 1868
+      },
+      {
+        "concept": "Engineering",
+        "freq": 1845
+      },
+      {
+        "concept": "Social psychology",
+        "freq": 1753
+      },
+      {
+        "concept": "Sociology",
+        "freq": 1736
+      },
+      {
+        "concept": "Law",
+        "freq": 1704
+      },
+      {
+        "concept": "Neuroscience",
+        "freq": 1439
+      },
+      {
+        "concept": "Mathematics",
+        "freq": 1315
+      },
+      {
+        "concept": "Biology",
+        "freq": 1291
+      },
+      {
+        "concept": "Programming language",
+        "freq": 1287
+      },
+      {
+        "concept": "Medicine",
+        "freq": 1269
+      },
+      {
+        "concept": "Epistemology",
+        "freq": 1197
+      },
+      {
+        "concept": "Knowledge management",
+        "freq": 1053
+      },
+      {
+        "concept": "Linguistics",
+        "freq": 992
+      },
+      {
+        "concept": "Cognition",
+        "freq": 968
+      },
+      {
+        "concept": "Paleontology",
+        "freq": 934
+      },
+      {
+        "concept": "Human–computer interaction",
+        "freq": 921
+      },
+      {
+        "concept": "Engineering ethics",
+        "freq": 910
+      },
+      {
+        "concept": "Multimedia",
+        "freq": 859
+      },
+      {
+        "concept": "Operating system",
+        "freq": 858
+      }
+    ],
+    "ref_year_range": "1952-2025",
+    "ref_year_median": 2022
+  }
+}

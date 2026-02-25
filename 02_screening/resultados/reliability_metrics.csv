@@ -1,0 +1,17 @@
+metric_type,rater_pair,value
+cohens_kappa,role_1-role_2,0.6703
+fleiss_kappa,all,0.6662
+icc_2_1,all,0.1227
+percent_agreement,all,0.8736
+category_kappa_exclude,all,0.6803
+category_kappa_include,all,0.6857
+category_kappa_uncertain,all,0.0647
+mean_pairwise_kappa,all,0.6703
+cohens_kappa,role_1-role_2,0.6703
+fleiss_kappa,all,0.6662
+icc_2_1,all,0.1227
+percent_agreement,all,0.8736
+category_kappa_exclude,all,0.6803
+category_kappa_include,all,0.6857
+category_kappa_uncertain,all,0.0647
+mean_pairwise_kappa,all,0.6703

@@ -1,0 +1,1339 @@
+%% =============================================================================
+%% Documento principal — Formato elsarticle (Elsevier)
+%% Revisión bibliométrica: IA Generativa y Pensamiento Crítico en Educación
+%% =============================================================================
+%% COMPILACIÓN:
+%%   pdflatex documento_principal_elsarticle.tex
+%%   bibtex  documento_principal_elsarticle
+%%   pdflatex documento_principal_elsarticle.tex
+%%   pdflatex documento_principal_elsarticle.tex
+%% =============================================================================
+
+\documentclass[preprint,review,12pt]{elsarticle}
+
+%% Opciones de layout para versión final (descomentar según revista):
+%% \documentclass[final,1p,times]{elsarticle}
+%% \documentclass[final,3p,times]{elsarticle}
+%% \documentclass[final,3p,times,twocolumn]{elsarticle}
+%% \documentclass[final,5p,times]{elsarticle}
+%% \documentclass[final,5p,times,twocolumn]{elsarticle}
+
+% --- Language and encoding ----------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% --- Paquetes matemáticos ----------------------------------------------------
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+% --- Tablas ------------------------------------------------------------------
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{threeparttable}
+
+% --- Colores -----------------------------------------------------------------
+\usepackage[dvipsnames]{xcolor}
+
+% --- Hipervínculos -----------------------------------------------------------
+\usepackage[colorlinks=true,linkcolor=blue!60!black,
+            citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+% --- Numeración de líneas (para revisión) ------------------------------------
+\usepackage{lineno}
+
+% --- Figuras: directorio local dentro de elsarticle/ ------------------------
+\graphicspath{{figures/}}
+
+% --- Comandos auxiliares -----------------------------------------------------
+\newcommand{\foreign}[1]{\textit{#1}}
+% NOTA: \keyword se redefine DESPUÉS de \end{frontmatter} para evitar
+% conflicto con el entorno keyword de elsarticle.
+
+% --- Nombre de la revista (cambiar según destino) ----------------------------
+\journal{Nombre de la Revista}
+
+% =============================================================================
+\begin{document}
+
+\begin{frontmatter}
+
+% --- Title -------------------------------------------------------------------
+\title{Generative artificial intelligence and critical thinking in education:
+a bibliometric review with advanced scientometric indicators and
+multi-model thematic triangulation (2009--2026)}
+
+% --- Autores y afiliaciones --------------------------------------------------
+
+
+% --- Abstract ----------------------------------------------------------------
+\begin{abstract}
+Scientific production at the intersection of generative artificial intelligence and critical thinking in education has grown exponentially, yet it lacks a bibliometric review that integrates advanced scientometric
+indicators, network mapping, and rigorous thematic synthesis. This study provides the first comprehensive bibliometric review that maps the intellectual, social, and conceptual structure of this emerging field. A total
+of 330 articles (2009--2026) retrieved from Scopus, Web of Science, and ERIC, enriched with metadata from ten open sources ($\sim$120 fields per article), were analyzed through performance analysis with advanced indicators
+(Field-Weighted Citation Impact, Characteristic Scores and Scales, Price Index, Outgrow Index), network mapping using VOSviewer and Bibliometrix, and inductive thematic synthesis triangulated with three independent large
+language models. The field exhibits a compound annual growth rate (CAGR) of 21.9\,\%, a mean FWCI of 29.08, and an asymmetry between intellectual convergence (23 bibliographic coupling clusters) and social fragmentation
+(272 co-authorship clusters). Multi-model triangulation (mean Jaccard $= 0.73$) identifies three macro-themes with full convergence: cognitive skill development, pedagogical strategies and collaborative frameworks, and
+ethical challenges. A total of 80.6\,\% of the corpus is concentrated in higher education, 88.2\,\% employs critical thinking generically without taxonomic operationalization, and only 0.6\,\% investigates in-service
+teachers. The discussion demonstrates that the effect of generative AI on critical thinking is not unidirectional but contingent upon pedagogical design, learner dispositions, and task nature. It is concluded that the future agenda must prioritize K-12 research, teacher training, dimensional operationalization of critical thinking, and the development of integrated ethical frameworks.
+\end{abstract}
+
+%%Graphical abstract (descomentar si se incluye)
+%\begin{graphicalabstract}
+%\includegraphics{graphical_abstract}
+%\end{graphicalabstract}
+
+%% Research highlights
+\begin{highlights}
+\item First bibliometric review bridging generative AI, critical thinking, and education with advanced scientometric indicators (FWCI, CSS, Price Index, Outgrow Index).
+\item Multi-model thematic triangulation with three independent LLMs (mean Jaccard $= 0.73$) identifies three convergent macro-themes.
+\item 80.6\,\% of the corpus is concentrated in higher education; K-12 and in-service teachers are critically underrepresented.
+\item The effect of generative AI on critical thinking is contingent upon pedagogical design, not intrinsic to the technology.
+\end{highlights}
+
+% --- Keywords ----------------------------------------------------------------
+\begin{keyword}
+generative artificial intelligence \sep critical thinking \sep bibliometrics \sep large language models \sep education
+\end{keyword}
+
+\end{frontmatter}
+
+% --- Redefinición de \keyword para formateo en secciones ---------------------
+% (seguro después de cerrar frontmatter, donde ya no se usa el entorno keyword)
+\renewcommand{\keyword}[1]{\textsf{#1}}
+
+% --- Numeración de líneas (para revisión) ------------------------------------
+\linenumbers
+
+% =============================================================================
+% SECTION 1: INTRODUCTION
+% =============================================================================
+
+
+\section{Introduction}
+\label{sec:introduccion}
+
+% ---------------------------------------------------------------------------
+% 1.1  Macro context: AI and digital transformation in education
+% ---------------------------------------------------------------------------
+
+The integration of artificial intelligence (AI) into educational systems constitutes one of the most rapidly accelerating transformative phenomena of the past decade. Since the emergence of large language models ---in particular ChatGPT, released by OpenAI in November 2022--- scientific production at the intersection of AI and education has undergone unprecedented growth, with annual increase rates that far exceed those of any other field within educational technology \cite{oprea_transforming_2025,shi_large_2026}. This surge entails a profound
+reconfiguration of pedagogical practices, assessment frameworks, and the teaching competencies required to operate in environments mediated by generative algorithms \cite{marrujo-ingunza_technological_2026,bewersdorff_taking_2025}.
+
+The digital transformation of higher education has provided the institutional ground upon which this technological revolution unfolds. Universities, by virtue of their technological infrastructure and curricular autonomy, have positioned themselves as privileged settings for experimentation with generative AI tools \cite{lytras_digital_2024,machado_digital_2024}, particularly following the digital acceleration driven by the COVID-19 pandemic \cite{sandoval-benavides_digital_2025}. Nevertheless, this concentration raises questions about the representativeness of other educational levels within the available body of knowledge.
+
+% ---------------------------------------------------------------------------
+% 1.2  Generative AI as catalyst: ChatGPT, LLMs, and field maturation
+% ---------------------------------------------------------------------------
+
+Generative AI ---understood as the family of models capable of producing text, images, code, and other artifacts from natural language prompts--- has emerged as a disruptive catalyst across multiple educational domains. In the
+pedagogical sphere, tools such as ChatGPT, Copilot, Gemini, and Midjourney offer unprecedented possibilities for learning personalization, automated feedback generation, and the creation of adaptive practice environments
+\cite{el_bahri_impact_2025,mukherjee_review_2025}. On the research front, the explosion of empirical studies on these tools has produced a volume of evidence that demands systematic syntheses capable of discerning patterns, trends, and gaps in knowledge accumulation \cite{moongela_effect_2025}.
+
+A particularly revealing phenomenon of field maturation is the terminological evolution observable in recent literature. Whereas the earliest post-2022 investigations predominantly referred to ``ChatGPT'' as a specific object of study, more recent studies progressively adopt broader and more conceptual designations such as ``generative artificial intelligence'' or ``large language models'' \cite{dai_generative_2026}. This terminological shift reflects an epistemological transition: from fascination with a particular tool
+toward comprehension of a technological category with cross-cutting pedagogical implications \cite{tang_critical_2026,lin_towards_2026}.
+
+% ---------------------------------------------------------------------------
+% 1.3  Critical thinking: theoretical frameworks and operationalization
+%      challenges
+% ---------------------------------------------------------------------------
+
+Critical thinking occupies a central position in the formative objectives of contemporary education and constitutes one of the most widely referenced competencies in twenty-first-century international curricular frameworks. Since the seminal formulation of the Delphi consensus coordinated by Facione~\cite{facione_critical_1990}, the academic community has had at its disposal a multidimensional taxonomy that decomposes critical thinking into six cognitive skills ---interpretation, analysis, evaluation, inference,
+explanation, and self-regulation--- complemented by affective dispositions.  However, the operationalization of these dimensions in empirical research has proved persistently problematic. Several studies have documented the tendency to treat critical thinking as a monolithic and generic construct, without specifying which subdimensions are mobilized in specific pedagogical contexts \cite{rivas_assessing_2023,bhakti_development_2023}.
+
+This tension between the theoretical richness of the construct and the poverty of its empirical operationalization manifests with particular acuity in studies involving educational technology. Works such as those by Nentl and Zietlow~\cite{nentl_using_2008} have proposed Bloom's taxonomy as an alternative framework for articulating critical thinking with higher-order skills, while more recent approaches have explored the SOLO taxonomy and computational clustering methods to classify manifestations of critical thinking in digital contexts \cite{dikananda_clustering_2023}. Nevertheless, the proliferation of theoretical frameworks has not resolved the fundamental problem: the lack of consensus on which dimensions of critical thinking are amenable to being developed, measured, or transformed through generative AI tools.
+
+The assessment of critical thinking constitutes an additional psychometric challenge. Instruments such as PENCRISAL \cite{rivas_assessing_2023}, tests based on Facione's rubric \cite{landis_evaluating_2007}, and
+Facione--Angelo adaptations \cite{seventika_critical_2018} attest to the diversity of measurement approaches while underscoring the difficulty of capturing a multifaceted construct through standardized instruments
+\cite{shokrolah_shirazi_assessing_2024}.
+
+% ---------------------------------------------------------------------------
+% 1.4  AI--critical thinking intersection: thematic convergence
+% ---------------------------------------------------------------------------
+
+The convergence between artificial intelligence and critical thinking in education is not fortuitous: it responds to a fundamental pedagogical concern regarding the impact of generative systems on students' cognitive capacities. Recent literature reveals a bipolar debate: while some studies document the potential of generative AI to amplify critical thinking skills ---by externalizing routine tasks and freeing cognitive resources for higher-order analysis--- \cite{zhao_generative_2025}, others warn of the risks of cognitive dependence, judgment automation, and erosion of reflective capacities \cite{lin_applications_2025}.
+
+Research on technology and critical thinking development predates the generative AI era and rests on a substantial empirical base. Previous systematic reviews have documented the effects of technologies such as
+augmented reality, immersive virtual environments, and adaptive learning platforms on various dimensions of critical thinking in higher education and K-12 settings \cite{wei_systematic_2024,stenseth_simulation-based_2025,kolomeytseva_using_2025}.
+However, the emergence of generative AI introduces a qualitative discontinuity: unlike prior technologies, language models can generate arguments, evaluate evidence, and simulate reasoning processes that were
+traditionally considered exclusive to human cognition \cite{berraies_integration_2025}. This capability gives rise to a pedagogical paradox: the very technology that could enhance critical thinking may also supplant it.
+
+% ---------------------------------------------------------------------------
+% 1.5  Research gap: study justification
+% ---------------------------------------------------------------------------
+
+Despite the growing scientific output at the intersection of generative AI--critical thinking--education, substantial gaps persist that justify the need for a comprehensive bibliometric review. First, the syntheses available to date have predominantly adopted the format of systematic reviews or scoping reviews, focusing on the appraisal of empirical evidence regarding the effects of specific tools ---particularly ChatGPT--- on the critical thinking of university students
+\cite{helal_impact_2025,sardi_how_2025,guo_chatgpt_2026,raitskaya_enhancing_2025}. Although these reviews provide valuable syntheses of causal evidence, they lack the analytical apparatus inherent to bibliometrics: co-citation network mapping, bibliographic coupling structures, co-authorship analysis, strategic
+thematic cartography, and modeling of the field's conceptual evolution.
+
+Second, existing bibliometric reviews within the broader ecosystem of AI in education \cite{ekundayo_mapping_2025,xu_multidimensional_2026,albinali_examining_2024,dai_generative_2026} neither focus their analysis on critical thinking as a central construct nor incorporate advanced scientometric indicators. Conventional educational bibliometrics has typically been confined to basic descriptive metrics ---productivity by country, keyword co-occurrence analysis, and temporal distribution of publications--- without exploiting field-weighted impact indicators, bibliographic obsolescence indices, delayed recognition coefficients, or citation transcendence indices \cite{anbukkarasi_research_2025,maytatovalino_scientometric_2024,gao_bibliometric_2022}.
+
+
+The absence of a review that crosses these three axes ---generative AI,
+critical thinking, and advanced bibliometric analysis--- constitutes both a
+thematic and a methodological gap. Thematic, because it precludes
+understanding the intellectual, social, and conceptual structure of the field
+as a whole; methodological, because it deprives the research community of
+tools capable of identifying gaps and emerging frontiers with greater
+resolution than conventional narrative reviews.
+
+% ---------------------------------------------------------------------------
+% 1.6  Study purpose and contribution
+% ---------------------------------------------------------------------------
+
+The present study aims to fill this twofold gap through a comprehensive
+bibliometric review of the field of generative artificial intelligence and
+critical thinking in education. Drawing on a corpus of 330 articles retrieved
+from Scopus, Web of Science, and ERIC for the period 2009--2026, the study
+deploys a multi-method design that integrates: (a)~quantitative bibliometric
+analysis with advanced impact, obsolescence, and citation transcendence
+indicators; (b)~mapping of intellectual, social, and conceptual networks using
+VOSviewer and Bibliometrix; (c)~inductive thematic synthesis assisted by
+language models with a multi-model triangulation protocol; and
+(d)~hybrid classification of educational populations and critical thinking
+dimensions through structured extraction with LLMs. This design enables four
+research questions to be addressed: What is the bibliometric profile and
+growth dynamics of the field? How are the intellectual, social, and conceptual
+networks of scientific production structured? What themes emerge from
+inductive analysis of the corpus and what degree of convergence do they
+exhibit? What gaps and research frontiers can be identified to guide the
+future agenda?
+
+The study makes a threefold contribution. First, it offers the first
+bibliometric mapping that bridges generative AI and critical thinking in
+education, providing a cartography of the field hitherto unavailable. Second,
+it introduces into educational bibliometrics a set of advanced indicators
+---including citation transcendence analysis and delayed recognition--- that
+expand the analytical repertoire available for future reviews in the area.
+Third, it proposes a multi-model triangulation methodology for AI-assisted
+qualitative analysis that can serve as a methodological reference for similar
+investigations in other social science domains. The analysis of prior reviews
+in both educational AI
+\cite{salido_integrating_2025,puig_systematic_2019,pedraja-rejas_development_2023}
+and critical thinking suggests that the field is in a phase of explosive
+growth that demands synthesis tools commensurate with its complexity and
+dynamism.
+
+% =============================================================================
+% SECTION 2: METHODOLOGY
+% =============================================================================
+
+\section{Methodology}
+\label{sec:metodologia}
+
+This study adopts a comprehensive bibliometric design that combines
+performance analysis and science mapping \cite{ferrer-serrano_knowledge_2025},
+complemented by inductive thematic synthesis assisted by large language models
+(LLMs). The design is organized into five phases.
+
+% ---------------------------------------------------------------------------
+% 2.1  Data sources and search strategy
+% ---------------------------------------------------------------------------
+
+\subsection{Data sources and search strategy}
+\label{sec:fuentes}
+
+Retrieval was conducted across three complementary databases ---Scopus,
+Web of Science (WoS), and ERIC--- to maximize interdisciplinary coverage
+\cite{wang_bibliometric_2025,sanabria-z_advances_2025}. The search string,
+designed to capture the intersection of artificial intelligence, critical
+thinking, and educational contexts, was formulated as follows:
+
+\begin{quote}
+	\small
+	\texttt{("artificial intelligence" OR "generative AI" OR "intelligent
+		tutoring systems") AND ("critical thinking" OR "higher order thinking" OR
+		"thinking skills" OR "analytical thinking" OR "reflective thinking" OR
+		"metacognition") AND ("students" OR "learners")}
+\end{quote}
+
+The query was adapted to the syntax of each database, applied to title,
+abstract, and keywords, and yielded 2\,556 records in Scopus, 936 in WoS,
+and 741 in ERIC (4\,233 raw records). After normalization, deduplication
+\cite{diez-junguitu_bibliomerge_2026}, and exclusion of conference
+proceedings, retracted articles, and letters to the editor, the corpus was
+reduced to 3\,077 unique records.
+
+% ---------------------------------------------------------------------------
+% 2.2  Corpus selection
+% ---------------------------------------------------------------------------
+
+\subsection{Selection criteria}
+\label{sec:seleccion}
+
+Selection was structured in two phases (Figure~\ref{fig:screening}). In the
+first phase, 1\,241 records corresponding to prior reviews or failing to
+simultaneously address all three search axes (artificial intelligence,
+critical thinking, and educational population) were excluded, yielding 1\,836
+candidates. In the second phase, two reviewers independently assessed thematic
+relevance through title and abstract screening, assigning each article a
+composite score (\foreign{score\_final}) with a confidence index
+(\foreign{confidence}). Records with \foreign{score\_final}
+$\geq 0.8600$ and \foreign{confidence} $\geq 86$ were classified as
+``included'' ($n=194$), whereas those with \foreign{score\_final}
+$\leq 0.8400$ and \foreign{confidence} between 82 and 84 were assigned to
+``observation'' ($n=136$), yielding a final corpus of 330 articles.
+Inter-rater reliability was substantial: Cohen's $\kappa = 0.670$, Fleiss'
+$\kappa = 0.666$, and percent agreement $= 87{.}4$\,\%. Category-level
+$\kappa$ values were consistent for inclusion (0.686) and exclusion (0.680),
+with borderline cases resolved by consensus.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.65\textwidth]{protocoloScreeningEn.png}
+	\caption{Flowchart of the screening protocol. Phase~1: exclusion by
+		document type and thematic relevance ($n = 1{,}241$); Phase~2:
+		independent assessment by two reviewers using a composite score, with
+		borderline cases resolved by consensus. Final corpus:
+		330 articles.}
+	\label{fig:screening}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+% 2.3  Multi-source corpus enrichment
+% ---------------------------------------------------------------------------
+
+\subsection{Multi-source corpus enrichment}
+\label{sec:enriquecimiento}
+
+The corpus was subjected to an automated enrichment pipeline
+(Figure~\ref{fig:enrichment_pipeline}) that sequentially queried ten open data
+sources ---including OpenAlex, Crossref, Semantic Scholar, SCImago, Altmetric,
+OpenCitations, and Unpaywall--- expanding the original metadata to
+approximately 120 fields per article. Following a normalization and unique
+matching-key generation phase (Phase~0), ten sequential sub-phases (Phase~1)
+incorporated citation indicators, institutional affiliations, open-access
+metrics, SPECTER2 embeddings, citation intent, and hierarchical concepts per
+cited reference. Reproducibility was ensured through on-disk caching and a
+rate controller with exponential backoff.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{enriquecimiento.png}
+	\caption{Multi-source enrichment pipeline. Phase~0: normalization and
+		deduplication; Phase~1: sequential querying of ten open APIs/sources.
+		The output is an enriched corpus with $\sim$120 fields per article.}
+	\label{fig:enrichment_pipeline}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+% 2.4  Bibliometric analysis tools and techniques
+% ---------------------------------------------------------------------------
+
+\subsection{Bibliometric analysis}
+\label{sec:analisis_bib}
+
+The analysis was conducted using two complementary platforms. VOSviewer
+(version 1.6.20) was employed for the construction and visualization of
+co-citation, bibliographic coupling, co-authorship, and keyword co-occurrence
+networks \cite{pabreja_genai_2026,singh_scientific_2026}, which reveal the
+intellectual and social structure of the field
+\cite{yang_charting_2025,castanha_co-citation_2024,liang_investigating_2024,ullah_analyzing_2022}.
+Bibliometrix, implemented in R
+\cite{guzsvinecz_bibliometric_2025,wani_scientific_2024}, was used for
+descriptive performance analysis, strategic thematic maps, topic modeling
+through non-negative matrix factorization (NMF), and authorial productivity
+indicators.
+
+The study incorporates advanced scientometric indicators: the Field-Weighted
+Citation Impact (FWCI) as a field- and document-type-weighted measure of
+impact \cite{purkayastha_comparison_2019}; the Characteristic Scores and
+Scales (CSS) method to stratify articles into four impact categories without
+arbitrary thresholds
+\cite{glanzel_characteristic_2007,bornmann_sequence_2017}; and the Price
+Index, Beauty Coefficient, and Outgrow Index to assess obsolescence, delayed
+recognition, and citation transcendence
+\cite{glanzel_role_2010,viiu_lognormal_2018}. Additionally, a hybrid
+classification (LLM + regex) of the educational populations and critical
+thinking dimensions represented in the corpus was implemented, following
+Facione's taxonomy~\cite{facione_critical_1990}.
+
+% ---------------------------------------------------------------------------
+% 2.5  LLM-assisted thematic synthesis and triangulation
+% ---------------------------------------------------------------------------
+
+\subsection{Inductive thematic synthesis and triangulation}
+\label{sec:sintesis_metodo}
+
+As a distinctive methodological contribution, the study incorporates a
+protocol for LLM-assisted qualitative analysis
+\cite{goyanes_thematic_2025,nguyen-trung_chatgpt_2025}. The 330 abstracts
+from the enriched corpus were processed through a three-phase pipeline
+(Figure~\ref{fig:thematic_pipeline}): (1)~inductive thematic mapping in
+batches of $\sim$30 articles using a non-reasoning model, generating between 5
+and 10 emergent themes with textual evidence and a grounding score (scale
+0--100\,\%) that quantifies the empirical support for each claim;
+(2)~cross-analysis with a reasoning model to identify cross-cutting analytical
+axes and recurrent thematic configurations; and (3)~synthesis of alternative
+analytical frameworks integrating the thematic findings with the quantitative
+bibliometric indicators
+\cite{ortiz-marcos_teamwork_2026,shi_evidence_2025}. Hallucination control
+operates transversally, flagging as potentially fabricated evidence any claim
+with a grounding score below the established threshold
+\cite{adeseye_performance_2026}. Inter-coder reliability was established
+following emerging standards for the use of AI as a co-coder in qualitative
+research \cite{ioan_generative_2025,rao_can_2025}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{temasInductivo.png}
+	\caption{Three-phase LLM-assisted inductive thematic analysis pipeline:
+		(1)~inductive batch mapping with a non-reasoning model and grounding
+		verification; (2)~cross-analysis with a reasoning model; (3)~synthesis of
+		analytical frameworks. Each phase incorporates hallucination control
+		through grounding scores.}
+	\label{fig:thematic_pipeline}
+\end{figure}
+
+\paragraph{Inter-model triangulation protocol.}
+\label{sec:triangulacion_protocolo}
+The validity of qualitative findings derived from LLM-assisted analyses
+constitutes a central methodological concern in contemporary bibliometrics
+\cite{saetra_generative_2023}. To ensure the reliability of
+the thematic synthesis, a multi-model triangulation protocol was implemented
+(Figure~\ref{fig:triangulation_protocol}) grounded in three principles:
+(a)~analytical independence, through three LLMs with distinct architectures
+and providers ---DeepSeek-reasoner, DeepSeek R1-0528, and Qwen3-235b-a22b,
+classified as Tier~1 (equivalent)---; (b)~procedural standardization, by
+applying the three-phase pipeline to each model independently; and
+(c)~hallucination control, through automatic verification of textual evidence
+against the source abstracts (grounding verification). This design emulates
+the multiple independent coding protocol of rigorous qualitative research
+\cite{braun_using_2006,creswell_designing_2018}, where LLMs function as
+independent coders whose inter-coder agreement can be evaluated through
+standardized metrics \cite{landis_measurement_1977,cohen_coefficient_1960}.
+
+Thematic concordance was assessed through Jaccard similarity over theme names
+and definitions, greedy 1:1 matching of themes across models, subtopic
+overlap, and comparison of grounding scores, adopting $J \geq 0{.}60$ as the
+threshold for substantial agreement. Triangulation further operates at three
+complementary levels: sources (three databases), methods (bibliometrics, NMF,
+and thematic synthesis), and analytical tools (three independent LLMs),
+thereby maximizing design robustness \cite{strohm_increasing_2025}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{triangulacion.png}
+	\caption{Inter-model triangulation protocol. Two independent LLM models
+		(Model~A and Model~B) process the enriched corpus in parallel.
+		Concordance is assessed through Cohen's $\kappa$ (citation
+		classification) and Jaccard similarity (thematic analysis), with prior
+		verification of tier equivalence.}
+	\label{fig:triangulation_protocol}
+\end{figure}
+
+% =============================================================================
+% SECTION 3: RESULTS
+% =============================================================================
+
+\section{Results}
+\label{sec:resultados}
+% =============================================================================
+
+% -----------------------------------------------------------------------------
+\subsection{Descriptive Bibliometric Profile}
+\label{sec:perfil}
+% -----------------------------------------------------------------------------
+
+The analyzed corpus comprises 330 documents published between 2009 and 2026,
+produced by 1\,001 authors from 412 institutions across 63 countries and
+disseminated in 204 academic sources, with a collaboration index of 3.78
+authors per document and 87\,\% multi-authored articles. The temporal
+distribution reveals exponential growth characteristic of emerging fields:
+output was sporadic between 2009 and 2022, with an inflection point in 2023
+(9 articles) followed by an escalation to 51 in 2024 and 236 in 2025. The
+CAGR of 21.9\,\% implies a doubling time of 3.2 years, with year-on-year
+rates of 800\,\% (2022--2023) and 467\,\% (2023--2024), reflecting the
+catalytic effect of the release of ChatGPT in late 2022
+(Figure~\ref{fig:temporal}). The corpus $h$-index is 26, with 2\,794 total
+citations and a mean of 8.47 citations per document; open access reaches
+46.67\,\% (74.7\,\% Gold). Table~\ref{tab:indicadores} summarizes the main
+indicators; source distribution (Bradford), author productivity (Lotka), CSS
+classification, and open-access breakdown by type are detailed in the
+Supplementary Material (Section~S1).
+
+% ---- Table 1 ----------------------------------------------------------------
+\begin{table}[htbp]
+	\centering
+	\begin{threeparttable}
+		\caption{Main bibliometric indicators of the corpus ($N = 330$).}
+		\label{tab:indicadores}
+		\begin{tabularx}{0.85\textwidth}{Xr}
+			\toprule
+			\textbf{Indicator} & \textbf{Value} \\
+			\midrule
+			Publication period              & 2009--2026             \\
+			Total documents                 & 330                    \\
+			Unique authors                  & 1\,001                 \\
+			Institutions                    & 412                    \\
+			Countries                       & 63                     \\
+			Sources / Journals              & 204                    \\
+			Unique references               & 7\,543                 \\
+			Collaboration index             & 3.78 authors/doc       \\
+			Multi-authored documents        & 287 (87\,\%)           \\
+			CAGR                            & 21.9\,\%               \\
+			Doubling time                   & 3.2 years              \\
+			Corpus $h$-index                & 26                     \\
+			Total citations                 & 2\,794                 \\
+			Mean citations/document         & 8.47                   \\
+			Open access                     & 46.67\,\% (74.7\,\% Gold) \\
+			Unique author keywords          & 2\,094                 \\
+			Languages                       & 8                      \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}[flushleft]\small
+			\item \textit{Note.} CAGR = Compound Annual Growth Rate. Source:
+			Authors' elaboration from Scopus, OpenAlex, and Unpaywall.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+% ---- Figure 1 ---------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.85\textwidth]{temporal_trends.png}
+	\caption{Annual scientific output and cumulative trend (2009--2026).
+		The dashed vertical line marks the release of ChatGPT
+		(November 2022).}
+	\label{fig:temporal}
+\end{figure}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Intellectual Structure: Co-citation and Bibliographic Coupling}
+\label{sec:intelectual}
+% -----------------------------------------------------------------------------
+
+The author co-citation network comprises 535 nodes and 1\,363 links organized
+into 38 clusters, revealing a fragmented theoretical foundation that reflects
+the diversity of converging disciplinary traditions. The main clusters group:
+(a)~educational psychology and critical thinking, including foundational works
+by Bloom~\cite{bloom_taxonomy_1956}, Facione~\cite{facione_critical_1990}, and
+Ennis~\cite{ennis_concept_1962}; (b)~artificial intelligence and educational
+technology, with emphasis on large language models and their pedagogical
+applications; and (c)~methodological references, where the frequent co-citation
+of Braun and Clarke~\cite{braun_using_2006} attests to the importance of
+thematic analysis as a cross-cutting tool. Recent studies by Kasneci
+et~al.~\cite{kasneci_chatgpt_2023} on opportunities and challenges of ChatGPT
+in education, Cotton et~al.~\cite{cotton_chatting_2023} on academic integrity,
+and Chan and Hu~\cite{chan_ai_2023} on student perceptions emerge as
+high-connectivity bridges between computer science and education traditions,
+suggesting a transition from parallel development to active disciplinary
+integration (Figure~\ref{fig:cocitation}).
+
+Bibliographic coupling of documents presents a more cohesive structure: 243
+documents linked by 2\,886 edges in 23 clusters, predominantly from
+2024--2026. The comparison reveals an instructive asymmetry: whereas co-citation
+fragments the field into 38 theoretical traditions, coupling coheres it into
+23 active research fronts, with a density of 11.9 links per document versus 2.5
+in co-citation. This convergence confirms that intellectual integration is
+stronger in current production than in inherited theoretical foundations.
+
+Institutional coupling (362 nodes, 10\,210 links, 30 clusters) reveals the
+dominance of the Asia--Pacific axis: National Taichung University of Education
+(2\,744 TLS), NTUST (2\,563 TLS), and Yuan Ze University (1\,982 TLS)
+constitute the most densely coupled core, indicating exceptionally homogeneous
+reference bases within the Taiwanese ecosystem. Complementary journal
+co-citation and journal/institution coupling networks are detailed in the
+Supplementary Material (Section~S2, Figures~S1--S4).
+
+% ---- Figure 2 ---------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.75\textwidth]{coCitacionAutores.png}
+	\caption{Author co-citation network (VOSviewer). Node size is proportional
+		to total link strength; colors identify the 38 thematic clusters.
+		$N = 535$, $E = 1\,363$.}
+	\label{fig:cocitation}
+\end{figure}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Social Structure: Collaboration Networks}
+\label{sec:social}
+% -----------------------------------------------------------------------------
+
+The co-authorship network (957 nodes, 1\,635 links, 272 clusters) exhibits
+high fragmentation with a ratio of only 1.7 links per author, indicating a
+structure dominated by small, isolated cliques typical of emerging fields.
+Geographically, the United States leads with 15 co-authorship links, followed
+by China (12) and the United Kingdom (8), with differentiated collaboration
+axes: Asia--Pacific (China--Taiwan--Hong Kong--Australia), Western Europe
+(UK--Finland--Sweden--Netherlands), and an Ibero-American axis
+(Spain--Mexico). Of all geographically classified articles, 75.8\,\%
+correspond to single-country publications (SCP) and 24.2\,\% to international
+collaboration (MCP), indicating a predominance of endogenous production.
+
+The contrast between the international co-authorship network (65 links) and
+bibliographic coupling by country (719 links, 6 clusters) is striking:
+intellectual convergence far exceeds interpersonal collaboration. China leads
+by total link strength (1\,911 TLS), followed by the United States
+(1\,408 TLS) and the United Kingdom (1\,082 TLS), with the strongest bilateral
+ties---China--Hong Kong (314), China--Taiwan (295), China--United States
+(269)---confirming that the Sino-Anglophone axis constitutes the intellectual
+core of the field, where shared reference bases far exceed direct collaboration.
+Country-level production, citations, and indicators are presented in the
+Supplementary Material (Table~S1).
+
+
+% -----------------------------------------------------------------------------
+\subsection{Conceptual Structure: Thematic Landscape}
+\label{sec:conceptual}
+% -----------------------------------------------------------------------------
+
+The author keyword co-occurrence network comprises 422 nodes and 2\,676 links
+organized into 7 thematic clusters---notably more cohesive than the
+co-authorship (272 clusters) and co-citation (38) networks. The 7 clusters
+articulate: (1)~AI in education (\keyword{artificial intelligence},
+\keyword{chatgpt}, \keyword{generative ai}, \keyword{large language models});
+(2)~active pedagogical approaches (\keyword{active learning},
+\keyword{collaborative learning}, \keyword{self-regulated learning});
+(3)~higher-order cognitive skills (\keyword{critical thinking},
+\keyword{creative thinking}, \keyword{problem-solving}); (4)~assessment and
+feedback (\keyword{feedback}, \keyword{peer assessment},
+\keyword{formative assessment}); (5)~disciplinary applications in health, STEM,
+and languages; (6)~ethics and digital literacy; and (7)~metacognitive dimensions
+of AI-assisted learning (Figure~\ref{fig:keywords}).
+
+The strategic thematic map (Figure~\ref{fig:thematic_map}) positions 4 clusters
+in the centrality--density space. The cluster \keyword{artificial intelligence;
+critical thinking; mathematics education} occupies the Motor quadrant (high
+centrality, high density), constituting the most mature and central theme of the
+field. The generative AI in medical education cluster is positioned as a Niche
+theme (high density, low centrality), indicating substantial internal
+development but limited articulation with the broader field. The cluster
+\keyword{students; education computing} acts as a Basic or transversal theme
+(high centrality, low density), a conceptual foundation shared by multiple
+research lines. Finally, \keyword{cognition; cognitive science; creativity}
+falls in the Emerging quadrant (low centrality, low density), signaling topics
+in an incipient phase that have not yet reached critical mass.
+
+Topic modeling via NMF (Non-negative Matrix Factorization) identified 5 topics
+convergent with the keyword clusters---AI and cognitive skills, digital
+pedagogy, formative assessment, clinical/STEM applications, and ethics---thereby
+reinforcing the validity of the identified conceptual structure. Individual
+keyword frequencies, temporal trends, and detailed cluster descriptions are
+presented in the Supplementary Material (Section~S4).
+
+% ---- Figure 5 ---------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.7\textwidth]{keywordsOcurrence.png}
+	\caption{Author keyword co-occurrence network (VOSviewer). Colors represent
+		the 7 thematic clusters; node size reflects occurrence frequency.
+		$N = 422$, $E = 2\,676$.}
+	\label{fig:keywords}
+\end{figure}
+
+% ---- Figure 6 ---------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.7\textwidth]{ThematicMap-2026-02-23.png}
+	\caption{Strategic thematic map (centrality--density quadrant diagram,
+		Bibliometrix). Quadrants: Motor (high centrality, high density),
+		Basic (high centrality, low density), Niche (low centrality, high
+		density), Emerging/Declining (low centrality, low density).
+		Bubble size is proportional to cumulative frequency.}
+	\label{fig:thematic_map}
+\end{figure}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Inductive Thematic Synthesis}
+\label{sec:inductiva}
+% -----------------------------------------------------------------------------
+
+The inductive thematic synthesis, based on the multi-model triangulation
+protocol described in Section~\ref{sec:triangulacion_protocolo}, processed the
+330 abstracts through three independent Tier~1 LLMs: DeepSeek-reasoner,
+DeepSeek R1-0528, and Qwen3-235b-a22b. Hallucination control revealed
+substantial differences in source-data grounding: DeepSeek-reasoner achieved a
+grounding score of 96\,\% (11 flags), compared with 55\,\% for DeepSeek R1
+(110 flags) and 53\,\% for Qwen3-235b (105 flags). This disparity implies that
+findings reported consistently across all three models receive higher weight;
+when discrepancies arise, the model with the highest grounding is prioritized
+(Supplementary Material, Table~S2).
+
+All three models converge on the identification of three fundamental thematic
+axes (3/3 convergence across all macro-themes), with a mean Jaccard coefficient
+of subtopic overlap of $\bar{J}=0.73$ ($J_{\text{M1,M3}}=0.78$,
+$J_{\text{M1,M2}}=0.72$, $J_{\text{M2,M3}}=0.69$), exceeding the 0.65
+threshold for substantial agreement in triangulated qualitative
+analyses~\cite{creswell_designing_2018}. Detailed inter-model convergence
+analysis, productive divergences, and analytical frameworks are presented in the
+Supplementary Material (Section~S5, Table~S3).
+
+\paragraph{Theme~1 --- Cognitive skill development through generative AI.}
+Convergence 3/3, high robustness, 45--55 studies according to the
+highest-grounding model. Critical thinking emerges as the predominant cognitive
+outcome, present in 50--60\,\% of the corpus. Studies document measurable
+improvements in pre--post metrics, particularly in interventions employing
+generative AI as cognitive scaffolding. Subtopics encompass the development of
+analytical and higher-order skills and domain-specific competencies in fields
+such as language learning, nursing, medical education, and engineering.
+Scenario-based simulations for STEM and clinical contexts constitute a
+particularly effective modality, where AI acts as an agent presenting
+problematic situations requiring critical evaluation and evidence-based
+decision-making.
+
+\paragraph{Theme~2 --- Pedagogical strategies and collaborative frameworks.}
+Convergence 3/3, high robustness, 10--15 core studies. The GASA (Generative AI
+Scaffolded Assessment), GenAI-PP (Generative AI Progressive Prompting), GRATL
+(Generative AI-Reflective Thinking Learning), and R5E frameworks share an
+orientation toward knowledge co-construction through student--AI dialogue.
+Problem-based learning models combined with generative AI emerge as a superior
+pedagogical configuration, where AI amplifies human deliberation through
+iterative feedback, counterexample generation, and metacognitive stimulation.
+The field is transitioning from an AI-as-tool paradigm to an
+AI-as-pedagogical-interlocutor paradigm.
+
+\paragraph{Theme~3 --- Challenges and emerging considerations.}
+Convergence 3/3, medium robustness, 8--10 core studies. Over-reliance on AI
+constitutes the most frequent challenge, with patterns of uncritical acceptance
+of generated responses and reduced autonomous cognitive effort. Concerns about
+data privacy, proficiency-level disparities, cognitive fatigue, and limitations
+of current systems in addressing emotional dimensions of learning complete the
+landscape. Cognitive regulation and ambiguity management---metacognitive
+patterns of uncertainty avoidance in interactions with generative
+AI---constitute an emerging subtopic warranting future investigation.
+
+\paragraph{Qualitative--quantitative cross-validation.}
+Methods triangulation reinforces these
+findings~\cite{denzin_research_1978,creswell_designing_2018}. Theme~1 is
+quantitatively validated by the median FWCI of 45.09 of the associated topic
+($N=27$), by the concentration of 100\,\% of CSS exceptionally cited articles
+in this niche, and by the highest citation outperformance indices (outgrow
+index: OI\,=\,0.69, 0.64, 0.56). Theme~2 is corroborated by the cohesive
+pedagogical co-occurrence cluster (\keyword{teaching}, 56 occurrences,
+111 links) and the emergence of \keyword{Pedagogy} as a differentiated concept
+in 2022--2023. Theme~3 finds a correlate in the Niche position of the ethics
+cluster on the strategic thematic map and in the recent emergence of
+\keyword{Engineering ethics} (first year\,=\,2023, 23 occurrences), consistent
+with its medium inductive robustness (Table~\ref{tab:temas}).
+
+% ---- Table 3c ---------------------------------------------------------------
+\begin{table}[htbp]
+	\centering
+	\begin{threeparttable}
+		\caption{Emergent themes from the triangulated inductive thematic
+			analysis.}
+		\label{tab:temas}
+		\scriptsize
+
+		\begin{tabularx}{\textwidth}{p{3.8cm}cccp{4cm}}
+			\toprule
+			\textbf{Theme} & \textbf{Studies} & \textbf{Robustness} &
+			\textbf{Conv.} & \textbf{Key findings} \\
+			\midrule
+			Cognitive skill development through GenAI &
+			45--55 & High & 3/3 &
+			Critical thinking as dominant outcome (50--60\,\% of corpus);
+			measurable pre--post improvements; STEM/clinical simulations
+			especially effective \\[6pt]
+			Pedagogical strategies and collaborative frameworks &
+			10--15 & High & 3/3 &
+			GASA, GenAI-PP, GRATL, R5E frameworks; dialogic co-construction;
+			PBL+AI as superior model; AI-as-tool $\to$ AI-as-interlocutor
+			transition \\[6pt]
+			Challenges and emerging considerations &
+			8--10 & Medium & 3/3 &
+			AI over-reliance; privacy; proficiency-level disparities; cognitive
+			fatigue; ambiguity regulation \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}[flushleft]\small
+			\item \textit{Note.} Triangulated analysis with three independent
+			Tier~1 LLMs. Full convergence (3/3) across all macro-themes validates
+			the identified thematic structure. Mean subtopic Jaccard overlap:
+			$\bar{J}=0.73$.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Research Impact and Conceptual Evolution}
+\label{sec:impacto}
+% -----------------------------------------------------------------------------
+
+The mean corpus FWCI reaches 29.08, with a median of 4.82, indicating that the
+typical article receives nearly five times more citations than the world average
+for its discipline and publication year. A total of 61.8\,\% of articles are
+above the world average (FWCI\,$>$\,1.0), 10.0\,\% fall within the top decile,
+and 1.2\,\% in the 99th percentile, reflecting a field that generates
+contributions of high relative impact. The mean Price Index of 67.6\,\%
+indicates that approximately two-thirds of cited references are less than
+5 years old, positioning the corpus as a predominantly contemporary-based field,
+in contrast with established disciplines such as psychology (30--40\,\%) or the
+humanities (20--30\,\%).
+
+Sleeping Beauty analysis identified a notable case: the study on AI and
+game-based learning in prosthodontics~\cite{mahrous_use_2023} obtained a beauty
+coefficient $B(T)=10.0$ with a 2-year latency period before a peak of
+20 citations in 2025, suggesting that certain domain-specific applications
+require time to be discovered by the broader community.
+
+The outgrow index reveals the studies of greatest relative transcendence
+(Table~\ref{tab:outgrow}). The three highest-ranked articles---Liu et al.\
+(2024a, OI\,=\,0.69, 108 citations, outperforming 32 of its 47 references),
+D'Mello et al.\ (2012, OI\,=\,0.64, 388 citations, outperforming 99 of its
+155 references), and Essel et~al.~\cite{essel_chatgpt_2024} (OI\,=\,0.56,
+201 citations)---directly address the impact of AI tools on cognitive skills,
+quantitatively reinforcing the centrality of Theme~1. CSS classification
+identifies 4 exceptionally cited articles ($>\beta_3=90.24$): D'Mello et al.\
+(2012, 388 citations), Essel et~al.~\cite{essel_chatgpt_2024} (201), Essien
+et~al.~\cite{essien_influence_2024} (146), and Liu
+et~al.~\cite{liu_generative_2024} (108), all concentrated in the empirical
+evaluation of AI on cognitive skills. Notably, the most cited
+study~\cite{dmello_autotutor_2012}, published a decade before ChatGPT, addresses
+affective intelligent tutors---a conceptual precursor of generative AI applied
+to educational cognition. The four-era conceptual evolution of the field,
+citation genealogy analysis, and additional Sleeping Beauty cases are detailed
+in the Supplementary Material (Section~S6, Figures~S5--S7).
+
+% ---- Table 5 ----------------------------------------------------------------
+\begin{table}[htbp]
+	\centering
+	\begin{threeparttable}
+		\caption{Top 10 articles by outgrow index.}
+		\label{tab:outgrow}
+		\scriptsize
+		\begin{tabularx}{\textwidth}{p{3.8cm}crrrc p{2.8cm}}
+			\toprule
+			\textbf{Article} & \textbf{Year} & \textbf{Cites} & \textbf{Refs} &
+			\textbf{Refs outgr.} & \textbf{OI} & \textbf{Inductive theme} \\
+			\midrule
+			Liu et al.\ (2024a)       & 2024 & 108 &  47 & 32 & 0.69 &
+			Cognitive skills \\
+			D'Mello et al.\ (2012)    & 2012 & 388 & 155 & 99 & 0.64 &
+			Cognitive skills \\
+			Essel et al.\ (2024)      & 2024 & 201 &  53 & 29 & 0.56 &
+			Cognitive skills \\
+			Kurniawan et al.\ (2025a) & 2025 &  10 &  35 & 19 & 0.56 &
+			Pedagogical strategies \\
+			Lyu et al.\ (2024)        & 2024 &  89 &  40 & 18 & 0.46 &
+			Cognitive skills \\
+			Tang et al.\ (2024)       & 2024 &  27 &   8 &  3 & 0.44 &
+			Pedagogical strategies \\
+			Wei et al.\ (2024)        & 2024 &   8 &   6 &  2 & 0.43 &
+			Pedagogical strategies \\
+			Rattanakha et al.\ (2025a) & 2025 &  3 &  37 & 15 & 0.42 &
+			Pedagogical strategies \\
+			Lee et al.\ (2025b)       & 2025 &   3 &  23 &  9 & 0.42 &
+			Pedagogical strategies \\
+			Essien et al.\ (2024)     & 2024 & 146 &  40 & 16 & 0.41 &
+			Cognitive skills \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}[flushleft]\small
+			\item \textit{Note.} OI = Outgrow Index (proportion of own references
+			outperformed in citations). Inductive theme assigned by correspondence
+			with the themes in Section~\ref{sec:inductiva}. Source: Authors'
+			elaboration from OpenAlex data.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Educational Populations and Critical Thinking Dimensions}
+\label{sec:poblaciones}
+% -----------------------------------------------------------------------------
+
+The hybrid LLM+regex classification (280 articles via LLM, 50 via lexical
+patterns) reveals a corpus strongly concentrated in higher education
+(Table~\ref{tab:edu_levels}). Undergraduate studies dominate with 147 articles
+(44.5\,\%), followed by general higher education (92, 27.9\,\%) and graduate
+studies (27, 8.2\,\%), totaling 266 articles (80.6\,\%). K-12 education
+contributes 43 articles (13.0\,\%): secondary (26, 7.9\,\%), elementary (10,
+3.0\,\%), and middle school (7, 2.1\,\%). Teacher education contributes 18
+articles (5.4\,\%), of which only 2 (0.6\,\%) address in-service teachers.
+Professional education accounts for 16 articles (4.8\,\%).
+
+The cross-tabulation of educational levels and critical thinking dimensions
+(Figure~\ref{fig:edu_heatmap}) reveals that 88.2\,\% of articles mention the
+construct generically without specifying facets from Facione's taxonomy. The
+most prevalent specific dimensions are problem-solving (80 articles, 24.2\,\%),
+higher-order thinking (59, 17.9\,\%), self-regulation/metacognition (57,
+17.3\,\%), and reflection (41, 12.4\,\%). The dimensions of evaluation (17,
+5.2\,\%), analysis (14, 4.2\,\%), and inference (7, 2.1\,\%) evidence limited
+operationalization of the construct in the empirical literature.
+
+Regarding AI tools, ChatGPT appears explicitly in 121 articles (36.7\,\%),
+followed by generic LLMs (30) and AI chatbots (26), confirming the hegemony of
+ChatGPT as a specific object of study. Research designs are diverse:
+experimental and quasi-experimental designs combined account for 148 articles
+(44.8\,\%), complemented by surveys (62, 18.8\,\%), mixed methods (61,
+18.5\,\%), and qualitative studies (58, 17.6\,\%), indicating that the field has
+achieved sufficient methodological maturity to establish causal relationships,
+although the median sample size of 67 participants suggests limited statistical
+power in a significant proportion of studies.
+
+The implications of these population and conceptual gaps are discussed in
+Section~\ref{sec:discusion}. Dimensional profiles by educational level,
+detailed sample characterization, and complementary figures are presented in the
+Supplementary Material (Section~S7, Figures~S8--S10).
+
+% ---- Table 6 ----------------------------------------------------------------
+\begin{table}[htbp]
+	\centering
+	\begin{threeparttable}
+		\caption{Article distribution by educational level ($N = 330$; hybrid
+			LLM+regex classification).}
+		\label{tab:edu_levels}
+		\small
+		\begin{tabularx}{0.88\textwidth}{Xrrr}
+			\toprule
+			\textbf{Educational level} & \textbf{$n$} & \textbf{\%} &
+			\textbf{Group} \\
+			\midrule
+			Higher ed.\ (undergraduate)              & 147 & 44.5 &
+			\multirow{3}{*}{Higher ed.\ (266)} \\
+			Higher ed.\ (general/unspecified)         &  92 & 27.9 & \\
+			Higher ed.\ (graduate)                    &  27 &  8.2 & \\
+			\midrule
+			K-12 (secondary/high school)              &  26 &  7.9 &
+			\multirow{3}{*}{K-12 (43)} \\
+			K-12 (elementary)                         &  10 &  3.0 & \\
+			K-12 (middle school)                      &   7 &  2.1 & \\
+			\midrule
+			Teacher ed.\ (pre-service)                &  16 &  4.8 &
+			\multirow{2}{*}{Teachers (18)} \\
+			Teacher ed.\ (in-service)                 &   2 &  0.6 & \\
+			\midrule
+			Professional/continuing education         &  16 &  4.8 & Professional \\
+			\midrule
+			Unspecified / general                     &  17 &  5.2 & --- \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}[flushleft]\small
+			\item \textit{Note.} Percentages computed over the total corpus
+			($N=330$). Hybrid classification: 280 articles (84.8\,\%) via LLM
+			(DeepSeek-V3) and 50 (15.2\,\%) via lexical patterns. An article may
+			appear in more than one level if it studies multiple populations.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+% ---- Figure 10 --------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{level_ct_heatmap.png}
+	\caption{Educational level vs.\ critical thinking dimension heatmap
+		($N=330$). Rows: 10 educational levels; columns: 13 critical
+		thinking dimensions (Facione's taxonomy). Color intensity indicates
+		article count. Generic critical thinking dominates across all levels
+		(291 articles); specific dimensions show differentiated profiles by
+		level.}
+	\label{fig:edu_heatmap}
+\end{figure}
+
+
+% -----------------------------------------------------------------------------
+\subsection{Research Gaps and Future Agenda}
+\label{sec:brechas}
+% -----------------------------------------------------------------------------
+
+The state-of-the-art (SOTA) analysis, based on automated extraction of research
+dimensions and cross-matrix analysis, identified 140 gaps in three taxonomies:
+80 structural (frequent dimension combinations that never co-occur), 47
+author-declared, and 13 emerging (growing topics lacking methodological
+coverage).
+
+Among the most significant structural gaps are:
+\keyword{survey}~$\times$~\keyword{trading} (frequencies of 167 and 34 with no
+co-occurrence, indicating the absence of population-level studies on AI in
+financial education); \keyword{experiment}~$\times$~\keyword{Community of
+	Inquiry (CoI)} (507 and 4, revealing that the CoI framework lacks
+experimental validation in generative AI contexts); and
+\keyword{deep learning}~$\times$~\keyword{environment} (20 and 115, signaling
+the absence of applications in educational sustainability). Author-declared gaps
+highlight the need for larger samples and longitudinal designs to validate tools
+such as GASA and GenAIDF, the absence of research on human--AI co-creation in
+entrepreneurship, and the insufficiency of studies on higher-order skills beyond
+critical thinking. Emerging gaps point to \keyword{neural network} (13 uncovered
+combinations), \keyword{simulation} (9), and \keyword{epistemic network
+analysis} (8) as topics of growing relevance without coverage, with the ENA gap
+being especially revealing given its increasing adoption in the learning
+sciences (Figure~\ref{fig:gap_scatter}).
+
+Research frontiers position \keyword{generative artificial intelligence}
+(growth $2.88\times$), \keyword{higher education} ($2.7\times$),
+\keyword{case study}, and \keyword{sustainability} as the most dynamic
+directions. The convergence between frontiers and gaps enables the articulation
+of a prioritized research agenda (Table~\ref{tab:brechas}): (1)~GenAI
+simulations for HOTS in financial education; (2)~ENA implementation for
+collaborative problem-solving in computer science; (3)~hybrid neural
+network--simulation models for sustainability and medicine;
+(4)~experimental research on GenAI as a pedagogical agent within the CoI
+framework; and (5)~AI ethics modules based on case studies for interdisciplinary
+HOTS. The individual detail of all 140 gaps, matrix coverages, and specific
+examples are presented in the Supplementary Material (Section~S8).
+
+% ---- Table 4 ----------------------------------------------------------------
+\begin{table}[htbp]
+	\centering
+	\begin{threeparttable}
+		\caption{Top 10 prioritized research gaps.}
+		\label{tab:brechas}
+		\scriptsize
+		\begin{tabularx}{\textwidth}{cp{3cm}llc}
+			\toprule
+			\textbf{\#} & \textbf{Gap} & \textbf{Type} &
+			\textbf{Dimensions involved} & \textbf{Impact} \\
+			\midrule
+			1  & GenAI simulations for HOTS in finance &
+			Struct.\,+\,Emerg. &
+			\keyword{simulation}~$\times$~\keyword{pedagogy} &
+			High \\
+			2  & ENA for collaborative problem-solving in CS &
+			Emerg.\,+\,Struct. &
+			\keyword{case study}~$\times$~\keyword{comp.\ sci.} &
+			High \\
+			3  & Hybrid NN--simulation models &
+			Emerging &
+			\keyword{deep learning}~$\times$~\keyword{environment} &
+			High \\
+			4  & GenAI as pedagogical agent in CoI &
+			Structural &
+			\keyword{experiment}~$\times$~\keyword{CoI} &
+			High \\
+			5  & Explainable ML for trading &
+			Structural &
+			\keyword{ML}~$\times$~\keyword{trading} &
+			Medium--High \\
+			6  & AI ethics for interdisciplinary HOTS &
+			Structural &
+			\keyword{survey}~$\times$~\keyword{HOTS} &
+			Medium--High \\
+			7  & Longitudinal validation of GASA/GenAIDF &
+			Declared &
+			Large samples; longitudinal &
+			Medium \\
+			8  & Human--AI co-creation in entrepreneurship &
+			Declared &
+			Co-creative problem-solving &
+			Medium \\
+			9  & GenAI for metacognition beyond CT &
+			Declared &
+			HOTS; creativity; metacognition &
+			Medium \\
+			10 & AI in specialized clinical education &
+			Decl.\,+\,Emerg. &
+			\keyword{medical}; \keyword{simulation} &
+			Medium \\
+			\bottomrule
+		\end{tabularx}
+		\begin{tablenotes}[flushleft]\small
+			\item \textit{Note.} Prioritization based on convergence of multiple
+			gap types, growth rates of involved frontiers, and deficit coverage in
+			dimension matrices. Struct.\,= Structural; Emerg.\,= Emerging;
+			Decl.\,= Declared. Source: Authors' elaboration from SOTA analysis.
+		\end{tablenotes}
+	\end{threeparttable}
+\end{table}
+
+% ---- Figure 9 ---------------------------------------------------------------
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.9\textwidth]{gap_priority_scatter.png}
+	\caption{Research gap priority scatter plot. Each point represents an
+		identified gap positioned by cumulative frequency of involved
+		dimensions ($x$-axis) and number of uncovered combinations
+		($y$-axis). Upper-right quadrant: highest-priority opportunities.}
+	\label{fig:gap_scatter}
+\end{figure}
+
+% =============================================================================
+% SECTION 4: DISCUSSION
+% =============================================================================
+
+\section{Discussion}
+\label{sec:discusion}
+
+The results of this bibliometric review position the intersection of generative
+AI and critical thinking in education as a rapidly developing field, yet one
+marked by structural asymmetries that condition its theoretical maturity and
+pedagogical impact. The main findings are discussed below in light of recent
+literature, and implications for research and educational practice are
+identified.
+
+% ---------------------------------------------------------------------------
+% 5.1  Growth dynamics and field positioning
+% ---------------------------------------------------------------------------
+
+\subsection{Growth dynamics and field positioning}
+\label{sec:disc_crecimiento}
+
+The explosive growth documented (Section~\ref{sec:perfil})---CAGR of 21.9\,\%
+and a doubling time of 3.2 years---exceeds the expansion rates reported in
+adjacent bibliometric reviews. Dai et~al.~\cite{dai_generative_2026}, analyzing
+2\,762 articles on generative AI in higher education, confirm a global rise in
+interest led by the United States, China, and the United Kingdom, albeit with
+increasing participation from non-Western institutions. Similarly, Guo, Junmin
+et~al.~\cite{guo_chatgpt_2026} identify exponential growth in their corpus of
+965 articles, with themes centered on the technological applications of ChatGPT
+and acceptance mechanisms. However, both reviews note fragmented collaboration
+networks and uneven geographic concentration---patterns that coincide with our
+findings of collaborative fragmentation and the asymmetry between bibliographic
+coupling and co-authorship links across countries
+(Sections~\ref{sec:social} and~\ref{sec:intelectual}). This asymmetry between
+intellectual convergence and collaborative fragmentation, also present in the
+review by Manchanda et~al.~\cite{manchanda_bibliometric_2026}, suggests that the
+field shares common theoretical foundations but lacks effective international
+collaboration structures.
+
+% ---------------------------------------------------------------------------
+% 5.2  Higher education dominance and K-12 gap
+% ---------------------------------------------------------------------------
+
+\subsection{Higher education concentration and the K-12 gap}
+\label{sec:disc_hek12}
+
+The concentration of 80.6\,\% of the corpus in higher education, with a ratio
+of 6.2:1 relative to K-12 (Section~\ref{sec:poblaciones}), confirms a
+recurrent structural bias. Irwanto~\cite{irwanto_research_2025} documents the
+same pattern in an analysis of 531 articles on AI in K-12 in Asia, where
+research remains marginal despite three decades of accumulation. However,
+emerging evidence suggests that K-12 constitutes fertile ground:
+Le\'on-D\'iaz et~al.~\cite{fredy_pedagogical_2026} demonstrate that the
+effectiveness of ICT interventions for critical thinking in primary education
+depends more on active pedagogical design than on technology;
+Tang et~al.~\cite{tang_critical_2026} confirm that critical questioning with
+generative AI in secondary education requires specific pedagogical conditions;
+and Wu and Zhang~\cite{wu_generative_2025} report positive effects on critical
+thinking and digital literacy in grades 7--12. These findings indicate that the
+scarcity of K-12 research is not attributable to intrinsic limitations but
+rather to a convenience sampling bias.
+
+% ---------------------------------------------------------------------------
+% 5.3  Under-operationalization of critical thinking
+% ---------------------------------------------------------------------------
+
+\subsection{Critical thinking as an under-operationalized construct}
+\label{sec:disc_ct}
+
+The finding that 88.2\,\% of articles use critical thinking generically
+(Section~\ref{sec:poblaciones}) constitutes perhaps the most problematic result
+of this review. Guo, Yupeng et~al.~\cite{guo_chatgpt_2026}, analyzing 65
+empirical studies, propose a framework that distinguishes cognitive skills from
+dispositions, revealing that teaching practice emphasizes analytical and
+evaluative dimensions while neglecting reasoning and deduction. This theoretical
+fragmentation is corroborated by Salido
+et~al.~\cite{salido_integrating_2025}, who document inconsistency between
+studies that appeal to Bloom's revised taxonomy and others lacking conceptual
+grounding, and by Jeong et~al.~\cite{jeong_systematic_2025}, who argue that the
+lack of specification regarding which skills are assessed prevents establishing
+implementation fidelity. Shahab and Barak~\cite{shahab_critical_2026} advance
+the discussion by identifying instructional design components---explicit
+teaching, digital tools, and collaborative learning---as a basis for more
+rigorous operationalization. The application of Facione's taxonomy in the
+present study confirms that the dimensions of evaluation, analysis, and
+inference are virtually absent from the empirical literature, despite being
+central to the original model~\cite{tohir_prospective_2021}.
+
+% ---------------------------------------------------------------------------
+% 5.4  Teacher education: a critical absence
+% ---------------------------------------------------------------------------
+
+\subsection{The gap in teacher education research}
+\label{sec:disc_docentes}
+
+The marginal representation of teacher education in the corpus---18 articles
+(5.4\,\%), of which only 2 address in-service teachers---signals a disconnect
+between research and implementation needs, given that the pedagogical
+effectiveness of generative AI depends critically on teacher
+competencies~\cite{fredy_pedagogical_2026,kunnath_transforming_2025}. The TPACK
+literature shows progress: Kul et~al.~\cite{kul_examining_2026} demonstrate
+that TPACK significantly predicts generative AI acceptance, supporting the
+emergence of AI-TPACK; Lan et~al.~\cite{lan_integrating_2025} propose
+GenAI-TPACK incorporating ethical knowledge; and Seufert
+et~al.~\cite{seufert_fostering_2025} document weakness in the ethical dimension
+among pre-service teachers. Nonetheless, Krushinskaia
+et~al.~\cite{krushinskaia_pre-service_2026} caution that both expert chatbots
+and generic ChatGPT reduce teacher agency, with participants accepting AI
+suggestions uncritically. Professional development programs documented by Looi
+et~al.~\cite{looi_preparing_2026} and \'Avila~Garc\'ia
+et~al.~\cite{avila_garcia_teacher_2026} show promising but limited-scale
+results, underscoring the urgency of systematic research on in-service teachers.
+
+% ---------------------------------------------------------------------------
+% 5.5  Cognitive amplification versus dependence
+% ---------------------------------------------------------------------------
+
+\subsection{The amplification--dependence tension}
+\label{sec:disc_dependencia}
+
+The inductive thematic synthesis identifies the tension between cognitive
+amplification and technological dependence as a cross-cutting axis of the field.
+Zhao et~al.~\cite{zhao_generative_2025}, in a quasi-experiment with
+163 elementary students, demonstrate that generative AI amplifies the role of
+critical thinking in deep learning, suggesting that it functions as a moderator
+of the AI--learning relationship. In the opposite direction, Yang
+et~al.~\cite{yang_large_2026} identify three adaptation
+trajectories---deskilling, reskilling, and upskilling---conditioned by learning
+objectives: when use is substitutive, erosion predominates; when augmentative,
+improvement prevails. Raitskaya and
+Tikhonova~\cite{raitskaya_enhancing_2025} identify cognitive offloading as a
+critical dimension of the GenAI--critical thinking interaction, although 21 of
+30 reviewed studies report a predominantly positive impact. Liu
+et~al.~\cite{liu_how_2025} confirm this duality in English as a foreign
+language teaching, where two-thirds of studies report positive effects and
+one-third identifies dependence risks. Taken together, the evidence indicates
+that the effect of generative AI on critical thinking is not intrinsic to the
+technology but contingent upon pedagogical design, learner dispositions, and
+task nature, reinforcing the centrality of Theme~2 (pedagogical frameworks) as a
+mediator of Theme~1 (cognitive development).
+
+% ---------------------------------------------------------------------------
+% 5.6  Ethics: an emerging but peripheral cluster
+% ---------------------------------------------------------------------------
+
+\subsection{Ethical dimensions: from periphery to center}
+\label{sec:disc_etica}
+
+The absence of ethical dimensions as a differentiated cluster in the strategic
+thematic map indicates that these considerations remain subsumed within broader
+lines without sufficient critical mass to constitute an autonomous front.
+However, recent literature suggests that this periphery is shifting toward the
+center. Various emerging frameworks address complementary dimensions:
+responsible institutional use~\cite{smith_university_2026}, a synthesis of
+30 ethical frameworks into a practical decision
+tree~\cite{cherner_introducing_2025}, teacher over-reliance with an equity
+perspective (Hulus, 2025, ETHICAL-FEED framework), strategies for academic
+integrity in the ChatGPT era~\cite{plata_emerging_2023}, and AI literacy as a
+multidimensional competency integrating creativity, ethics, and critical
+reasoning~\cite{rana_generative_2025}. The convergence of these frameworks
+suggests that the field needs to transition from a reactive ethics centered on
+plagiarism detection toward a proactive ethics that integrates equity,
+algorithmic transparency, and human agency into pedagogical design.
+
+% ---------------------------------------------------------------------------
+% 5.7  Methodological contribution and limitations
+% ---------------------------------------------------------------------------
+
+\subsection{Methodological contribution, limitations, and future directions}
+\label{sec:disc_metodo}
+
+The triangulation through three independent LLMs
+(Section~\ref{sec:inductiva}) constitutes a methodological contribution that
+extends proposals for AI as a qualitative
+co-coder~\cite{ioan_generative_2025,rao_can_2025}, while the disparity in
+grounding rates underscores the need for multi-model
+protocols~\cite{adeseye_performance_2026}. The application of advanced
+scientometric indicators---FWCI, Price Index, Beauty Coefficient, and Outgrow
+Index (Section~\ref{sec:impacto})---contributes to overcoming the limitations of
+conventional bibliometric reviews based on descriptive
+metrics~\cite{purkayastha_comparison_2019,glanzel_characteristic_2007}.
+
+Nonetheless, the temporal restriction to the 2009--2026 period, the reliance on
+three databases (Scopus, WoS, ERIC)---which may exclude gray literature and
+non-Anglophone perspectives---and the population classification via LLM---which,
+despite an extraction rate of 84.8\,\%, introduces residual error---constitute
+limitations that should be considered. Future directions, derived from the
+identified gaps (Section~\ref{sec:brechas}), are articulated in
+Section~\ref{sec:conclusiones}.
+
+% =============================================================================
+% SECTION 5: CONCLUSIONS
+% =============================================================================
+
+\section{Conclusions}
+\label{sec:conclusiones}
+
+This bibliometric review of 330 articles (2009--2026) provides the first
+comprehensive mapping of the intersection between generative AI and critical
+thinking in education, combining performance analysis, science mapping, advanced
+scientometric indicators, and inductive thematic synthesis triangulated through
+three independent LLMs.
+
+The central finding is a structural paradox: the field exhibits high
+intellectual convergence---researchers cite the same sources and converge on
+three robust macro-themes ($\bar{J}=0.73$)---yet operates within a deeply
+fragmented social structure, with small, isolated teams that share theoretical
+foundations without collaborating effectively. This dissociation between
+knowledge convergence and collaborative fragmentation constitutes both a
+vulnerability---by limiting the systematic accumulation of evidence---and an
+opportunity---by indicating that the theoretical foundations for disciplinary
+integration already exist.
+
+At a substantive level, multi-method triangulation validates three thematic axes
+(cognitive development, pedagogical frameworks, and ethical challenges) whose
+qualitative--quantitative convergence---confirmed by FWCI, citation
+outperformance indices, and co-occurrence structure---lends robustness to the
+identified taxonomy. At a methodological level, the inter-model LLM
+triangulation protocol demonstrates the viability of language models as
+co-coders in qualitative research, although the disparity in grounding rates
+demands differential weighting protocols and mandatory cross-verification.
+
+The study identifies four gaps that configure a priority research agenda:
+
+\begin{enumerate}
+	\item \textit{Population diversification.} The concentration in higher
+	education and the marginalization of K-12 and in-service teachers require
+	dedicated research programs in these contexts, where generative AI is being
+	introduced rapidly but with scarce empirical evidence.
+
+	\item \textit{Operationalization of critical thinking.} The predominance of
+	the generic construct demands the systematic adoption of taxonomic
+	frameworks---particularly Facione~\cite{facione_critical_1990}---that enable
+	the accumulation of comparable evidence on specific dimensions.
+
+	\item \textit{Pedagogical design as mediator.} The
+	amplification--dependence tension confirms that the effect of generative AI
+	on critical thinking is not intrinsic to the technology but contingent upon
+	the design of the learning experience; the GASA, GenAI-PP, and GRATL
+	frameworks offer promising pathways.
+
+	\item \textit{Integrated ethics.} The field needs to transition from a
+	reactive ethics centered on academic integrity toward proactive frameworks
+	that address equity, algorithmic transparency, and learner cognitive
+	autonomy.
+\end{enumerate}
+
+In sum, the accumulated evidence confirms that the impact of generative AI on
+critical thinking is contingent, not inherent: it is mediated by pedagogical
+decisions that the field has not yet systematized with sufficient rigor. The
+maturation of the field will depend on its capacity to transform the documented
+intellectual convergence into effective collaboration, diversify the populations
+studied, and operationalize the constructs it investigates.
+
+% =============================================================================
+% DISPONIBILIDAD DE DATOS Y MATERIALES
+% =============================================================================
+
+%\section*{Disponibilidad de datos y materiales}
+%
+%El material suplementario, los conjuntos de datos bibliométricos, los
+%\foreign{scripts} de análisis, los pipelines de enriquecimiento y síntesis
+%temática, y las salidas reproducibles de cada fase del estudio están
+%disponibles en el repositorio público:
+%\url{https://github.com/sefran1020/bibliometric-genai-ct-edu-2009-2026}.
+
+% =============================================================================
+% DECLARACIÓN DE INTERESES
+% =============================================================================
+
+%\section*{Declaración de intereses en competencia}
+%
+%Los autores declaran que no tienen intereses financieros en competencia
+%conocidos ni relaciones personales que pudieran haber influido en el trabajo
+%reportado en este artículo.
+
+% =============================================================================
+% AGRADECIMIENTOS (descomentar si aplica)
+% =============================================================================
+
+%\section*{Agradecimientos}
+%Texto de agradecimientos.
+
+% =============================================================================
+% BIBLIOGRAFÍA
+% =============================================================================
+
+\bibliographystyle{elsarticle-num}
+\bibliography{references_manual,Intro,metdologia,discusion,recoleccionIncluidos}
+
+\end{document}

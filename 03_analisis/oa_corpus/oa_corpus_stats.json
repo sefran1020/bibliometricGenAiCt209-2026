@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-02-19T05:54:50.972065",
+  "total_corpus": 330,
+  "total_oa": 154,
+  "pct_oa": 46.67,
+  "with_pdf_url": 104,
+  "pct_with_pdf": 67.53,
+  "with_repository_copy": 62,
+  "by_color": {
+    "gold": 115,
+    "hybrid": 18,
+    "bronze": 12,
+    "green": 7,
+    "diamond": 2
+  },
+  "by_year": {
+    "2021": {
+      "gold": 1
+    },
+    "2022": {
+      "gold": 1
+    },
+    "2023": {
+      "gold": 3,
+      "hybrid": 1
+    },
+    "2024": {
+      "gold": 16,
+      "bronze": 2,
+      "hybrid": 4,
+      "diamond": 1,
+      "green": 4
+    },
+    "2025": {
+      "green": 3,
+      "gold": 89,
+      "hybrid": 10,
+      "bronze": 10,
+      "diamond": 1
+    },
+    "2026": {
+      "hybrid": 3,
+      "gold": 5
+    }
+  },
+  "by_item_type": {
+    "Journal Article": 133,
+    "Conference Paper": 21
+  },
+  "by_license": {
+    "cc-by": 70,
+    "unknown": 40,
+    "cc-by-nc-nd": 26,
+    "cc-by-nc": 11,
+    "cc-by-nc-sa": 6,
+    "cc-by-sa": 1
+  },
+  "citation_stats": {
+    "mean": 8.31,
+    "median": 2.0,
+    "max": 201,
+    "total": 1280
+  }
+}
