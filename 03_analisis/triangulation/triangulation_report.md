@@ -10,7 +10,7 @@
 
 ### Phase 2e: Inductive Topic Discovery
 
-Error: LLM call failed (OpenRouter): Error code: 400 - {'error': {'message': 'anthropic/claude-sonnet-4-20250514 is not a valid model ID', 'code': 400}, 'user_id': 'user_2uGQK8uqjLMBhtkKJfMoZv5HHv5'}
+Error: LLM call failed (OpenRouter): Error code: 400 - {'error': {'message': 'anthropic/claude-sonnet-4-20250514 is not a valid model ID', 'code': 400}, 'user_id': '[redacted]'}
 
 ---
 
